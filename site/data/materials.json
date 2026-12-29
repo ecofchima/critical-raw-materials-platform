@@ -1,0 +1,2563 @@
+[
+{
+"name": "Aluminium",
+"slug": "aluminium",
+"symbol": "Al",
+"z": [
+13
+],
+"kind": "Metal",
+"steps": [
+{
+"name": "Bauxite",
+"text": "Mined, mostly from the surface.",
+"src": "-"
+},
+{
+"name": "Alumina",
+"text": "The Bayer process refines bauxite into alumina.",
+"src": "M54"
+},
+{
+"name": "Aluminium metal",
+"text": "Smelters turn alumina into primary metal.",
+"src": "M44 M54"
+},
+{
+"name": "Sheet, foil, wire",
+"text": "Used in transport, packaging, building and electrical goods.",
+"src": "M44"
+}
+],
+"what": {
+"text": "A light metal. The ore, bauxite, is a rock, not a metal. Lists differ in whether they name bauxite, alumina or aluminium.",
+"src": "M54"
+},
+"form": {
+"text": "Traded as bauxite, alumina (aluminium oxide), unwrought metal, and sheet, foil and wire.",
+"src": "M44 M54"
+},
+"lists": {
+"US": 1,
+"EU": 1,
+"Japan": 0,
+"Korea": 1,
+"Korea51": 1
+},
+"usgs": [
+{
+"page": 44,
+"uses": "In 2025, three companies operated six primary aluminum smelters in five States. Two of these smelters operated at full capacity throughout the year, whereas two smelters operated at reduced capacity. Two smelters located in Hawesville, KY, and New Madrid, MO, have been temporarily shut down since 2022 and 2024, respectively. Domestic smelter capacity was 1.31 million tons per year in 2025, unchanged from that in 2024. Estimated primary production and secondary production from new and old scrap both decreased slightly from that in 2024. Based on published prices, the value of primary aluminum production was an estimated $2.6 billion, 35% more than that in 2024. The estimated average annual U.S. market price increased by 39% from that in 2024. Transportation applications accounted for 36% of domestic consumption; the remainder was used in packaging, 24%; building, 13%; electrical, 9%; consumer durables and machinery, 8% each; and other, 2%.",
+"recycling": "In 2025, aluminum recovered from purchased scrap in the United States was about 3.6 million tons, of which about 56% came from new scrap (manufacturing) and 44% from old scrap (discarded aluminum products). Aluminum recovered from old scrap was equivalent to about 28% of apparent consumption.",
+"resources": "Global resources of bauxite are estimated to be between 55 billion and 75 billion tons and are sufficient to meet world demand for aluminum metal well into the future.",
+"substitutes": "Composites can substitute for aluminum in aircraft fuselages and wings. Glass, paper, plastics, and steel can substitute for aluminum in packaging. Composites, magnesium, steel, and titanium can substitute for aluminum in ground transportation uses. Composites, steel, vinyl, and wood can substitute for aluminum in construction. Copper can replace aluminum in electrical and heat-exchange applications."
+},
+{
+"page": 54,
+"uses": "In 2025, a limited amount of bauxite and bauxitic clay was produced for nonmetallurgical use in Alabama, Arkansas, and Georgia. Production statistics were withheld for bauxite and estimated for alumina to avoid disclosing company proprietary data. In 2025, the reported quantity of bauxite consumed was estimated to be 1.7 million tons, 4% more than that reported in 2024, with an estimated value of $54 million. An estimated 63% of the bauxite consumed was refined by the Bayer process for alumina or aluminum hydroxide, and the remainder went to products such as abrasives, cement, chemicals, proppants, and refractories, and as a slag adjuster in steel mills. Alumina production was estimated to be 710,000 tons, slightly more than that in 2024. About 70% of the alumina produced went to primary aluminum smelters, and the remainder went to nonmetallurgical products, such as abrasives, ceramics, chemicals, and refractories.",
+"recycling": "None.",
+"resources": "Bauxite resources are estimated to range from 55 billion to 75 billion tons, distributed in Africa (32%), Oceania (23%), South America and the Caribbean (21%), Asia (18%), and elsewhere (6%). Domestic resources of bauxite are inadequate to meet long-term U.S. demand, but the United States and most other major aluminum-producing countries have essentially inexhaustible subeconomic resources of aluminum in materials other than bauxite.",
+"substitutes": "Bauxite is the only raw material used in the production of alumina on a commercial scale in the United States. Although currently not economically competitive with bauxite, vast resources of clay are technically feasible sources of alumina. Other raw materials, such as alunite, anorthosite, coal wastes, and oil shales, offer additional potential alumina sources. Synthetic mullite, produced from kaolin, bauxitic kaolin, kyanite, and sillimanite, substitutes for bauxite-based refractories. Silicon carbide and alumina zirconia can substitute for alumina and bauxite in abrasives but cost more."
+}
+]
+},
+{
+"name": "Antimony",
+"slug": "antimony",
+"symbol": "Sb",
+"z": [
+51
+],
+"kind": "Metalloid",
+"steps": [
+{
+"name": "Ore",
+"text": "Stibnite is the most common ore mineral.",
+"src": "P65"
+},
+{
+"name": "Metal or oxide",
+"text": "Primary metal and oxide are made from concentrate. Antimony is also recovered from lead-acid batteries.",
+"src": "M46"
+},
+{
+"name": "Products",
+"text": "Flame retardants, lead alloys and ammunition, glass and ceramics.",
+"src": "M46"
+}
+],
+"what": {
+"text": "A brittle element used inside alloys and as an oxide. The main ore mineral is stibnite, antimony sulphide.",
+"src": "P65"
+},
+"form": {
+"text": "Traded as ore, metal and antimony trioxide.",
+"src": "M46"
+},
+"lists": {
+"US": 1,
+"EU": 1,
+"Japan": 1,
+"Korea": 1,
+"Korea51": 1
+},
+"usgs": [
+{
+"page": 46,
+"uses": "In 2025, one domestic company began mining antimony in Montana. Primary antimony metal and oxide were produced by one company in Montana using imported feedstock. Secondary antimony production came from antimonial lead recovered from spent lead-acid batteries and was intended for the lead-acid battery industry. The estimated value of secondary antimony produced in 2025 was $190 million. Recycling supplied 12% of estimated domestic apparent consumption, and the remainder came from imports. In the United States, the leading uses of antimony were metal products, including flame retardants, 49%; antimonial lead and ammunition, 40%; and nonmetal products, including ceramics and glass and rubber products, 11%.",
+"recycling": "The bulk of secondary antimony is recovered at secondary lead smelters as antimonial lead, most of which was generated by, and then consumed by, the lead-acid battery industry.",
+"resources": "U.S. resources of antimony are mainly in Alaska, Idaho, Montana, and Nevada. Principal identified world resources are in Australia, Bolivia, Burma, China, Mexico, Russia, South Africa, and Tajikistan. Additional antimony resources may occur in Mississippi Valley-type lead deposits in the Eastern United States.",
+"substitutes": "Selected organic compounds and hydrated aluminum oxide are substitutes as flame retardants. Chromium, tin, titanium, zinc, and zirconium compounds substitute for antimony chemicals in enamels, paint, and pigments. Combinations of calcium, copper, selenium, sulfur, and tin are substitutes for alloys in lead-acid batteries."
+}
+]
+},
+{
+"name": "Arsenic",
+"slug": "arsenic",
+"symbol": "As",
+"z": [
+33
+],
+"kind": "Metalloid",
+"steps": [
+{
+"name": "Source",
+"text": "Smelter flue dust or roasted arsenopyrite.",
+"src": "M48"
+},
+{
+"name": "Arsenic trioxide",
+"text": "Used to make arsenic acid for wood preservatives.",
+"src": "M48"
+},
+{
+"name": "High-purity metal",
+"text": "Used to make gallium arsenide for chips, solar cells and telecoms.",
+"src": "M48"
+}
+],
+"what": {
+"text": "A toxic element, mostly recovered while other metals are smelted.",
+"src": "M48"
+},
+"form": {
+"text": "Traded as arsenic trioxide and arsenic metal.",
+"src": "M48"
+},
+"by": {
+"text": "Flue dust of copper, gold and lead smelters is a source, along with the roasting of arsenopyrite.",
+"src": "M48"
+},
+"lists": {
+"US": 1,
+"EU": 1,
+"Japan": 0,
+"Korea": 0,
+"Korea51": 0
+},
+"usgs": [
+{
+"page": 48,
+"uses": "Arsenic trioxide and primary arsenic metal have not been produced in the United States since 1985. The principal use for arsenic compounds was in herbicides and insecticides. Arsenic trioxide was predominantly used for the production of arsenic acid, which is a key ingredient in the production of chromated copper arsenate (CCA) preservatives. CCA preservatives are used for the pressure treating of lumber for primarily nonresidential applications such as light poles, marine applications, and retaining walls. Seven companies produced CCA-treated wood in the United States in 2025. High-purity (99.9999%) arsenic metal was used to produce gallium-arsenide (GaAs) semiconductors for solar cells, space research, and telecommunications; germanium-arsenide-selenide specialty optical materials; and indium-gallium-arsenide (InGaAs) for use in shortwave infrared technology. Arsenic metal was used as an antifriction additive for bearings, to harden lead shot and clip-on wheel weights, and to strengthen the grids in lead-acid storage batteries. The estimated value of arsenic compounds and metal imported domestically in 2025 was $8.4 million. Given that arsenic metal has not been produced domestically since 1985, it is likely that only a small portion of the material reported by the U.S. Census Bureau as arsenic exports was pure arsenic metal, and most of the material that was reported under this category reflects the gross weight of alloys, compounds, residues, scrap, and waste products containing arsenic. Therefore, the estimated consumption reported under U.S. salient statistics reflects only imports of arsenic products. Domestically, the leading use of arsenic was for the production of herbicides, insecticides, and wood preservatives (more than 80%), followed by metallurgical and semiconductor applications.",
+"recycling": "Arsenic metal was contained in new scrap recycled during GaAs semiconductor manufacturing. Arsenic-containing process water was internally recycled at wood treatment plants where CCA was used. Although scrap electronic circuit boards, relays, and switches may contain arsenic, no arsenic was known to have been recovered during the recycling process to recover other contained metals. No arsenic was recovered domestically from arsenic-containing residues and dusts generated at nonferrous smelters in the United States.",
+"resources": "Arsenic may be obtained from copper, gold, and lead smelter flue dust, as well as from roasting arsenopyrite, the most abundant ore mineral of arsenic. Arsenic has been recovered from orpiment and realgar in China, Peru, and the Philippines and from copper-gold ores in Chile, and arsenic is associated with gold occurrences in Canada. Orpiment and realgar from gold mines in Sichuan Province, China, were stockpiled for later recovery of arsenic. Arsenic also may be recovered from enargite, a copper mineral. Arsenic trioxide was produced at the hydrometallurgical complex of Guemassa, near Marrakech, Morocco, from cobalt-arsenide ore from the Bou Azzer Mine. World reserve data were unavailable but were estimated to be more than 20 times world production.",
+"substitutes": "Substitutes for CCA in wood treatment include alkaline copper quaternary, ammoniacal copper quaternary, ammoniacal copper zinc arsenate, alkaline copper quaternary boron-based preservatives, copper azole, copper citrate, and copper naphthenate. Treated wood substitutes include concrete, plastic composite material, plasticized wood scrap, or steel. Silicon-based complementary metal-oxide semiconductor power amplifiers compete with GaAs power amplifiers in midtier third-generation cellular handsets. Many semiconductor manufacturers were moving away from GaAs- and silicon-based lateral diffused metal-oxide-semiconductor field-effect transistors to those using gallium nitride. Indium phosphide components can be substituted for GaAs-based infrared laser diodes in some specific-wavelength applications, and helium-neon lasers compete with GaAs in visible laser diode applications. Silicon is the principal competitor with GaAs in solar-cell applications. In many defense-related applications, GaAs-based integrated circuits are used because of their unique properties, and no effective substitutes exist for GaAs in these applications. In heterojunction bipolar transistors, GaAs is being replaced in some applications by silicon-germanium."
+}
+]
+},
+{
+"name": "Barytes",
+"slug": "barytes",
+"symbol": "BaSO4",
+"z": [
+56
+],
+"kind": "Mineral",
+"steps": [
+{
+"name": "Ore",
+"text": "Mined.",
+"src": "M52"
+},
+{
+"name": "Ground barite",
+"text": "Crushed and ground.",
+"src": "M52"
+},
+{
+"name": "Products",
+"text": "Mostly a weighting agent in drilling fluids; also filler in paint, plastics and rubber.",
+"src": "M52"
+}
+],
+"what": {
+"text": "A heavy mineral, barium sulphate, also written barite. It is wanted for its weight, not for a metal.",
+"src": "M52 P85"
+},
+"form": {
+"text": "Traded as crude or ground mineral. Barium chemicals are a smaller trade.",
+"src": "M52"
+},
+"lists": {
+"US": 1,
+"EU": 1,
+"Japan": 1,
+"Korea": 0,
+"Korea51": 0
+},
+"usgs": [
+{
+"page": 52,
+"uses": "In 2025, three companies mined barite at four operations in Nevada. Mine production increased, but data were withheld to avoid disclosing company proprietary data. An estimated 2.3 million tons of barite (from domestic production and imports) was sold by companies that operated crushers and grinders in nine States. Typically, more than 90% of the barite sold in the United States is used as a weighting agent in fluids used in the drilling of oil and natural gas wells. The majority of Nevada crude barite was ground in Nevada and then sold to companies drilling in the Central and Western United States. Because of the higher cost of rail and truck transportation compared with ocean freight, offshore and onshore drilling operations in other regions primarily used imported barite. Barite also is used as a filler, extender, or weighting agent in products such as paints, plastics, and rubber. Some specific applications include use in automobile brake and clutch pads, in automobile paint primer for metal protection and gloss, as a weighting agent in rubber, and in the cement jacket around underwater petroleum pipelines. In the metal-casting industry, barite is part of the mold-release compounds. Because barite significantly blocks X-ray and gamma-ray emissions, it is used as aggregate in high-density concrete for radiation shielding around X-ray units in hospitals, nuclear powerplants, and university nuclear research facilities. Ultrapure barite is used as a contrast medium in X-ray and computed tomography examinations of the gastrointestinal tract.",
+"recycling": "None.",
+"resources": "In the United States, identified resources of barite were estimated to be 150 million tons, and undiscovered resources contributed an additional 150 million tons. The world’s barite resources in all categories were about 2 billion tons, but only about 740 million tons were identified resources.",
+"substitutes": "Owing to technical and economic factors, there are no large-scale alternatives to barite in oil- and gas-drilling fluids. Calcium carbonate, hematite, ilmenite, and manganese tetroxide are the most common alternatives used in specific circumstances. Some technical literature and patents also mention use of celestite, iron carbonate, and strontium carbonate, but these are not estimated to be widely used."
+}
+]
+},
+{
+"name": "Beryllium",
+"slug": "beryllium",
+"symbol": "Be",
+"z": [
+4
+],
+"kind": "Metal",
+"steps": [
+{
+"name": "Ore",
+"text": "Bertrandite and beryl.",
+"src": "M56 P123"
+},
+{
+"name": "Beryllium hydroxide",
+"text": "Both ores are converted to hydroxide.",
+"src": "M56 P123"
+},
+{
+"name": "Metal, oxide, copper alloy",
+"text": "Beryllium-copper master alloy is the main route.",
+"src": "M56 P123"
+},
+{
+"name": "Products",
+"text": "Consumer electronics, aerospace and defence, and industrial components.",
+"src": "M56"
+}
+],
+"what": {
+"text": "A very light, stiff metal, used mostly as a small addition to copper.",
+"src": "M56"
+},
+"form": {
+"text": "Traded as hydroxide, metal, oxide and beryllium-copper alloy.",
+"src": "M56"
+},
+"lists": {
+"US": 1,
+"EU": 1,
+"Japan": 1,
+"Korea": 0,
+"Korea51": 0
+},
+"usgs": [
+{
+"page": 56,
+"uses": "One company in Utah mined bertrandite ore and converted it, along with imported beryl, into beryllium hydroxide. Some of the beryllium hydroxide was shipped to the company’s plant in Ohio, where it was converted into metal, oxide, and downstream beryllium-copper master alloy, and some was sold. Estimated beryllium apparent consumption in 2025 was 230 tons and was valued at about $360 million based on the most recent beryllium price estimate. Based on sales revenues, approximately 29% of beryllium products were used in consumer electronics, 24% in aerospace and defense applications, 17% in industrial components, 9% in automotive electronics, 8% in energy applications, 2% in semiconductor applications, and 11% in other applications. Beryllium alloy strip and bulk products, the most common forms of processed beryllium, were used in all application areas. Most unalloyed beryllium metal and beryllium composite products were used in defense and scientific applications. The U.S. Department of War supports the availability of domestic beryllium to meet critical defense needs. In 2010, under the Defense Production Act, Title III, a public-private partnership with the leading U.S. beryllium producer reestablished domestic production of beryllium metal.",
+"recycling": "Beryllium was recovered from new scrap generated during the manufacture of beryllium products and from old scrap. Detailed data on the quantities of beryllium recycled were not available but may account for as much as 20% to 25% of total beryllium consumption. The leading U.S. beryllium producer managed a recycling program for all its beryllium products, recovering approximately 40% of the beryllium content of the new and old beryllium alloy scrap.",
+"resources": "The world’s identified resources of beryllium have been estimated to be more than 100,000 tons. About 60% of these resources are in the United States; by tonnage, the Spor Mountain area in Utah, the McCullough Butte area in Nevada, the Black Hills area in South Dakota, the Sierra Blanca area in Texas, the Seward Peninsula in Alaska, and the Gold Hill area in Utah account for most of the total.",
+"substitutes": "Because the cost of beryllium is high compared with that of other materials, it is used in applications in which its properties are crucial. In some applications, certain metal matrix or organic composites, high-strength grades of aluminum, pyrolytic graphite, silicon carbide, steel, or titanium may be substituted for beryllium metal or beryllium composites. Copper alloys containing nickel and silicon, tin, titanium, or other alloying elements or phosphor bronze alloys (copper-tin-phosphorus) may be substituted for beryllium-copper alloys, but these substitutions can result in substantially reduced performance. Aluminum nitride or boron nitride may be substituted for beryllium oxide."
+}
+]
+},
+{
+"name": "Bismuth",
+"slug": "bismuth",
+"symbol": "Bi",
+"z": [
+83
+],
+"kind": "Metal",
+"steps": [
+{
+"name": "Source",
+"text": "Residues of lead or tungsten processing.",
+"src": "M58"
+},
+{
+"name": "Refined bismuth",
+"text": "Metal.",
+"src": "M58"
+},
+{
+"name": "Products",
+"text": "Medicines, pigments, glazes, solders and alloys.",
+"src": "M58"
+}
+],
+"what": {
+"text": "A heavy metal with low-toxicity uses, including stomach medicine.",
+"src": "M58"
+},
+"form": {
+"text": "Traded as refined metal and as chemicals.",
+"src": "M58"
+},
+"by": {
+"text": "Mostly a by-product of lead ore processing. In China and Viet Nam also of tungsten.",
+"src": "M58"
+},
+"lists": {
+"US": 1,
+"EU": 1,
+"Japan": 1,
+"Korea": 1,
+"Korea51": 1
+},
+"usgs": [
+{
+"page": 58,
+"uses": "The United States ceased production of primary refined bismuth in 1997 and is highly import reliant. Bismuth is contained in some lead ores mined domestically. However, the last domestic primary lead smelter closed at yearend 2013; since then, all lead concentrates have been exported for smelting. Most domestic bismuth consumption was for chemicals used in cosmetic, industrial, laboratory, and pharmaceutical applications. Bismuth use in pharmaceuticals included bismuth subsalicylate (the active ingredient in over-the-counter stomach remedies) and other compounds used to treat burns, intestinal disorders, and stomach ulcers. Bismuth compounds such as bismuth nitrate, bismuth oxychloride, and bismuth vanadate are also used in industrial applications for the manufacture of ceramic glazes, crystalware, high-performance pigments, and pearlescent pigments. Bismuth has a wide variety of metallurgical applications, including use as an additive to improve metal integrity of malleable cast iron in the foundry industry and as a nontoxic replacement for lead in brass, free-machining aluminum alloys and steels, and solders. The use of bismuth in brass for pipe fittings, fixtures, and water meters increased after 2014, when the definition of “lead-free” under the Safe Drinking Water Act was modified to reduce the maximum lead content of “lead-free” pipes and plumbing fixtures to 0.25% from 8%. The melting point of bismuth is relatively low at 271 degrees Celsius. Bismuth is an important component of various fusible alloys that can be used in holding devices for grinding optical lenses, as plugs for abandoned oil wells, as a temporary filler to prevent damage to tubes in bending operations, as a triggering mechanism for fire sprinklers, and in other applications in which a low melting point is ideal. Bismuth-tellurium-oxide alloy film paste is used in the manufacture of semiconductor devices.",
+"recycling": "Recycled bismuth-containing alloy scrap was estimated to compose up to 10% of U.S. bismuth apparent consumption for the years 2021–25.",
+"resources": "Bismuth reserves and resources data were generally not reported at a mine or country level and thus difficult to quantify. Bismuth minerals rarely occur in sufficient quantities to be mined as principal products; bismuth is produced most often as a byproduct during the processing of lead ores. In China and Vietnam, bismuth is also produced as a byproduct or coproduct of tungsten and other metal ore processing. In Japan and the Republic of Korea, bismuth is produced as a byproduct or coproduct of zinc ore processing. The Tasna Mine in Bolivia, which has been inactive since 1996, and a mine in China are the only mines where bismuth has been the primary product.",
+"substitutes": "Bismuth compounds can be replaced in pharmaceutical applications by alumina, antibiotics, calcium carbonate, and magnesia. Titanium-dioxide-coated mica flakes and fish-scale extracts are substitutes in certain pigment uses. Cadmium, indium, lead, and tin can partially replace bismuth in low-temperature solders. Resins can replace bismuth alloys for holding metal shapes during machining, and glycerin-filled glass bulbs can replace bismuth alloys in triggering devices for fire sprinklers. Free-machining alloys can contain lead, selenium, or tellurium as a replacement for bismuth. Bismuth is a nontoxic substitute for lead in plumbing and many other applications, including fishing weights, hunting ammunition, lubricating greases, and soldering alloys."
+}
+]
+},
+{
+"name": "Borates",
+"slug": "borates",
+"symbol": "B",
+"z": [
+5
+],
+"kind": "Mineral",
+"steps": [
+{
+"name": "Ore or brine",
+"text": "Kernite, tincal, ulexite and colemanite, or brines.",
+"src": "M60"
+},
+{
+"name": "Boric acid, sodium borate",
+"text": "Kernite is used for boric acid and tincal for sodium borate.",
+"src": "M60"
+},
+{
+"name": "Products",
+"text": "Glass, ceramics, detergents and insulation. Boron is also part of neodymium-iron-boron magnets.",
+"src": "M60 P541"
+}
+],
+"what": {
+"text": "Minerals that contain boron. Lists name either borates (the minerals) or boron (the element).",
+"src": "M60"
+},
+"form": {
+"text": "Traded as borate minerals, boric acid and sodium borates.",
+"src": "M60"
+},
+"lists": {
+"US": 1,
+"EU": 1,
+"Japan": 1,
+"Korea": 0,
+"Korea51": 0
+},
+"usgs": [
+{
+"page": 60,
+"uses": "Three companies in southern California produced borates in 2025, and most of the boron products consumed in the United States were manufactured domestically. Estimated boron production was essentially the same in 2025 compared with production in 2024. U.S. boron production and consumption data were withheld to avoid disclosing company proprietary data. The leading boron producer mined borate ores, which contain the minerals kernite, tincal, and ulexite, by open pit methods and operated associated compound plants. Kernite was used to produce boric acid, tincal was used to produce sodium borate, and ulexite was used as a primary ingredient in the manufacture of a variety of specialty glasses and ceramics. Two companies produced borates from brines extracted through solution-mining techniques. Boron minerals and chemicals were principally consumed in the north-central and eastern United States. In 2025, the glass and ceramics industries remained the leading domestic users of boron products. Boron also was used as a component in abrasives, cleaning products, insecticides, insulation, and in the production of semiconductors.",
+"recycling": "Insignificant.",
+"resources": "Deposits of borates are associated with volcanic activity and arid climates, with the largest economically viable deposits in the Mojave Desert of the United States, the Alpide belt along the southern margin of Eurasia, and the Andean belt of South America. In order of abundance, U.S. deposits consist primarily of tincal, kernite, and borates contained in brines, and to a lesser extent, ulexite and colemanite. About 70% of all deposits in Turkey are colemanite, primarily used in the production of heat-resistant glass. At current levels of consumption, world resources are adequate for the foreseeable future.",
+"substitutes": "The substitution of other materials for boron is possible in detergents, enamels, insulation, and soaps. Sodium percarbonate can replace borates in detergents and requires lower temperatures to undergo hydrolysis, which is an environmental consideration. Some enamels can use other glass-producing substances, such as phosphates. Insulation substitutes include cellulose, foams, and mineral wools. In soaps, sodium and potassium salts of fatty acids can act as cleaning and emulsifying agents."
+}
+]
+},
+{
+"name": "Caesium",
+"slug": "caesium",
+"symbol": "Cs",
+"z": [
+55
+],
+"kind": "Metal",
+"steps": [
+{
+"name": "Ore",
+"text": "Pollucite, found in lithium-rich pegmatite rock.",
+"src": "M68"
+},
+{
+"name": "Compounds",
+"text": "Caesium carbonate and hydroxide lead by quantity.",
+"src": "M68"
+},
+{
+"name": "Products",
+"text": "Catalysts, and drilling brines that are rented and recycled.",
+"src": "M68"
+}
+],
+"what": {
+"text": "A soft, reactive metal used in very small amounts. No current primary mine supply is documented by an official source.",
+"src": "M68"
+},
+"form": {
+"text": "Used as compounds: carbonate, hydroxide, formate, iodide.",
+"src": "M68"
+},
+"lists": {
+"US": 1,
+"EU": 0,
+"Japan": 1,
+"Korea": 0,
+"Korea51": 0
+},
+"usgs": [
+{
+"page": 68,
+"uses": "In 2025, no cesium was mined domestically, and the United States was 100% net import reliant for cesium minerals. Pollucite, mainly found in association with lithium-rich, lepidolite-bearing or petalite-bearing zoned granite pegmatites, is the principal cesium ore mineral. Cesium is used in relatively small-scale applications, using only a few grams for most applications. Owing to the lack of global availability of cesium, many applications have used mineral substitutes and the use of primary cesium in any particular application may no longer be viable. On the basis of consumption by quantity in end-use products, cesium carbonate and hydroxide are the leading cesium products consumed globally, followed by cesium formate, cesium iodide, cesium nitrate, and cesium chloride. Cesium catalysts, such as cesium carbonate and cesium hydroxide, are used largely in industrial processes. Cesium catalysts have largely replaced potassium promoters in high-purity sulfuric acid manufacturing, which may enable lower plant stack emissions and lower ignition temperatures. Additionally, cesium catalysts are primarily used in methyl methacrylate manufacturing in place of conventional cyanide-based processes and are necessary to improve efficiency, lower operating costs, and reduce environmental impacts. Sulfuric acid catalysts and methyl methacrylate may be used in aerospace, automotive, and manufacturing applications. Cesium formate brines are used for high-pressure, high-temperature well drilling for oil and gas exploration and production. Cesium iodide is used primarily in X-ray panel production. Cesium bromide may be used in infrared detectors, optics, photoelectric cells, scintillation counters, and spectrophotometers. Cesium carbonate may be used in the alkylation of organic compounds and in energy conversion devices, such as fuel cells, magneto-hydrodynamic generators, and polymer solar cells. Cesium chloride may be used in analytical chemistry applications as a reagent, in high-temperature solders, as an intermediate in cesium metal production, in isopycnic centrifugation, as a radioisotope in nuclear medicine, as an insect repellent in agricultural applications, and in specialty glasses. Cesium hydroxide may be used as an electrolyte in alkaline storage batteries. Cesium iodide may be used in fluoroscopy equipment as the input phosphor of X-ray image intensifier tubes, and in scintillators. Cesium metal may be used in the production of cesium compounds and photoelectric cells. Cesium nitrate may be used as a colorant and oxidizer in the pyrotechnic industry, in petroleum cracking, in scintillation counters, and in X-ray phosphors. Cesium sulfates may be used in water treatment, fuel cells, and to improve optical quality for scientific instruments. Cesium isotopes, which are obtained as a byproduct in nuclear fission or formed from other isotopes, may be used in electronic, medical, metallurgical, and research applications. Cesium isotopes are used as an atomic resonance frequency standard in atomic clocks, playing a vital role in aircraft guidance systems, global positioning satellites, and internet and cellular telephone transmissions. Cesium-131 was used in medical products for treatment of various cancers. Cesium-137 may be used in industrial gauges, in mining and geophysical instruments, and for sterilization of food, sewage, and surgical equipment. Because of the danger posed by the radiological properties of cesium-137, Congress set a goal for the National Nuclear Security Administration to eliminate cesium-137 blood irradiators by 2027 in the United States. Alternatives, including X-ray irradiators, have been developed with similar capabilities and have been partially implemented.",
+"recycling": "Cesium formate brines are typically rented by oil and gas exploration clients. After completion of the well, the used cesium formate brine is returned and reprocessed for subsequent drilling operations. Cesium formate brines are recycled, recovering nearly 85% of the brines for recycling to be reprocessed for further use. Cesium iodide is recycled from radiography panels and used in the production of new panels.",
+"resources": "Cesium is associated with lithium-bearing pegmatites worldwide, and cesium resources have been identified in Australia, Canada, Namibia, the United States, and Zimbabwe. In the United States, pollucite occurs in pegmatites in Alaska, Maine, and South Dakota. Lower concentrations occur in brines in Chile and China and in geothermal systems in China, Germany, and India. China was estimated to have cesium-rich deposits of geyserite, lepidolite, and pollucite, with concentrations highest in Yichun, Jiangxi Province, although no resource, reserve, or production estimates were available. Cesium-bearing clays have been identified in Laos and in situ extraction was being researched.",
+"substitutes": "Cesium and rubidium can be used interchangeably in many applications because they have similar physical properties and atomic radii. Cesium, however, is more electropositive than rubidium, making it a preferred material for some applications. Rubidium is mined from similar deposits in smaller quantities as a byproduct of cesium production in pegmatites and as a byproduct of lithium production from lepidolite mining and processing, making it no more readily available than cesium."
+}
+]
+},
+{
+"name": "Chromium",
+"slug": "chromium",
+"symbol": "Cr",
+"z": [
+24
+],
+"kind": "Metal",
+"steps": [
+{
+"name": "Ore",
+"text": "Chromite.",
+"src": "M70"
+},
+{
+"name": "Ferrochromium",
+"text": "An alloy of iron and chromium, used mainly by stainless steel makers.",
+"src": "M70"
+},
+{
+"name": "Stainless steel, superalloys",
+"text": "No substitute in either use.",
+"src": "M70"
+}
+],
+"what": {
+"text": "The metal that makes steel stainless. The ore mineral is chromite.",
+"src": "M70"
+},
+"form": {
+"text": "Traded as chromite ore, ferrochromium, chromium chemicals and metal.",
+"src": "M70"
+},
+"lists": {
+"US": 1,
+"EU": 0,
+"Japan": 1,
+"Korea": 1,
+"Korea51": 1
+},
+"usgs": [
+{
+"page": 70,
+"uses": "In 2025, the United States consumed an estimated 4% of world chromite ore production in various forms of imported materials, such as chromite ore, chromium chemicals, ferrochromium, chromium metal, and stainless steel. Imported chromite ore was consumed by one company to produce chromium chemicals. Stainless-steel and heat-resisting-steel producers were the leading consumers of ferrochromium. Stainless steels and superalloys require the addition of chromium via chromium-containing scrap, chromium metal, or ferrochromium. The value of chromium material consumption was estimated to be $720 million in 2025 (as measured by the value of net imports, excluding stainless steel), which was a 15% decrease from $852 million in 2024.",
+"recycling": "In 2025, recycled chromium (contained in reported stainless-steel scrap receipts) accounted for 21% of apparent consumption.",
+"resources": "World resources are greater than 12 billion tons of shipping-grade chromite, sufficient to meet conceivable demand for centuries. World chromium resources are heavily geographically concentrated (95%) in Kazakhstan and southern Africa; United States chromium resources are mostly in the Stillwater Complex in Montana.",
+"substitutes": "Chromium has no substitute in stainless steel, the leading end use, or in superalloys, the major strategic end use. Chromium-containing scrap can substitute for ferrochromium in some metallurgical uses."
+}
+]
+},
+{
+"name": "Cobalt",
+"slug": "cobalt",
+"symbol": "Co",
+"z": [
+27
+],
+"kind": "Metal",
+"steps": [
+{
+"name": "Ore",
+"text": "Copper-cobalt or nickel ores, made into concentrate by crushing, grinding and flotation.",
+"src": "P152"
+},
+{
+"name": "Intermediate",
+"text": "Leaching, sometimes after roasting or smelting.",
+"src": "P152"
+},
+{
+"name": "Refined metal or chemicals",
+"text": "Solutions are purified by precipitation, solvent extraction or electrowinning.",
+"src": "P152"
+},
+{
+"name": "Products",
+"text": "Lithium-ion batteries (the leading use worldwide), superalloys, cutting tools.",
+"src": "M74"
+}
+],
+"what": {
+"text": "A metal used in battery cathodes and in alloys that keep strength at high temperature.",
+"src": "M74"
+},
+"form": {
+"text": "Traded as intermediates (such as hydroxide), oxides, sulphate, metal and powder.",
+"src": "M74"
+},
+"by": {
+"text": "Usually produced with copper or nickel.",
+"src": "P152 M74"
+},
+"lists": {
+"US": 1,
+"EU": 1,
+"Japan": 1,
+"Korea": 1,
+"Korea51": 1
+},
+"usgs": [
+{
+"page": 74,
+"uses": "In 2025, the Eagle Mine, a nickel-copper mine in Michigan, produced cobalt-bearing nickel concentrate, which was exported to Canada or overseas for processing. Most U.S. cobalt supply consisted of imports and secondary (scrap) materials. About five companies in the United States produced cobalt chemicals. An estimated 51% of cobalt consumed in the United States was used in superalloys, mainly for aircraft gas turbine engines; 25% in a variety of chemical applications; 15% in various other metallic applications; and 9% in cemented carbides for cutting and wear-resistant applications. The total estimated value of cobalt consumed in 2025 was $320 million.",
+"recycling": "In 2025, cobalt content of purchased scrap represented 25% of estimated cobalt consumption.",
+"resources": "Identified cobalt resources of the United States are estimated to be about 1 million tons. Most of these resources are in Minnesota. Other notable occurrences are in Alaska, California, Idaho, Michigan, Missouri, Montana, Oregon, and Pennsylvania. Identified world terrestrial cobalt resources are about 25 million tons, the vast majority of which are in sediment-hosted stratiform copper deposits in Congo (Kinshasa) and Zambia; nickel-bearing laterite deposits in Australia and nearby island countries and Cuba; and magmatic nickel-copper sulfide deposits of mafic and ultramafic rocks in Australia, Canada, Russia, and the United States. An estimated 5 billion tons of cobalt is contained globally in sea floor polymetallic nodules.",
+"substitutes": "Depending on the application, substitution for cobalt could result in a loss in product performance or increased cost. The cobalt content of lithium-ion batteries, the leading global use for cobalt, was being decreased; cobalt-free substitutes that use iron and phosphorus held significant market share in China. Potential substitutes in other applications include barium or strontium ferrites, neodymium-iron-boron alloys, or nickel-iron alloys in magnets; cerium, iron, lead, manganese, or vanadium in paints; cobalt-iron-copper or iron-copper in diamond tools; copper-iron-manganese for curing unsaturated polyester resins; iron, iron-cobalt-nickel, nickel, ceramic-metallic composites (cermets), or ceramics in cutting and wear-resistant materials; nickel-base alloys or ceramics in jet engines; nickel in petroleum catalysts; rhodium in hydroformylation catalysts; and titanium-base alloys in prosthetics."
+}
+]
+},
+{
+"name": "Coking coal",
+"slug": "coking-coal",
+"symbol": "C",
+"z": [
+6
+],
+"kind": "Rock",
+"steps": [
+{
+"name": "Metallurgical coal",
+"text": "Mined.",
+"src": "E"
+},
+{
+"name": "Coke",
+"text": "Heated without air in a coke oven, which leaves nearly pure carbon.",
+"src": "E"
+},
+{
+"name": "Pig iron and steel",
+"text": "Coke is fuel and reducing agent in the blast furnace.",
+"src": "E"
+}
+],
+"what": {
+"text": "A low-ash, low-sulphur bituminous coal used to make coke for steel. It is chosen for its behaviour in the oven, not for an element it contains.",
+"src": "E"
+},
+"form": {
+"text": "Traded inside a customs code for all bituminous coal, so coal for power stations is counted too.",
+"src": "-"
+},
+"lists": {
+"US": 1,
+"EU": 1,
+"Japan": 0,
+"Korea": 0,
+"Korea51": 0
+},
+"usgs": []
+},
+{
+"name": "Copper",
+"slug": "copper",
+"symbol": "Cu",
+"z": [
+29
+],
+"kind": "Metal",
+"steps": [
+{
+"name": "Concentrate",
+"text": "Ore is mined and concentrated.",
+"src": "M76"
+},
+{
+"name": "Refined cathode",
+"text": "Smelting and electrolytic refining, or electrowinning straight from solution.",
+"src": "M76"
+},
+{
+"name": "Wire, sheet, foil",
+"text": "Brass mills and rod mills shape the metal.",
+"src": "M76"
+},
+{
+"name": "Products",
+"text": "Buildings, electrical goods, machinery and vehicles.",
+"src": "M76"
+}
+],
+"what": {
+"text": "A metal used wherever electricity is carried, and in buildings.",
+"src": "M76"
+},
+"form": {
+"text": "Traded as concentrate, unrefined and refined metal, wire, sheet and foil, and scrap.",
+"src": "M76"
+},
+"lists": {
+"US": 1,
+"EU": 1,
+"Japan": 0,
+"Korea": 1,
+"Korea51": 1
+},
+"usgs": [
+{
+"page": 76,
+"uses": "In 2025, the recoverable copper content of U.S. mine production was an estimated 1.0 million tons, a decrease of 5% from that in 2024, and was valued at an estimated $11 billion, 10% greater than $10.0 billion in 2024. Arizona was the leading copper-producing State and accounted for approximately 70% of domestic output; copper was also mined in Alaska, Michigan, Missouri, Montana, Nevada, New Mexico, and Utah. Copper was recovered or processed at 26 mines (17 of which accounted for more than 99% of mine production), 2 primary smelters, 2 secondary smelters, 2 primary electrolytic refineries, 14 electrowon refineries, and 4 secondary refineries. Refined copper and scrap were consumed at about 30 brass mills, 14 rod mills, and several hundred foundries and miscellaneous manufacturers. According to the Copper Development Association, copper and copper alloy products were used in building construction, 42%; electrical and electronic products, 23%; transportation equipment, 18%; consumer and general products, 10%; and industrial machinery and equipment, 7%.",
+"recycling": "Old (post-consumer) scrap, converted to refined metal, alloys, and other forms, provided an estimated 160,000 tons of copper in 2025, and an estimated 760,000 tons of copper was recovered from new (manufacturing) scrap derived from fabricating operations. Brass and wire-rod mills accounted for approximately 80% of the total copper recovered from scrap. Copper recovered from scrap contributed about 30% of the U.S. copper supply.",
+"resources": "The most recent USGS assessment of global copper resources indicated that, as of 2015, identified resources contained 1.5 billion tons of unextracted copper (2.1 billion tons when past production of 600 million tons is included) and undiscovered resources contained an estimated 3.5 billion tons of copper.",
+"substitutes": "Aluminum substitutes for copper in automobile radiators, cooling and refrigeration tube, electrical equipment, and power cable. Optical fiber substitutes for copper in telecommunications applications, and plastics substitute for copper in drain pipe, plumbing fixtures, and water pipe. Titanium and steel are used in heat exchangers."
+}
+]
+},
+{
+"name": "Feldspar",
+"slug": "feldspar",
+"symbol": "KAlSi3O8",
+"z": [
+19
+],
+"kind": "Mineral",
+"steps": [
+{
+"name": "Ore",
+"text": "Mined, with mica and silica sand sometimes recovered too.",
+"src": "M82"
+},
+{
+"name": "Ground feldspar",
+"text": "About 20 mesh for glass and 200 mesh or finer for ceramics.",
+"src": "M82"
+},
+{
+"name": "Products",
+"text": "Works as a flux in ceramics and glass.",
+"src": "M82"
+}
+],
+"what": {
+"text": "A group of common rock-forming minerals, used as they are after grinding.",
+"src": "M82"
+},
+"form": {
+"text": "Traded as ground mineral.",
+"src": "M82"
+},
+"lists": {
+"US": 0,
+"EU": 1,
+"Japan": 0,
+"Korea": 0,
+"Korea51": 0
+},
+"usgs": [
+{
+"page": 82,
+"uses": "In 2025, the quantity of domestic feldspar production was estimated to be 440,000 tons with a value of $49 million. Feldspar was mined by six companies operating eight mines and beneficiating facilities: four in North Carolina, two in California, and one each in Idaho and Virginia. In addition to feldspar, processors reported recovery of mica and silica sand. Two companies produced nepheline syenite in Arkansas, but production data were not available. Feldspar is ground to about 20 mesh for glassmaking and to 200 mesh or finer for most ceramic and filler applications. In glass and pottery, feldspar and nepheline syenite function as a flux. Ceramics, pottery, and miscellaneous applications accounted for 53% of end-use distribution of domestic feldspar, and glass manufacturing including fiberglass for home insulation, flat glass, glass containers, and specialty glass accounted for the remaining 47%.",
+"recycling": "Feldspar and nepheline syenite are not recycled by producers; however, glass container producers use cullet (recycled container glass), thereby reducing feldspar and nepheline syenite consumption.",
+"resources": "Identified and undiscovered resources of feldspar are more than adequate to meet anticipated world demand. Quantitative data on resources of feldspar existing in feldspathic sands, granites, and pegmatites generally have not been compiled. Ample geologic evidence indicates that resources are large, although not always conveniently accessible to the principal centers of consumption.",
+"substitutes": "Imported nepheline syenite was the major alternative material for feldspar. Feldspar can be replaced in some of its end uses by clays, electric furnace slag, feldspar-silica mixtures, pyrophyllite, spodumene, or talc."
+}
+]
+},
+{
+"name": "Fluorspar",
+"slug": "fluorspar",
+"symbol": "CaF2",
+"z": [
+9
+],
+"kind": "Mineral",
+"steps": [
+{
+"name": "Ore",
+"text": "Mined and concentrated, by flotation for acid grade.",
+"src": "P206"
+},
+{
+"name": "Hydrogen fluoride",
+"text": "Acid-grade fluorspar is the feedstock.",
+"src": "M84 P183"
+},
+{
+"name": "Fluorine chemicals",
+"text": "Refrigerants, fluoropolymers and aluminium fluoride.",
+"src": "M84 P181"
+}
+],
+"what": {
+"text": "The mineral calcium fluoride, the main source of fluorine.",
+"src": "M84 P183"
+},
+"form": {
+"text": "Traded in metallurgical and acid grades, and further along as hydrogen fluoride.",
+"src": "P183"
+},
+"lists": {
+"US": 1,
+"EU": 1,
+"Japan": 1,
+"Korea": 0,
+"Korea51": 1
+},
+"usgs": [
+{
+"page": 84,
+"uses": "Significant U.S. fluorspar (calcium fluoride, CaF2) mine production has not been reported since 1995. In 2025, one company likely processed and sold fluorspar from stockpiles produced as a byproduct of its limestone quarrying operation in Cave-In-Rock, IL; however, production data were not available. A second company continued construction of a fluorspar mine and lumps-processing plant in Utah, with completion anticipated by yearend. Excluding sales from stockpiled fluorspar, the United States was 100% net import reliant for fluorspar. U.S. fluorspar consumption was satisfied mostly by imports. Domestically, CaF2 was used in the production of anhydrous hydrogen fluoride (HF) in Louisiana and Texas and was by far the leading use for acid-grade fluorspar. Aqueous HF is the primary feedstock for the manufacture of virtually all fluorine-bearing chemicals, particularly refrigerants and fluoropolymers, and chemicals used in the processing of primary aluminum and uranium. HF was also used as a catalyst in the petrochemical industry and essential in the cleaning and etching process during semiconductor manufacturing. Other uses of fluorspar were in cement production, in enamels, as a flux in steelmaking, in glass manufacture, in iron and steel casting, and in welding rod coatings. The U.S. Department of Energy continued to produce aqueous HF as a byproduct of the conversion of depleted uranium hexafluoride to depleted uranium oxide at plants in Paducah, KY, and Portsmouth, OH; the aqueous HF was sold into the commercial market. One company in Aurora, NC, produced HF from fluorosilicic acid (FSA). In 2025, an estimated 45,000 tons of FSA, equivalent to about 73,000 tons of fluorspar grading 100% CaF2, was recovered from three phosphoric acid plants that processed phosphate rock.",
+"recycling": "Synthetic fluorspar may be produced from neutralization of waste in the enrichment of uranium, petroleum alkylation, and stainless-steel pickling; however, undesirable impurities constrain its use. Primary aluminum producers recycle HF and fluorides from smelting operations.",
+"resources": "Large quantities of fluorine are present in phosphate rock. Current U.S. reserves of phosphate rock are estimated to be 1 billion tons, containing about 72 million tons of 100% fluorspar equivalent assuming an average fluorine content of 3.5% in the phosphate rock. World reserves of phosphate rock are estimated to be 74 billion tons, containing about 5 billion tons of 100% fluorspar equivalent.",
+"substitutes": "FSA has been used as an alternative to fluorspar in the production of AlF3 and HF. Aluminum smelting dross, borax, calcium chloride, iron oxides, manganese ore, silica sand, and titanium dioxide have been used as substitutes for fluorspar fluxes."
+}
+]
+},
+{
+"name": "Gallium",
+"slug": "gallium",
+"symbol": "Ga",
+"z": [
+31
+],
+"kind": "Metal",
+"steps": [
+{
+"name": "Source",
+"text": "Bauxite holds about 50 grams per tonne.",
+"src": "M86"
+},
+{
+"name": "Low-purity gallium",
+"text": "Recovered while bauxite is processed.",
+"src": "M86"
+},
+{
+"name": "High-purity gallium",
+"text": "Refined from primary metal and factory scrap.",
+"src": "M86"
+},
+{
+"name": "Wafers and chips",
+"text": "Gallium arsenide and gallium nitride, for radio chips, LEDs and lasers.",
+"src": "M86 P263"
+}
+],
+"what": {
+"text": "A soft metal recovered from the ores of other metals. A small quantity supports a large part of the chip industry.",
+"src": "M86 P263"
+},
+"form": {
+"text": "Traded as low-purity metal, high-purity metal, and wafers.",
+"src": "M86"
+},
+"by": {
+"text": "Mostly a by-product of processing bauxite, and the rest of zinc residues.",
+"src": "M86"
+},
+"lists": {
+"US": 1,
+"EU": 1,
+"Japan": 1,
+"Korea": 1,
+"Korea51": 1
+},
+"usgs": [
+{
+"page": 86,
+"uses": "No domestic primary (low-purity, unrefined) gallium has been recovered since 1987. Globally, primary gallium is recovered predominantly as a byproduct of processing bauxite ores. Gallium may also be recovered as a byproduct of processing zinc ores. One company in New York recovered and refined high-purity gallium from imported primary low-purity gallium metal and new scrap. In 2025, the value of imports of gallium metal was an estimated $15 million, and the value of gallium arsenide (GaAs) wafer imports was an estimated $120 million. GaAs was used to manufacture compound semiconductor wafers used in integrated circuits (ICs) and optoelectronic devices, which include laser diodes, light-emitting diodes (LEDs), photodetectors, and solar cells. Gallium nitride (GaN) was used to manufacture ICs and optoelectronic devices; ICs accounted for 73% of domestic gallium consumption, and optoelectronic devices accounted for 26%. Optoelectronic devices were used in aerospace applications, consumer goods, industrial equipment, medical equipment, and telecommunications equipment. Uses of ICs included defense applications, high-performance computers, and telecommunications equipment.",
+"recycling": "Old scrap, none. Substantial quantities of new scrap generated in the manufacture of GaAs-based devices were reprocessed to recover high-purity gallium at one facility in New York.",
+"resources": "Gallium occurs in very small concentrations in ores of other metals. Most gallium is produced as a byproduct of processing bauxite, and the remainder is produced from zinc-processing residues. The average gallium content of bauxite is 50 parts per million. U.S. bauxite deposits consist mainly of subeconomic resources that are not generally suitable for alumina production owing to their high silica content. Some domestic zinc ores contain up to 50 parts per million gallium and could be a significant resource, although no gallium is currently recovered from domestic ores. Gallium contained in world resources of bauxite is estimated to exceed 1 million tons.",
+"substitutes": "Liquid crystals made from organic compounds are used in visual displays as substitutes for LEDs. Silicon-based complementary metal-oxide semiconductor power amplifiers compete with GaAs power amplifiers in midtier third-generation (3G) cellular handsets. Indium phosphide components can be substituted for GaAs-based infrared laser diodes in some specific-wavelength applications, and helium-neon lasers compete with GaAs in visible laser diode applications. Silicon is the principal competitor with GaAs in solar-cell applications. In many defense-related applications, GaAs- and GaN-based ICs are used because of their unique properties, and no effective substitutes exist for GaAs and GaN in these applications. In heterojunction bipolar transistors, GaAs is being replaced in some applications by silicon-germanium."
+}
+]
+},
+{
+"name": "Germanium",
+"slug": "germanium",
+"symbol": "Ge",
+"z": [
+32
+],
+"kind": "Metalloid",
+"steps": [
+{
+"name": "Source",
+"text": "Zinc concentrate, from which a germanium residue is recovered.",
+"src": "M92"
+},
+{
+"name": "Germanium tetrachloride",
+"text": "The residue is chlorinated and distilled.",
+"src": "P302"
+},
+{
+"name": "Dioxide and metal",
+"text": "Further refining.",
+"src": "M92"
+},
+{
+"name": "Products",
+"text": "Fibre optics, infrared optics and solar cells for satellites.",
+"src": "M92 P302"
+}
+],
+"what": {
+"text": "A semiconductor element used where light must pass: fibre optics and infrared lenses.",
+"src": "M92 P302"
+},
+"form": {
+"text": "Traded as metal, germanium dioxide and germanium tetrachloride.",
+"src": "M92"
+},
+"by": {
+"text": "Found in some zinc and lead-zinc-copper ores, and in lignite coal.",
+"src": "M92"
+},
+"lists": {
+"US": 1,
+"EU": 1,
+"Japan": 1,
+"Korea": 0,
+"Korea51": 1
+},
+"usgs": [
+{
+"page": 92,
+"uses": "In 2025, zinc concentrates containing germanium were produced at a mine in Alaska. Some of the germanium-containing concentrates produced in Alaska were exported to a refinery in Canada for processing and germanium recovery in the form of dioxide and tetrachloride. Operations at a mine in Tennessee that also produced germanium-containing zinc concentrates have been suspended since November 2023. Prior to the suspension, the zinc concentrates were sent to a zinc smelter in Clarksville, TN, which recovered the germanium in the form of an intermediate leach concentrate for export. The value of germanium metal and germanium dioxide (gross weight) imported domestically in 2025 was estimated to be $66 million. A company in St. George, UT, produced germanium wafers mostly for solar cells used in satellites from imported and recycled germanium. A company in Quapaw, OK, produced germanium tetrachloride for the production of fiber optics from imported and recycled germanium materials.",
+"recycling": "The United States has the capability to recycle new (preconsumer) and old (postconsumer) germanium scrap. During the manufacture of infrared germanium optics, much of the germanium removed during the machining process is routinely recycled as new scrap. Infrared lenses and windows in decommissioned military equipment also are recycled to recover germanium. Germanium is recycled from certain wastes generated during the manufacture of optical fibers. Germanium wafers used as substrates to produce solar cells also are recycled. Available information was inadequate to make reliable estimates of the amount of secondary germanium produced.",
+"resources": "Germanium reserves data were not widely reported at a mine or country level and thus difficult to quantify. The available resources of germanium are associated with certain zinc and lead-zinc-copper sulfide ores and lignite coal deposits.",
+"substitutes": "Silicon or gallium arsenide substitute for germanium in certain electronic applications. Some metallic compounds can be substituted in high-frequency electronics applications and in some light-emitting-diode applications. Chalcogenide glass has been used as a substitute for germanium metal in infrared applications. Antimony and titanium are substitutes for use as polymerization catalysts."
+}
+]
+},
+{
+"name": "Hafnium",
+"slug": "hafnium",
+"symbol": "Hf",
+"z": [
+72
+],
+"kind": "Metal",
+"steps": [
+{
+"name": "Zircon",
+"text": "Mineral sands.",
+"src": "M218"
+},
+{
+"name": "Separation",
+"text": "Hafnium is chemically separated from zirconium.",
+"src": "P836"
+},
+{
+"name": "Metal",
+"text": "The Kroll process reduces the chloride with magnesium.",
+"src": "P836"
+},
+{
+"name": "Products",
+"text": "Superalloys are the leading use.",
+"src": "M218"
+}
+],
+"what": {
+"text": "A heat-resistant metal always found with zirconium, at about 1 part to 50 in zircon.",
+"src": "P836"
+},
+"form": {
+"text": "Traded as metal, inside a customs code shared by several metals.",
+"src": "M218"
+},
+"by": {
+"text": "Exists as a by-product of zirconium for nuclear use, where the two must be separated.",
+"src": "P836"
+},
+"lists": {
+"US": 1,
+"EU": 1,
+"Japan": 1,
+"Korea": 0,
+"Korea51": 0
+},
+"usgs": [
+{
+"page": 218,
+"uses": "In 2025, one company recovered zircon (zirconium silicate) from surface-mining operations in Florida and Georgia as a coproduct from the mining of heavy-mineral sands, and a second company processed existing mineral sands tailings in California. Zirconium metal and hafnium metal were produced from zirconium chemical intermediates by one producer in Oregon and one in Utah. Zirconium chemicals were produced from domestic and imported materials by the metal producer in Oregon and by at least five other companies. The leading end use for zircon was ceramics. Other primary uses of zircon included foundry sand, refractories, and zirconium chemicals. The leading use of hafnium metal was in superalloys.",
+"recycling": "Companies in Oregon and Utah recycled zirconium from new scrap generated during metal production and fabrication and (or) from post-commercial old scrap. Zircon foundry mold cores and spent or rejected zirconia refractories are often recycled but could not be quantified. Hafnium metal recycling was minimal.",
+"resources": "Resources of zircon in the United States included about 14 million tons associated with titanium resources in heavy-mineral-sand deposits. Phosphate rock and sand and gravel deposits could potentially yield substantial amounts of zircon as a byproduct. World resources of hafnium are associated with those of zircon and baddeleyite. Quantitative estimates of hafnium resources were not available.",
+"substitutes": "Chromite and olivine can substitute for zircon for some foundry applications. Dolomite and spinel refractories can also substitute for zircon in certain high-temperature applications. Niobium (columbium), stainless steel, and tantalum provide some substitution in nuclear applications, and titanium and synthetic materials may substitute in some chemical processing plant applications. Boron or cadmium-silver-indium alloys can substitute for hafnium metal in nuclear control rods. Zirconium can be used interchangeably with hafnium in certain superalloys."
+}
+]
+},
+{
+"name": "Helium",
+"slug": "helium",
+"symbol": "He",
+"z": [
+2
+],
+"kind": "Gas",
+"steps": [
+{
+"name": "Natural gas",
+"text": "Some fields hold recoverable helium.",
+"src": "M100"
+},
+{
+"name": "Crude helium",
+"text": "60% to 80% helium.",
+"src": "M100"
+},
+{
+"name": "Grade-A helium",
+"text": "99.997% helium or more.",
+"src": "M100"
+},
+{
+"name": "Products",
+"text": "Laboratories, chips and fibre optics, lifting gas, MRI scanners.",
+"src": "M100"
+}
+],
+"what": {
+"text": "A gas, not a metal or a mineral. It is taken from natural gas fields.",
+"src": "M100"
+},
+"form": {
+"text": "Traded as crude, gaseous and Grade-A helium.",
+"src": "M100"
+},
+"lists": {
+"US": 0,
+"EU": 1,
+"Japan": 0,
+"Korea": 0,
+"Korea51": 0
+},
+"usgs": [
+{
+"page": 100,
+"uses": "In 2025, sales of Grade-A helium1 (99.997% helium or greater) and gaseous helium (greater than 98% helium) were an estimated 81 million cubic meters (2.9 billion cubic feet) valued at an estimated $970 million. Nine plants produced crude helium (60% to 80% helium), 11 plants produced gaseous helium, 5 plants produced Grade-A helium, and 4 plants purified helium to Grade-A helium from other crude helium sources. Three locations in Texas stored helium in underground caverns. Helium was used for, in decreasing quantity of use, analytical, engineering, lab, science, and specialty gases (22%); controlled atmospheres, fiber optics, and semiconductors (17%); lifting gas (17%); magnetic resonance imaging (15%); aerospace (9%); welding (8%); diving (5%); leak detection (5%); and other applications (2%). Helium-3, which is a rare isotope of helium, was produced at one location in South Carolina via tritium decay. Production data were withheld to avoid disclosing proprietary data. Helium-3 was mainly used for neutron detectors, research, and quantum computing. Rare gases are produced through fractional distillation in air separation units. In 2025, argon was produced from 274 operations in many States. Other rare gases were produced from a small number of operations in seven States. In 2025, estimated sales were 110 million liters for neon, 1.1 billion cubic meters for argon,2 1.5 million liters for krypton, and 100,000 liters for xenon. Neon was used for, in decreasing quantity of use, lamps (53%), semiconductors (32%), plasma displays (12%), and other (3%). Argon was used for welding (66%), steelmaking (20%), electronics (10%), and other (4%). Krypton was used for semiconductors (67%), lamps (20%), insulated glass (10%), and other (3%). Xenon was used for lamps (37%), semiconductors (36%), lasers (13%), medical (6%), and other (8%).",
+"recycling": "In the United States, helium and rare gases used in large-volume applications were seldom recycled. Some low-volume or liquid boil-off recovery systems were used. Closed-loop recycling systems were becoming more common. Some air separation units processed industrial gas streams to increase rare gas recovery.",
+"resources": "The mean volume of recoverable helium within the identified geologic natural gas reservoirs in the United States was estimated to be 8.49 billion cubic meters (306 billion cubic feet) not including helium in storage facilities. Identified helium resources of the world, exclusive of the United States, were estimated to be 31.3 billion cubic meters (1.13 trillion cubic feet). The locations and volumes of major deposits, in billion cubic meters, are Qatar, 10.1; Algeria, 8.2; Russia, 6.8; Canada, 2.0; and China, 1.1. Rare gases are extracted from the atmospheric air.",
+"substitutes": "Nothing substitutes for helium in cryogenic applications if temperatures below −429 degrees Fahrenheit are required. Superconductors, including those in magnetic resonance imaging, are being developed to operate at higher temperatures using nitrogen instead of helium as a coolant. Hydrogen can be substituted for helium in some lighter-than-air applications. Argon and hydrogen can be used as a substitute for helium in diving applications. Argon, helium, and nitrogen can be substituted for each other in welding applications. Helium and rare gases can be substituted for each other in inert-atmosphere uses. Rare gases can be substituted for each other in lighting uses."
+}
+]
+},
+{
+"name": "Indium",
+"slug": "indium",
+"symbol": "In",
+"z": [
+49
+],
+"kind": "Metal",
+"steps": [
+{
+"name": "Source",
+"text": "Zinc smelter residues.",
+"src": "M102 P311"
+},
+{
+"name": "Indium sponge",
+"text": "Indium is taken from solution by cementation.",
+"src": "P311"
+},
+{
+"name": "Refined metal",
+"text": "Electrolytic refining to 99.97% or 99.99%.",
+"src": "P311"
+},
+{
+"name": "Products",
+"text": "Flat screens, solders and semiconductors.",
+"src": "M102"
+}
+],
+"what": {
+"text": "A soft metal that, as indium tin oxide, makes a transparent layer that conducts electricity.",
+"src": "M102"
+},
+"form": {
+"text": "Traded as metal, inside a customs code shared by several metals.",
+"src": "M102"
+},
+"by": {
+"text": "Most often recovered from the zinc mineral sphalerite.",
+"src": "M102"
+},
+"lists": {
+"US": 1,
+"EU": 0,
+"Japan": 1,
+"Korea": 1,
+"Korea51": 1
+},
+"usgs": [
+{
+"page": 102,
+"uses": "Indium was not recovered from ores in the United States in 2025. Several companies produced indium products—including alloys, compounds, high-purity metal, and solders—from imported indium metal. Production of indium tin oxide (ITO) continued to account for most global indium consumption. ITO thin-film coatings were primarily used for electrically conductive purposes in a variety of flat-panel displays—most commonly liquid crystal displays (LCDs). Other indium end uses included alloys and solders, compounds, electrical components and semiconductors, and research. Estimated domestic consumption of refined indium was 220 tons in 2025 and was based on the annual estimated import quantity. There were no readily available recycling or end-use data available for indium. The estimated price for refined indium in 2025 was about $350,000 per ton.",
+"recycling": "Indium is most commonly recovered from ITO scrap in Japan and the Republic of Korea. Indium-containing scrap was recycled domestically; however, data on the quantity of indium recovered from scrap were not available.",
+"resources": "Indium is most commonly recovered from the zinc-sulfide ore mineral sphalerite. The indium content of zinc deposits from which it is recovered ranges from less than 1 part per million to 100 parts per million. Although the geochemical properties of indium are such that it occurs in trace amounts in other base-metal sulfides— particularly chalcopyrite and stannite—indium recovery from most deposits of these minerals was not economic.",
+"substitutes": "Antimony tin oxide coatings have been developed as an alternative to ITO coatings in LCDs and have been successfully annealed to LCD glass; carbon nanotube coatings have been developed as an alternative to ITO coatings in flexible displays, solar cells, and touch screens; poly (3,4-ethylene dioxythiophene) (PEDOT) has also been developed as a substitute for ITO in flexible displays and organic light-emitting diodes; and copper or silver nanowires have been explored as a substitute for ITO in touch screens. Graphene has been developed to replace ITO electrodes in solar cells and also has been explored as a replacement for ITO in flexible touch screens. Researchers have developed a more adhesive zinc oxide nanopowder to potentially replace ITO in LCDs. Hafnium can replace indium in nuclear reactor control rod alloys."
+}
+]
+},
+{
+"name": "Lead",
+"slug": "lead",
+"symbol": "Pb",
+"z": [
+82
+],
+"kind": "Metal",
+"steps": [
+{
+"name": "Concentrate",
+"text": "Mined as lead ore, or with zinc and silver.",
+"src": "M118"
+},
+{
+"name": "Refined lead",
+"text": "From concentrate, or from recycled batteries.",
+"src": "M118"
+},
+{
+"name": "Products",
+"text": "Lead-acid batteries for vehicles and standby power.",
+"src": "M118"
+}
+],
+"what": {
+"text": "A heavy metal used mostly in batteries.",
+"src": "M118"
+},
+"form": {
+"text": "Traded as concentrate, refined metal and scrap.",
+"src": "M118"
+},
+"lists": {
+"US": 1,
+"EU": 0,
+"Japan": 0,
+"Korea": 1,
+"Korea51": 1
+},
+"usgs": [
+{
+"page": 118,
+"uses": "Lead was produced domestically by five lead mines in Missouri plus as a byproduct at two zinc mines in Alaska and two silver mines in Idaho. The value of recoverable lead from ore mined in 2025 was an estimated $650 million, 8% less than that in 2024. Nearly all lead concentrate production has been exported since the last primary lead refinery closed in 2013. The value of the secondary lead produced in 2025 was $2.4 billion, a 4% decrease from that in 2024. The lead-acid battery industry accounted for an estimated 67% of U.S. apparent consumption of lead during 2025. Lead-acid batteries were primarily used as starting-lighting-ignition (SLI) batteries for automobiles, as industrial-type batteries for standby power for computer and telecommunications networks, and for motive power.",
+"recycling": "In 2025, an estimated 1 million tons of secondary lead was produced, an amount equivalent to 70% of apparent domestic consumption. Nearly all secondary lead was recovered from old scrap, mostly lead-acid batteries.",
+"resources": "Identified world lead resources total more than 2 billion tons. In recent years, significant lead resources have been identified in association with zinc and (or) silver or copper deposits in Australia, China, Ireland, Mexico, Peru, Portugal, Russia, and the United States (Alaska).",
+"substitutes": "Substitution by plastics has reduced the use of lead in cable covering and cans. Tin has replaced lead in solder for potable water systems. The electronics industry has moved toward lead-free solders and flat-panel displays that do not require lead shielding. Steel and zinc are common substitutes for lead in wheel weights."
+}
+]
+},
+{
+"name": "Lithium",
+"slug": "lithium",
+"symbol": "Li",
+"z": [
+3
+],
+"kind": "Metal",
+"steps": [
+{
+"name": "Brine or hard rock",
+"text": "Brine is pumped from under salt flats, or spodumene is mined.",
+"src": "P359 P372"
+},
+{
+"name": "Concentrate",
+"text": "Brine is evaporated in ponds. Spodumene is crushed and concentrated.",
+"src": "P366 P372"
+},
+{
+"name": "Carbonate or hydroxide",
+"text": "Chemical plants make battery and technical grades.",
+"src": "P366 M122"
+},
+{
+"name": "Products",
+"text": "Batteries take an estimated 88% of world use.",
+"src": "M122"
+}
+],
+"what": {
+"text": "A very light metal. Battery makers buy its compounds, carbonate and hydroxide.",
+"src": "M122 P359"
+},
+"form": {
+"text": "Traded as spodumene concentrate, lithium carbonate and lithium hydroxide.",
+"src": "M122 P372"
+},
+"lists": {
+"US": 1,
+"EU": 1,
+"Japan": 1,
+"Korea": 1,
+"Korea51": 1
+},
+"usgs": [
+{
+"page": 122,
+"uses": "Commercial-scale lithium production in the United States was from a continental brine operation in Nevada. Two companies produced a wide range of downstream lithium compounds in the United States from domestic or imported lithium carbonate, lithium chloride, and lithium hydroxide. Domestic production data were withheld to avoid disclosing company proprietary data. Although lithium uses vary by location, global end uses were estimated as follows: batteries, 88%; ceramics and glass, 4%; lubricating greases, 2%; air treatment, 1%; continuous casting mold flux powders, 1%; medical, 1%; and other uses, 3%. Lithium consumption for batteries increased significantly owing to the use of rechargeable lithium batteries in the growing market for electric vehicles (EVs), energy grid storage applications, portable electronic devices, and electric tools. Lithium minerals were used directly as mineral concentrates in ceramics and glass applications.",
+"recycling": "Construction of lithium battery recycling plants continued throughout 2025. Automobile companies and battery recyclers partnered to supply the automobile industry with a source of battery materials.",
+"resources": "Owing to continuing exploration, measured and indicated lithium resources have increased substantially worldwide and total about 150 million tons. Measured and indicated lithium resources in the United States—from continental brines, claystone, geothermal brines, hectorite, oilfield brines, and pegmatites—are 30 million tons. Measured and indicated lithium resources in other countries have been revised to 120 million tons. Resources are distributed as follows: Argentina, 28 million tons; Bolivia, 23 million tons; Chile, 13 million tons; Australia, 10 million tons; China, 10 million tons; Germany, 8.9 million tons; Canada, 8.1 million tons; Congo (Kinshasa), 3 million tons; Mexico, 1.7 million tons; Brazil, 1.4 million tons; Czechia, 1.3 million tons; Mali, 1.2 million tons; Serbia, 1.2 million tons; France, 1 million tons; Peru, 1 million tons; Russia, 1 million tons; Zimbabwe, 860,000 tons; Spain, 320,000 tons; Portugal, 260,000 tons; Namibia, 230,000 tons; Ghana, 200,000 tons; United Kingdom, 61,000 tons; Austria, 60,000 tons; Finland, 55,000 tons; and Kazakhstan, 45,000 tons.",
+"substitutes": "Substitution for lithium compounds is possible in batteries, ceramics, greases, and manufactured glass. Examples are calcium, magnesium, mercury, and zinc as anode material in primary batteries; calcium and aluminum soaps as substitutes for stearates in greases; and sodic and potassic fluxes in ceramics and glass manufacture."
+}
+]
+},
+{
+"name": "Magnesium",
+"slug": "magnesium",
+"symbol": "Mg",
+"z": [
+12
+],
+"kind": "Metal",
+"steps": [
+{
+"name": "Brine, magnesite or dolomite",
+"text": "Resources are very large and widespread.",
+"src": "M126"
+},
+{
+"name": "Metal",
+"text": "From brine by electrolysis. Other routes are used elsewhere.",
+"src": "M126"
+},
+{
+"name": "Products",
+"text": "Castings for cars, aluminium alloys, and removing sulphur from steel.",
+"src": "M126"
+}
+],
+"what": {
+"text": "A light metal. Lists may mean the metal, or the mineral magnesite.",
+"src": "M124 M126"
+},
+"form": {
+"text": "Traded as metal, magnesia, magnesite and magnesium salts.",
+"src": "M124 M126"
+},
+"lists": {
+"US": 1,
+"EU": 1,
+"Japan": 1,
+"Korea": 1,
+"Korea51": 1
+},
+"usgs": [
+{
+"page": 124,
+"uses": "In 2025, most U.S. magnesium compounds were produced from seawater and natural brines. The value of shipments of all types of magnesium compounds (excluding magnesium chloride) was estimated to be $350 million compared with $349 million in 2024. Magnesium compounds were recovered from seawater by one company in California and another company in Delaware, from well brines by one company in Michigan, and from lake brines by two companies in Utah. Magnesite was mined by one company in Nevada. One company in Washington sold and processed stockpiled olivine. In July, a U.S. magnesia producer acquired another manufacturer of magnesia-based products that operated a magnesite mine in Nevada. In the United States, about 78% of magnesium compounds were consumed in the form of caustic-calcined magnesia, magnesium chloride, magnesium hydroxide, and magnesium sulfates across the following industries and uses, in descending order of quantity, environmental, deicing, chemical, and agricultural. The remaining magnesium compounds were consumed for refractories in the form of dead-burned magnesia, fused magnesia, and olivine.",
+"recycling": "Some magnesia-based refractories are recycled as construction aggregate, reused in refractory, and as foundry sand.",
+"resources": "Resources from which magnesium compounds can be recovered range from large to virtually unlimited and are globally widespread. Identified world magnesite and brucite resources total 13 billion tons and several million tons, respectively. Resources of dolomite, forsterite, magnesium-bearing evaporite minerals, and magnesia-bearing brines are estimated to constitute a resource of billions of tons. Magnesium hydroxide can be recovered from seawater. Serpentine could be used as a source of magnesia but global resources, including in tailings of asbestos mines, have not been quantified but are estimated to be very large.",
+"substitutes": "Alumina, chromite, and silica substitute for magnesia in some refractory applications."
+},
+{
+"page": 126,
+"uses": "One company in Utah had a smelter to recover primary magnesium from brines from the Great Salt Lake in Utah by an electrolytic process but production was reported to have stopped in 2022. Secondary magnesium was recovered from scrap at smelters that produced magnesium ingot and castings and from aluminum alloy scrap at secondary aluminum smelters. In 2025, an estimated 69% of primary magnesium consumption was used in castings, principally for the automotive industry. Aluminum-base alloys that were used for packaging, transportation, and other applications accounted for an estimated 15% of consumption; desulfurization of iron and steel, 9%; and all other uses, 7%. About 58% of secondary magnesium was estimated to be used in aluminum alloys, and about 42% was consumed for structural uses.",
+"recycling": "In 2025, about 26,000 tons of secondary magnesium was recovered from old scrap and 82,000 tons was recovered from new scrap. Aluminum-base alloys accounted for about 53% of the secondary magnesium recovered, and magnesium-based castings, ingot, and other materials accounted for about 47%.",
+"resources": "Resources from which magnesium may be recovered range from large to virtually unlimited and are globally widespread. Resources of dolomite, serpentine, and magnesium-bearing evaporite minerals are enormous. Magnesium-bearing brines are estimated to constitute a resource in the billions of tons, and magnesium could be recovered from seawater along world coastlines.",
+"substitutes": "Aluminum and zinc may substitute for magnesium in castings and wrought products. The relatively light weight of magnesium is an advantage over aluminum and zinc in castings and wrought products in most applications; however, its high cost is a disadvantage relative to these substitutes. For iron and steel desulfurization, calcium carbide may be used instead of magnesium. Magnesium is preferred to calcium carbide for desulfurization of iron and steel because calcium carbide produces acetylene in the presence of water."
+}
+]
+},
+{
+"name": "Manganese",
+"slug": "manganese",
+"symbol": "Mn",
+"z": [
+25
+],
+"kind": "Metal",
+"steps": [
+{
+"name": "Ore",
+"text": "South Africa holds an estimated 70% of world resources.",
+"src": "M128"
+},
+{
+"name": "Ferroalloys",
+"text": "High-carbon ferromanganese and silicomanganese are smelted in furnaces.",
+"src": "P384"
+},
+{
+"name": "Products",
+"text": "Steel, and dry-cell batteries, feed and fertiliser.",
+"src": "M128 P384"
+}
+],
+"what": {
+"text": "A metal used mainly to make steel, in the form of alloys with iron.",
+"src": "P384 M128"
+},
+"form": {
+"text": "Traded as ore, ferromanganese, silicomanganese, dioxide and metal.",
+"src": "P382"
+},
+"lists": {
+"US": 1,
+"EU": 1,
+"Japan": 1,
+"Korea": 1,
+"Korea51": 1
+},
+"usgs": [
+{
+"page": 128,
+"uses": "Manganese ore containing 20% or more manganese has not been produced domestically since 1970. Manganese ore was consumed mainly by five companies: three companies produced manganese dioxide for pig iron manufacture, and two companies produced silicomanganese and ferromanganese. Other companies consumed ore for nonmetallurgical purposes, such as in the production of animal feed, brick colorant, dry cell batteries, and fertilizers.",
+"recycling": "Manganese was recycled incidentally as a constituent of ferrous and nonferrous scrap; however, scrap recovery specifically for manganese was negligible. Manganese is recovered along with iron from steel slag.",
+"resources": "Land-based manganese resources are large but irregularly distributed; those in the United States are very low grade and have potentially high extraction costs. South Africa accounts for an estimated 70% of the world’s manganese resources.",
+"substitutes": "Manganese has no satisfactory substitute in its major applications."
+}
+]
+},
+{
+"name": "Molybdenum",
+"slug": "molybdenum",
+"symbol": "Mo",
+"z": [
+42
+],
+"kind": "Metal",
+"steps": [
+{
+"name": "Concentrate",
+"text": "Molybdenum sulphide.",
+"src": "M134"
+},
+{
+"name": "Molybdic oxide",
+"text": "Made in roasting plants.",
+"src": "M134"
+},
+{
+"name": "Ferromolybdenum, powder, chemicals",
+"text": "Intermediate products made from the oxide.",
+"src": "M134"
+},
+{
+"name": "Products",
+"text": "Steel, cast iron and superalloys.",
+"src": "M134"
+}
+],
+"what": {
+"text": "A metal with a very high melting point, added to steel for strength.",
+"src": "M134"
+},
+"form": {
+"text": "Traded as concentrate, oxide, ferromolybdenum and metal.",
+"src": "M134"
+},
+"by": {
+"text": "Mined alone or as a by-product of copper.",
+"src": "M134"
+},
+"lists": {
+"US": 0,
+"EU": 0,
+"Japan": 1,
+"Korea": 1,
+"Korea51": 1
+},
+"usgs": [
+{
+"page": 134,
+"uses": "Total estimated U.S. mine production of molybdenum concentrate increased by 18% to 40,000 tons of molybdenum content in 2025 compared with 34,000 tons in 2024. Molybdenum concentrate production at primary molybdenum mines continued at two operations in Colorado, and molybdenum concentrate production from mines where molybdenum was a byproduct continued at seven operations (four in Arizona and one each in Montana, Nevada, and Utah). Three roasting plants converted molybdenum concentrate to molybdic oxide, from which intermediate products, such as ferromolybdenum, metal powder, and various chemicals, were produced. Molybdenum is a refractory metallic element used principally as an alloying agent in cast iron, steel, and superalloys and is also used in numerous chemical applications, including catalysts, lubricants, and pigments.",
+"recycling": "Molybdenum is recycled as a component of catalysts, ferrous scrap, and superalloy scrap. Revert scrap comes from steelmaking remnants, new scrap is generated by steel mill customers and recycled by processors, and old scrap consists of molybdenum-bearing alloys recycled after their service life. The amount of molybdenum recycled as part of new and old steel and other scrap may be as much as 30% of the apparent supply of molybdenum. There are no separate recovery processes for the refining of secondary molybdenum from its alloys, but the molybdenum content of the recycled alloys is significant and reused.",
+"resources": "Identified resources of molybdenum in the United States are about 5.4 million tons and, in the rest of the world, about 20 million tons. Molybdenum occurs as the principal metal sulfide in large low-grade porphyry molybdenum deposits and as an associated metal sulfide in low-grade porphyry copper deposits. Resources of molybdenum are adequate to supply world needs for the foreseeable future.",
+"substitutes": "There is little substitution for molybdenum in its major application in steels and cast irons. In fact, because of the availability and versatility of molybdenum, industry has sought to develop new materials that benefit from its alloying properties. Potential substitutes include boron, chromium, niobium (columbium), and vanadium in alloy steels; tungsten in tool steels; graphite, tantalum, and tungsten for refractory materials in high-temperature electric furnaces; and cadmium-red, chrome-orange, and organic-orange pigments for molybdenum orange."
+}
+]
+},
+{
+"name": "Natural graphite",
+"slug": "natural-graphite",
+"symbol": "C",
+"z": [
+6
+],
+"kind": "Mineral",
+"steps": [
+{
+"name": "Ore",
+"text": "Flake is mined from metamorphic rock and lump from veins.",
+"src": "P331"
+},
+{
+"name": "Concentrate",
+"text": "Crushed ore is washed, screened and floated, and sometimes leached.",
+"src": "P337"
+},
+{
+"name": "Battery anode material",
+"text": "Purified, shaped into round particles and coated.",
+"src": "-"
+},
+{
+"name": "Products",
+"text": "Batteries, refractory bricks, steelmaking, brake linings and lubricants.",
+"src": "M96"
+}
+],
+"what": {
+"text": "A soft form of carbon that conducts electricity. Natural graphite is mined. Synthetic (artificial) graphite is made from other carbon materials and is a different supply chain.",
+"src": "P331"
+},
+"form": {
+"text": "Three natural types: amorphous, flake, and lump or chip. Flake is the type used for battery anodes.",
+"src": "P331"
+},
+"lists": {
+"US": 1,
+"EU": 1,
+"Japan": 1,
+"Korea": 1,
+"Korea51": 1
+},
+"usgs": [
+{
+"page": 96,
+"uses": "In 2025, no natural graphite was produced domestically in the United States. Domestic production of amorphous graphite was last recorded in Montana in 1989, and flake graphite was last produced in Texas in 1979. In 2025, U.S. companies consumed an estimated 71,000 tons of natural graphite valued at $128 million. Natural graphite was widely used in batteries, brake linings, lubricants, powdered metals, refractory applications, and steelmaking, and was also incorporated into some defense-related materials and components. During 2025, U.S. natural graphite imports were an estimated 79,000 tons, consisting of 73.4% flake and high-purity, 26.2% amorphous, and 0.4% lump and chip graphite.",
+"recycling": "Refractory brick and linings, alumina-graphite refractories for continuous metal castings, magnesia-graphite refractory brick for basic oxygen and electric arc furnaces, and insulation brick was increasing, with material being recycled into products such as brake linings and thermal insulation. The abundance of graphite in the world market inhibits increased recycling efforts. Information on the quantity and value of recycled graphite was not available.",
+"resources": "Domestic resources of graphite are relatively small, but the rest of the world’s resources exceed 800 million tons of recoverable graphite.",
+"substitutes": "Synthetic graphite powder, scrap from discarded machined shapes, and calcined petroleum coke compete for use in iron and steel production. Synthetic graphite powder and secondary synthetic graphite from machining graphite shapes compete for use in battery applications. Finely ground coke with olivine is a potential competitor in foundry-facing applications. Molybdenum disulfide competes as a dry lubricant but is more sensitive to oxidizing conditions."
+}
+]
+},
+{
+"name": "Nickel",
+"slug": "nickel",
+"symbol": "Ni",
+"z": [
+28
+],
+"kind": "Metal",
+"steps": [
+{
+"name": "Ore",
+"text": "54% of resources are laterites and 35% are magmatic sulphides.",
+"src": "M136"
+},
+{
+"name": "Intermediate",
+"text": "Concentrate is smelted. Laterite takes other routes.",
+"src": "M136"
+},
+{
+"name": "Refined nickel",
+"text": "Metal, ferronickel or sulphate.",
+"src": "-"
+},
+{
+"name": "Products",
+"text": "Stainless and alloy steel, nickel alloys, plating and catalysts.",
+"src": "M136"
+}
+],
+"what": {
+"text": "A metal used mostly in stainless steel, and in battery cathodes.",
+"src": "M136"
+},
+"form": {
+"text": "Traded as ore, matte and other intermediates, refined metal, ferronickel and sulphate.",
+"src": "-"
+},
+"lists": {
+"US": 1,
+"EU": 1,
+"Japan": 1,
+"Korea": 1,
+"Korea51": 1
+},
+"usgs": [
+{
+"page": 136,
+"uses": "In 2025, the underground Eagle Mine in Michigan produced approximately 10,000 tons of nickel in concentrate, which was exported to smelters in Canada and overseas. In the United States, the leading uses for primary nickel were alloys and steels, electroplating, and other uses including catalysts and chemicals. Stainless and alloy steel and nickel-containing alloys typically account for more than 85% of domestic consumption.",
+"recycling": "Most secondary nickel was in the form of nickel content of stainless-steel scrap. Nickel in alloyed form was recovered from the processing of nickel-containing waste. Most recycled nickel was used to produce new alloys and stainless steel. In 2025, nickel recovered from scrap accounted for approximately 60% of apparent consumption.",
+"resources": "Globally, nickel resources have been estimated to contain more than 350 million tons of nickel, with 54% in laterites and 35% in magmatic sulfide deposits. Hydrothermal systems such as iron-nickel alloy, sedimentary-hosted polymetallic, and volcanogenic massive sulfide deposits, as well as seafloor manganese crusts and nodules contain 10%, and miscellaneous resources such as tailings, 1%.",
+"substitutes": "Low-nickel, duplex, or ultrahigh-chromium stainless steels have been substituted for austenitic grades in construction. Nickel-free specialty steels are sometimes used in place of stainless steel in the power-generating and petrochemical industries. Titanium alloys can substitute for nickel or nickel-base alloys in corrosive environments."
+}
+]
+},
+{
+"name": "Niobium",
+"slug": "niobium",
+"symbol": "Nb",
+"z": [
+41
+],
+"kind": "Metal",
+"steps": [
+{
+"name": "Ore",
+"text": "Mostly the mineral pyrochlore, in carbonatite rock.",
+"src": "M138"
+},
+{
+"name": "Concentrate",
+"text": "Flotation and magnetic separation give 55% to 60% niobium oxide.",
+"src": "P432"
+},
+{
+"name": "Ferroniobium",
+"text": "An iron alloy with 60% to 70% niobium.",
+"src": "P412"
+},
+{
+"name": "Products",
+"text": "Steel, and superalloys for aircraft.",
+"src": "M138"
+}
+],
+"what": {
+"text": "A metal used mostly to make steel stronger.",
+"src": "M138"
+},
+"form": {
+"text": "Traded as concentrate, oxide and ferroniobium.",
+"src": "M138 P432"
+},
+"lists": {
+"US": 1,
+"EU": 1,
+"Japan": 1,
+"Korea": 1,
+"Korea51": 1
+},
+"usgs": [
+{
+"page": 138,
+"uses": "Significant U.S. niobium mine production has not been reported since 1959. Companies in the United States produced niobium-containing materials from imported niobium concentrates, oxides, and ferroniobium. Niobium was consumed mostly in the form of ferroniobium by the steel industry and as niobium alloys and metal by the aerospace industry. Major end-use distribution of domestic niobium consumption was estimated as follows: steels, about 77%, and superalloys, about 23%. The estimated value of niobium imports was $525 million.",
+"recycling": "Niobium was recycled when niobium-bearing steels and superalloys were recycled; scrap recovery, specifically for niobium content, was negligible. The amount of niobium recycled was not available, but it may have been as much as 20% of apparent consumption.",
+"resources": "World resources of niobium are more than adequate to supply projected needs. Most of the world’s identified resources of niobium occur as pyrochlore in carbonatite (igneous rocks that contain more than 50%-by-volume carbonate minerals) deposits and are outside the United States.",
+"substitutes": "The following materials can be substituted for niobium, but a performance loss or higher cost may ensue: ceramic matrix composites, molybdenum, tantalum, and tungsten in high-temperature (superalloy) applications; molybdenum, tantalum, and titanium as alloying elements in stainless and high-strength steels; and molybdenum and vanadium as alloying elements in high-strength low-alloy steels."
+}
+]
+},
+{
+"name": "Phosphates",
+"slug": "phosphates",
+"symbol": "P",
+"z": [
+15
+],
+"kind": "Mineral",
+"steps": [
+{
+"name": "Phosphate rock",
+"text": "Mined, mostly from sedimentary deposits, and upgraded.",
+"src": "M146"
+},
+{
+"name": "Phosphoric acid",
+"text": "Made by the wet process.",
+"src": "M146"
+},
+{
+"name": "Products",
+"text": "Fertiliser and animal feed.",
+"src": "M146"
+}
+],
+"what": {
+"text": "Rock rich in phosphorus. The EU also lists phosphorus, the element, apart from phosphate rock.",
+"src": "M146"
+},
+"form": {
+"text": "Traded as rock, phosphoric acid, fertiliser and phosphorus.",
+"src": "M146"
+},
+"lists": {
+"US": 1,
+"EU": 1,
+"Japan": 1,
+"Korea": 0,
+"Korea51": 1
+},
+"usgs": [
+{
+"page": 146,
+"uses": "In 2025, phosphate rock ore was mined by five companies at 10 mines in four States and processed into an estimated 20 million tons of marketable product, valued at $1.9 billion, free on board (f.o.b.) mine. Phosphate rock was produced in Florida, Idaho, North Carolina, and Utah. Marketable product refers to beneficiated phosphate rock with phosphorus pentoxide (P2O5) content suitable for phosphoric acid or elemental phosphorus production. More than 95% of the phosphate rock mined in the United States was used to manufacture wet-process phosphoric acid and superphosphoric acid, which were used as intermediate feedstocks in the manufacture of granular and liquid ammonium phosphate fertilizers and animal feed supplements. About 25% of the wet-process phosphoric acid produced was exported in the form of upgraded granular diammonium phosphate (DAP), monoammonium phosphate (MAP) fertilizer, merchant-grade phosphoric acid, and other phosphate fertilizer products. The balance of phosphate rock mined was for the manufacture of elemental phosphorus, which was used to produce phosphorus compounds for industrial applications, primarily glyphosate herbicide.",
+"recycling": "None.",
+"resources": "Some world reserves were reported only in terms of ore tonnage and grade. Phosphate rock resources occur principally as sedimentary marine phosphorites. The largest sedimentary deposits are found in northern Africa, the Middle East, China, and the United States. Significant igneous occurrences are found in Brazil, Canada, Finland, Russia, and South Africa. Large phosphate resources have been identified on the continental shelves and on seamounts in the Atlantic Ocean and the Pacific Ocean. World resources of phosphate rock are more than 300 billion tons. There are no imminent shortages of phosphate rock.",
+"substitutes": "There are no substitutes for phosphorus in agriculture."
+}
+]
+},
+{
+"name": "Platinum-group metals",
+"slug": "platinum-group-metals",
+"symbol": "Pt Pd Rh Ir Ru",
+"z": [
+44,
+45,
+46,
+76,
+77,
+78
+],
+"kind": "Group of metals",
+"steps": [
+{
+"name": "Concentrate",
+"text": "Made from ore, mostly in the Bushveld Complex of South Africa.",
+"src": "M148 P485"
+},
+{
+"name": "Matte",
+"text": "Concentrate is smelted at over 1,500 °C and a metal-rich matte is separated.",
+"src": "P485"
+},
+{
+"name": "Refined metals",
+"text": "Each metal is separated.",
+"src": "-"
+},
+{
+"name": "Products",
+"text": "Catalytic converters, chemical catalysts and electronics.",
+"src": "M148"
+}
+],
+"what": {
+"text": "Six metals found together: platinum, palladium, rhodium, iridium, ruthenium and osmium. Some lists name them one by one.",
+"src": "M148"
+},
+"form": {
+"text": "Traded as metal, powder, compounds and scrap.",
+"src": "-"
+},
+"lists": {
+"US": 1,
+"EU": 1,
+"Japan": 1,
+"Korea": 1,
+"Korea51": 1
+},
+"usgs": [
+{
+"page": 148,
+"uses": "One company in Montana mined and processed PGMs with an estimated value of $290 million in 2025, a decrease of 31% compared with $420 million in 2024. Estimated total palladium and platinum production decreased by 40% compared with 2024 production owing to one operation remaining on care-and-maintenance status. Small quantities of PGMs also were recovered as byproducts of copper-nickel mining in Michigan; however, this material was exported for refining. The leading domestic use for PGMs was in catalytic converters to decrease harmful emissions from automobiles. PGMs are also used in catalysts for bulk-chemical production and petroleum refining; dental and medical devices; electronic applications, such as in computer hard disks, hybridized integrated circuits, and multilayer ceramic capacitors; glass manufacturing; investment; jewelry; and laboratory equipment.",
+"recycling": "About 140,000 kilograms of palladium and platinum were recovered globally from new and old scrap in 2025, including about 50,000 kilograms of palladium and 8,600 kilograms of platinum recovered from automobile catalytic converters in the United States.",
+"resources": "World resources of PGMs are estimated to total more than 100 million kilograms. The largest resources and reserves are in the Bushveld Complex in South Africa.",
+"substitutes": "Palladium has been used as a substitute for platinum in most gasoline-engine catalytic converters because of the historically lower price for palladium relative to that of platinum. About 25% of palladium can routinely be substituted for platinum in diesel catalytic converters; the proportion can be as much as 50% in some applications. For some industrial end uses, one PGM can substitute for another, but with losses in efficiency."
+}
+]
+},
+{
+"name": "Potash",
+"slug": "potash",
+"symbol": "K",
+"z": [
+19
+],
+"kind": "Mineral",
+"steps": [
+{
+"name": "Ore or brine",
+"text": "Sylvinite and langbeinite, mined or dissolved underground.",
+"src": "M150"
+},
+{
+"name": "Potash",
+"text": "Flotation, crystallisation or solar evaporation.",
+"src": "M150"
+},
+{
+"name": "Products",
+"text": "Fertiliser. Nothing replaces potassium in plants.",
+"src": "M150"
+}
+],
+"what": {
+"text": "Salts that contain potassium.",
+"src": "M150"
+},
+"form": {
+"text": "Traded as potassium chloride, potassium sulphate and mixed fertiliser.",
+"src": "M150"
+},
+"lists": {
+"US": 1,
+"EU": 0,
+"Japan": 0,
+"Korea": 0,
+"Korea51": 0
+},
+"usgs": [
+{
+"page": 150,
+"uses": "In 2025, the estimated sales value of marketable potash, free on board (f.o.b.) mine, was $550 million, which was 13% higher than that in 2024. The majority of U.S. production was from southeastern New Mexico, where two companies operated two underground mines and one deep-well solution mine. Sylvinite and langbeinite ores in New Mexico were beneficiated by flotation, dissolution-recrystallization, heavy-media separation, solar evaporation, and (or) combinations of these processes. In Utah, two companies operated three facilities. One company extracted underground sylvinite ore by deep-well solution mining. Solar evaporation crystallized the sylvinite ore from the brine solution, and a flotation process separated the muriate of potash (MOP) from byproduct sodium chloride. The firm also processed subsurface brines by solar evaporation and flotation to produce MOP at its other facility. Another company processed brine from the Great Salt Lake by solar evaporation to produce potassium sulfate or sulfate of potash (SOP) and other byproducts. Potash denotes a variety of mined and manufactured salts that contain the element potassium in water-soluble form. In agriculture, the term potash refers to potassic fertilizers, which are potassium chloride (KCl), SOP, and potassium magnesium sulfate (SOPM) or langbeinite. MOP is an agriculturally acceptable mix of KCl (95% pure or greater) and sodium chloride for fertilizer use. The fertilizer industry used about 85% of U.S. potash sales, and the remainder was used for chemical and industrial applications. More than 60% of the potash produced was SOPM and SOP, which are required to fertilize certain chloride-sensitive crops. The remainder of production was MOP and was used for agricultural and chemical applications.",
+"recycling": "None.",
+"resources": "Estimated domestic potash resources total about 7 billion tons. Most of these lie at depths between 1,800 and 3,100 meters in a 3,110-square-kilometer area of Montana and North Dakota as an extension of the Williston Basin deposits in Manitoba and Saskatchewan, Canada. The Paradox Basin in Utah contains resources of about 2 billion tons, mostly at depths of more than 1,200 meters. The Holbrook Basin of Arizona contains resources of about 0.7 billion to 2.5 billion tons. A large potash resource lies about 2,100 meters under central Michigan and contains more than 75 million tons. Estimated world resources total about 250 billion tons.",
+"substitutes": "No substitutes exist for potassium as an essential plant nutrient and as an essential nutritional requirement for animals and humans. Manure and glauconite (greensand) are low-potassium-content materials that can be profitably transported only short distances to crop fields. Glauconite is used as a potassium source for organic farming."
+}
+]
+},
+{
+"name": "Rare-earth elements",
+"slug": "rare-earth-elements",
+"symbol": "La–Lu, Y, Sc",
+"z": [
+21,
+39,
+57,
+58,
+59,
+60,
+61,
+62,
+63,
+64,
+65,
+66,
+67,
+68,
+69,
+70,
+71
+],
+"kind": "Group of metals",
+"steps": [
+{
+"name": "Ore",
+"text": "Bastnaesite, monazite, or ion-adsorption clays, which carry more heavy rare earths.",
+"src": "P544 M158"
+},
+{
+"name": "Separated oxides",
+"text": "The elements are separated from each other.",
+"src": "P545"
+},
+{
+"name": "Metals and alloys",
+"text": "Oxides are reduced to metal.",
+"src": "-"
+},
+{
+"name": "Magnets",
+"text": "Neodymium-iron-boron magnets are the strongest known.",
+"src": "P541"
+},
+{
+"name": "Products",
+"text": "Magnets lead worldwide. Also catalysts, glass and polishing.",
+"src": "M156"
+}
+],
+"what": {
+"text": "Seventeen metals with similar chemistry. They are fairly common in the ground but rarely concentrated. Light and heavy rare earths have different uses, and some lists count them apart.",
+"src": "M156 M158"
+},
+"form": {
+"text": "Traded as concentrate, mixed or separated compounds, metals and magnets.",
+"src": "M156"
+},
+"lists": {
+"US": 1,
+"EU": 1,
+"Japan": 1,
+"Korea": 1,
+"Korea51": 1
+},
+"usgs": [
+{
+"page": 156,
+"uses": "Rare earths were mined and processed domestically in 2025. An estimated 51,000 tons of REO in mineral concentrates was produced and was valued at $240 million. Bastnaesite was mined as a primary product in Mountain Pass, CA. Monazite was produced from heavy-mineral-sand concentrates in the southeastern United States. Rare-earth compounds were also produced in the Western United States. U.S. imports of rare-earth compounds and metals increased by 169% in 2025; however, the estimated value of these imports decreased to $165 million from $168 million in 2024, reflecting a shift toward lower-value imported products. The estimated leading domestic end use of rare earths was catalysts, whereas the estimated leading global use was magnets. Other end uses included batteries, ceramics and glass, metallurgical applications and alloys, and polishing. A significant amount of imported rare earths was embedded in finished goods.",
+"recycling": "Limited quantities of rare earths were recovered from batteries, permanent magnets, and fluorescent lamps.",
+"resources": "Rare earths are relatively abundant in the Earth’s crust, but minable concentrations are less common than for most other mineral commodities. In North America, measured and indicated resources of rare earths were estimated to include 3.6 million tons in the United States and more than 14 million tons in Canada.",
+"substitutes": "Substitutes are available for many applications but generally are less effective."
+},
+{
+"page": 158,
+"uses": "Terbium, dysprosium, holmium, erbium, thulium, ytterbium, and lutetium are heavy rare-earth elements, in order of atomic number. Minerals containing heavy rare earths were mined domestically in 2025. At least five companies were developing commercial-scale heavy-rare-earth processing and refining capacity and at least one company developed commercial-scale capacity for a specific heavy-rare-earth compound; several produced small-scale quantities of heavy-rare-earth compounds and metals in 2025, although none produced sustained commercial-scale quantities. Heavy rare earths were used in a variety of applications, including catalysts for petroleum refining, fiber optics, high-strength magnets, industrial and medical lasers, and medical and scientific equipment such as portable X-rays. End use varied by element. A significant amount of imported heavy rare earths was embedded in finished goods.",
+"recycling": "Small quantities of heavy rare earths were recovered from permanent magnets.",
+"resources": "Rare earths are relatively abundant in the Earth’s crust, but minable concentrations are less common than for most other mineral commodities. Heavy rare earths are less abundant than light rare earths but are elevated in some ores, including ion-adsorption clays.",
+"substitutes": "Substitutes are available for some applications but are generally less effective. Light rare earths can substitute for heavy rare earths in several applications."
+}
+]
+},
+{
+"name": "Rhenium",
+"slug": "rhenium",
+"symbol": "Re",
+"z": [
+75
+],
+"kind": "Metal",
+"steps": [
+{
+"name": "Source",
+"text": "Molybdenum concentrate.",
+"src": "P575"
+},
+{
+"name": "Ammonium perrhenate",
+"text": "Recovered from the roaster dust.",
+"src": "P577 M160"
+},
+{
+"name": "Products",
+"text": "Jet-engine superalloys (about 80%) and refinery catalysts (about 15%).",
+"src": "M160"
+}
+],
+"what": {
+"text": "One of the rarest metals mined, used where heat is extreme.",
+"src": "M160 P575"
+},
+"form": {
+"text": "Traded as ammonium perrhenate, perrhenic acid and metal.",
+"src": "M160"
+},
+"by": {
+"text": "Recovered from flue dust when molybdenum concentrate from copper mines is roasted.",
+"src": "P575"
+},
+"lists": {
+"US": 1,
+"EU": 0,
+"Japan": 1,
+"Korea": 0,
+"Korea51": 0
+},
+"usgs": [
+{
+"page": 160,
+"uses": "During 2025, rhenium-containing products including ammonium perrhenate (APR), metal powder, and perrhenic acid were produced as byproducts from roasting molybdenum concentrates from porphyry copper-molybdenum deposits in Arizona and Montana. Total estimated U.S. primary production increased by 5% to 9,800 kilograms in 2025 compared with 9,310 kilograms in 2024. The United States continued to be a leading producer of secondary rhenium, recovering rhenium from nickel-base superalloy scrap, spent oil-refining catalysts, and foundry revert. The major uses of rhenium were in superalloys used in high-temperature turbine engine components and in petroleum-reforming catalysts, representing an estimated 80% and 15%, respectively, of end uses. Bimetallic platinum-rhenium catalysts were used in petroleum reforming to produce high-octane hydrocarbons, which are used in the production of lead-free gasoline. Rhenium improves the high-temperature (>1,000 degrees Celsius) strength properties of some nickel-base superalloys. Rhenium alloys were used in crucibles, electrical contacts, electromagnets, electron tubes and targets, heating elements, ionization gauges, mass spectrographs, metallic coatings, semiconductors, temperature controls, thermocouples, vacuum tubes, and other applications.",
+"recycling": "Nickel-base superalloy scrap and scrapped turbine blades and vanes continued to be recycled hydrometallurgically to produce rhenium metal for use in new superalloy melts. The scrapped parts also were processed to generate engine revert—a high-quality, lower cost superalloy meltstock—by an increasing number of companies, mainly in Canada, Estonia, France, Germany, Japan, Poland, Russia, and the United States. Rhenium-containing catalysts also were recycled. The rhenium recycled from spent catalysts was either returned to the oil companies or to the catalyst producer for production of new catalysts in what is considered a closed-loop system.",
+"resources": "Most rhenium occurs with molybdenum in porphyry copper deposits. Identified U.S. resources are estimated to be about 7 million kilograms. Rhenium also is associated with copper minerals in sedimentary deposits in Armenia, Kazakhstan, Poland, Russia, and Uzbekistan, where ore is processed for copper recovery and the rhenium-bearing residues are recovered at copper smelters.",
+"substitutes": "Substitutes for rhenium in platinum-rhenium catalysts are continually being evaluated; one such application using iridium and tin has achieved commercial success. Other metals being evaluated for catalytic use include gallium, germanium, indium, selenium, silicon, tungsten, and vanadium. The use of these and other metals in bimetallic catalysts might decrease rhenium’s share of the existing catalyst market; however, this would likely be offset by rhenium-bearing catalysts being considered for use in several proposed gas-to-liquid projects. Materials that can substitute for rhenium in various end uses are as follows: cobalt and tungsten for coatings on copper X-ray targets, rhodium and rhodium-iridium for high-temperature thermocouples, tungsten and platinum-ruthenium for coatings on electrical contacts, and tungsten and tantalum for electron emitters."
+}
+]
+},
+{
+"name": "Rubidium",
+"slug": "rubidium",
+"symbol": "Rb",
+"z": [
+37
+],
+"kind": "Metal",
+"steps": [
+{
+"name": "Source",
+"text": "Pollucite and lepidolite.",
+"src": "M162"
+},
+{
+"name": "Compounds",
+"text": "Rubidium carbonate and others.",
+"src": "M162"
+},
+{
+"name": "Products",
+"text": "Specialty glass, research and electronics.",
+"src": "M162"
+}
+],
+"what": {
+"text": "A soft metal close to caesium. No mineral has it as a main component.",
+"src": "M162"
+},
+"form": {
+"text": "Used as compounds.",
+"src": "M162"
+},
+"by": {
+"text": "By-product of caesium and lithium minerals.",
+"src": "M162"
+},
+"lists": {
+"US": 1,
+"EU": 0,
+"Japan": 1,
+"Korea": 0,
+"Korea51": 0
+},
+"usgs": [
+{
+"page": 162,
+"uses": "In 2025, no rubidium was mined in the United States; however, occurrences of rubidium-bearing minerals are known in Alaska, Arizona, Idaho, Maine, South Dakota, and Utah. Rubidium is also associated with some evaporate mineral occurrences in other States. Rubidium is not a major constituent of any mineral. Rubidium concentrate is produced as a byproduct of pollucite (cesium) and lepidolite (lithium) mining and is imported from other countries for processing in the United States. Applications for rubidium and its compounds include biomedical research, electronics, pyrotechnics, and specialty glass. Specialty glasses are the leading market for rubidium; rubidium carbonate may be used to reduce electrical conductivity, which improves stability and durability in fiber-optic telecommunications networks. Biomedical applications may include rubidium salts used in antishock agents and the treatment of epilepsy and thyroid disorder; rubidium-82, a radioactive isotope, may be used as a blood-flow tracer in positron emission tomographic imaging; and rubidium chloride may be used as an antidepressant. Rubidium’s photoemissive properties make it useful for electrical-signal generators in magnetometers, motion-sensor devices, night-vision devices, photoelectric cells (solar panels), photomultiplier tubes, and spectrometers. For industrial uses, rubidium is widely used as a catalyst in ammonia synthesis, hydrogenation, oxidation and polymerization reactions, and sulfuric acid synthesis. Rubidium may be used as an atomic resonance-frequency-reference oscillator for telecommunications network synchronization, playing a vital role in global positioning systems. Rubidium-rich feldspars may be used in ceramic applications for spark plugs and electrical insulators because of their high dielectric constant. Rubidium hydroxide may be used in fireworks to oxidize mixtures of other elements and produce violet hues. The U.S. military frequency standard, the United States Naval Observatory (USNO) timescale, is based on a network of weighted atomic clocks, including six USNO rubidium fountain clocks. Rubidium atoms are used in academic research, including the development of quantum-mechanics-based computing devices, a future application with potential for relatively high consumption of rubidium. Quantum computing, which uses ultracold rubidium atoms in a variety of applications in research, would perform more complex computational tasks than traditional computers by calculating in two quantum states simultaneously. Research suggests that rubidium may be used in chemical storage within hydrogen batteries, ion propulsion engines, magnetohydrodynamic power generation, and thermionic power conversion.",
+"recycling": "None.",
+"resources": "Significant rubidium-bearing pegmatite occurrences have been identified in Afghanistan, Australia, Canada, China, Denmark, Germany, Japan, Kazakhstan, Namibia, Peru, Russia, the United Kingdom, the United States, and Zambia. Minor quantities of rubidium are reported in brines in northern Chile and China and in evaporites in the United States (New Mexico and Utah), France, and Germany.",
+"substitutes": "Rubidium and cesium can be used interchangeably in many applications because they have similar physical properties and atomic radii. Cesium, however, is more electropositive than rubidium, making it a preferred material for some applications."
+}
+]
+},
+{
+"name": "Selenium",
+"slug": "selenium",
+"symbol": "Se",
+"z": [
+34
+],
+"kind": "Non-metal",
+"steps": [
+{
+"name": "Source",
+"text": "Anode slimes, the mud left in copper refining tanks.",
+"src": "M172 P627"
+},
+{
+"name": "Refined selenium",
+"text": "Metal and dioxide.",
+"src": "M172"
+},
+{
+"name": "Products",
+"text": "Fertiliser additive, glass, metallurgy and thin-film solar cells.",
+"src": "M172"
+}
+],
+"what": {
+"text": "An element recovered from copper refining.",
+"src": "M172"
+},
+"form": {
+"text": "Traded as selenium and selenium dioxide.",
+"src": "M172"
+},
+"by": {
+"text": "More than 80% comes from the residue of electrolytic copper refining.",
+"src": "M172 P640"
+},
+"lists": {
+"US": 0,
+"EU": 0,
+"Japan": 1,
+"Korea": 1,
+"Korea51": 1
+},
+"usgs": [
+{
+"page": 172,
+"uses": "Selenium is recovered principally as a byproduct of the electrolytic refining of primary copper, where it accumulates in the residues of copper anodes. In 2025, two primary electrolytic copper refineries operated in the United States, one in Texas and one in Utah, and produced crude selenium and selenium-bearing anode slimes. Selenium was not refined in the United States. Downstream companies processed imported selenium to manufacture high-purity selenium products, selenium dioxide, and other selenium compounds. Domestic selenium production, consumption, and stocks were withheld to avoid disclosing company proprietary data. Selenium is used in agriculture as a fertilizer additive to increase plant tolerance to environmental stressors; in antidandruff shampoos as an active ingredient; in blasting caps to control delays; in catalysts to enhance selective oxidation; in copper, lead, and steel alloys to improve machinability; in the electrolytic production of manganese metal to increase yields; in glass manufacturing to decolorize the green tint caused by iron impurities in container glass and other soda-lime silica glass; in gun bluing to improve cosmetic appearance and provide corrosion resistance; in photocells and solar cells used in electronics for its photovoltaic and photoconductive properties; in pigments to produce orange and red colors; in plating solutions to improve appearance and durability; in rubber-compounding chemicals to act as a vulcanizing agent; and in thin-film copper-indium-gallium-diselenide (CIGS) solar cells. Selenium is also an essential micronutrient and is used as a dietary supplement for humans and livestock. In 2025, estimated end uses for selenium in global consumption were metallurgy (including electrolytic manganese metal production), 40%; agriculture and animal health, 20%; glass manufacturing, 20%; electronics and photovoltaics, 10%; chemicals and pigments, 5%; and other applications, 5%.",
+"recycling": "Insignificant. Most scrap from electronic materials was exported for recovery of contained selenium.",
+"resources": "Reserves and resources of selenium are generally not reported at the mine or country level and cannot be reliably quantified. More than 80% of selenium has been produced from anode slimes as a byproduct of primary electrolytic copper refining. Other potential sources of selenium include lead, nickel, and zinc ores. Coal generally contains significant quantities of selenium, but recovery of selenium from coal fly ash, although technically feasible, will likely not be economical in the foreseeable future.",
+"substitutes": "Amorphous silicon and cadmium telluride are the two principal competitors with CIGS in thin-film photovoltaic cells. Organic pigments have been developed as substitutes for cadmium sulfoselenide pigments. Silicon is the major substitute for selenium in low- and medium-voltage rectifiers. Sulfur dioxide can be used as a replacement for selenium dioxide in the production of electrolytic manganese metal but is not as energy efficient. Other substitutes include bismuth, lead, and tellurium in free-machining alloys; bismuth and tellurium in lead-free brasses; cerium oxide as either a colorant or decolorant in glass; and tellurium in pigments and rubber."
+}
+]
+},
+{
+"name": "Silicon",
+"slug": "silicon",
+"symbol": "Si",
+"z": [
+14
+],
+"kind": "Metalloid",
+"steps": [
+{
+"name": "Quartzite",
+"text": "A natural form of silica.",
+"src": "M174"
+},
+{
+"name": "Ferrosilicon or silicon metal",
+"text": "Made in furnaces from silica.",
+"src": "M174"
+},
+{
+"name": "Polysilicon",
+"text": "Ultra-pure, for chips and solar cells.",
+"src": "M174"
+},
+{
+"name": "Products",
+"text": "Steel, aluminium alloys, silicones, chips and solar cells.",
+"src": "M174"
+}
+],
+"what": {
+"text": "Made from quartz. Lists usually mean silicon metal, not sand.",
+"src": "M174"
+},
+"form": {
+"text": "Traded as ferrosilicon, silicon metal and polysilicon.",
+"src": "M174"
+},
+"lists": {
+"US": 1,
+"EU": 1,
+"Japan": 1,
+"Korea": 1,
+"Korea51": 1
+},
+"usgs": [
+{
+"page": 174,
+"uses": "Ferrosilicon and silicon metal were produced at five facilities in 2025, all east of the Mississippi River. Most ferrosilicon was consumed in the ferrous foundry and steel industries, predominantly in the Eastern United States, and was sourced primarily from domestic quartzite (silica). The main consumers of silicon metal were producers of aluminum alloys and the chemical industry, in particular for the manufacture of silicones. Silicon metal may be further processed into ultra-high-purity semiconductor- or solar-grades, commonly referred to as polysilicon. Three companies produced polysilicon in the United States; a fourth facility announced at the end of 2024 that it would cease polysilicon production owing to its unsuccessful attempts to meet the quality standards and volumes required by its customer.",
+"recycling": "Insignificant.",
+"resources": "World and domestic resources for making silicon metal and alloys are abundant and, in most producing countries, adequate to supply world requirements for many decades. The source of the silicon is silica in various natural forms, such as quartzite.",
+"substitutes": "Aluminum, silicon carbide, and silicomanganese can be substituted for ferrosilicon in some applications. Gallium arsenide and germanium are the principal substitutes for silicon in semiconductor and infrared applications."
+}
+]
+},
+{
+"name": "Silver",
+"slug": "silver",
+"symbol": "Ag",
+"z": [
+47
+],
+"kind": "Metal",
+"steps": [
+{
+"name": "Ore",
+"text": "Mostly mined with other metals.",
+"src": "M176"
+},
+{
+"name": "Refined silver",
+"text": "From ore, concentrate and scrap.",
+"src": "M176"
+},
+{
+"name": "Products",
+"text": "Electronics, solar panels, bars, coins and jewellery.",
+"src": "M176"
+}
+],
+"what": {
+"text": "A precious metal that conducts electricity well.",
+"src": "M176"
+},
+"form": {
+"text": "Traded as ore, unwrought and semi-finished metal, powder and compounds.",
+"src": "-"
+},
+"by": {
+"text": "Mostly a by-product of lead-zinc, copper and gold mines.",
+"src": "M176"
+},
+"lists": {
+"US": 1,
+"EU": 0,
+"Japan": 0,
+"Korea": 0,
+"Korea51": 0
+},
+"usgs": [
+{
+"page": 176,
+"uses": "In 2025, U.S. mines produced approximately 1,100 tons of silver with an estimated value of $1.4 billion. Silver was produced at 4 silver mines and as a byproduct or coproduct from 31 domestic base- and precious-metal operations. Silver was produced in 12 States; Alaska continued as the country’s leading silver-producing State, followed by Nevada. There were 24 U.S. refiners that reported production of commercial-grade silver with an estimated total output of 2,100 tons from domestic and foreign ores and concentrates and from new and old scrap. The physical properties of silver include high ductility, electrical conductivity, malleability, and reflectivity. In 2025, the estimated domestic uses for silver were in electrical and electronics, 25%; other industrial uses and photography, 19%; net physical investment (bars), 18%; photovoltaics (PV), 15%; coins and medals, 14%; jewelry and silverware, 6%; and brazing and solder, 3%. Other applications for silver include use in antimicrobial bandages, clothing, pharmaceuticals, and plastics; batteries; bearings; brazing and soldering; catalytic converters in automobiles; electroplating; inks; mirrors; photography; photovoltaic solar cells; water purification; wood treatment; and processing of spent ethylene oxide catalysts. Mercury and silver, the main components of dental amalgam, are biocides, and their use in amalgam inhibits recurrent decay.",
+"recycling": "In 2025, approximately 1,000 tons of silver was recovered from new and old scrap, accounting for about 11% of apparent consumption.",
+"resources": "Although silver was a principal product at several mines, silver was primarily obtained as a byproduct from lead-zinc, copper, and gold mines, in descending order of silver production. The polymetallic ore deposits from which silver was recovered account for more than two-thirds of U.S. and world resources of silver. Most recent silver discoveries have been associated with gold occurrences; however, copper and lead-zinc occurrences that contain byproduct silver will continue to account for a significant share of reserves and resources in the future.",
+"substitutes": "Digital imaging, film with reduced silver content, silverless black-and-white film, and xerography substitute for traditional photographic applications for silver. Surgical pins and plates may be made with stainless steel, tantalum, and titanium in place of silver. Stainless steel may be substituted for silver flatware. Nonsilver batteries may replace silver batteries in some applications. Aluminum and rhodium may be used to replace silver that was traditionally used in mirrors and other reflecting surfaces. Silver may be used to replace more costly metals in catalytic converters for off-road vehicles. Estimated. NA Not available."
+}
+]
+},
+{
+"name": "Strontium",
+"slug": "strontium",
+"symbol": "Sr",
+"z": [
+38
+],
+"kind": "Metal",
+"steps": [
+{
+"name": "Celestite",
+"text": "The mineral strontium sulphate.",
+"src": "M184"
+},
+{
+"name": "Strontium carbonate",
+"text": "The main compound.",
+"src": "M184"
+},
+{
+"name": "Products",
+"text": "Drilling fluids, ferrite magnets and fireworks.",
+"src": "M184"
+}
+],
+"what": {
+"text": "Used as a mineral (celestite) and as strontium carbonate.",
+"src": "M184"
+},
+"form": {
+"text": "Traded as celestite and strontium carbonate.",
+"src": "M184"
+},
+"lists": {
+"US": 0,
+"EU": 1,
+"Japan": 1,
+"Korea": 1,
+"Korea51": 1
+},
+"usgs": [
+{
+"page": 184,
+"uses": "Domestic apparent consumption of strontium compounds and minerals increased significantly in 2025 compared with that in 2024. Apparent consumption of strontium compounds increased by 16%, and apparent consumption of the strontium mineral celestite increased to 8,100 tons in 2025 from 29 tons in 2024 but was 12% less than the recent high in 2022. Although deposits of strontium minerals occur widely throughout the United States, none have been mined since 1959. Large-scale domestic production of strontium carbonate, the principal strontium compound, ceased in 2006. Virtually all the strontium mineral celestite consumed in the United States since 2006 is estimated to have been used as an additive in drilling fluids for oil and natural-gas wells. A few domestic companies manufactured and (or) distributed small quantities of downstream strontium chemicals from imported strontium carbonate. Based on import data, the estimated end-use distribution in the United States for strontium, including celestite and strontium compounds, was drilling fluids, 65%; ceramic ferrite magnets and pyrotechnics and signals, 14% each; and other uses, including electrolytic production of zinc, glass, master alloys, and pigments and fillers, 7%.",
+"recycling": "None.",
+"resources": "World resources of strontium may exceed 1 billion tons.",
+"substitutes": "Barium can be substituted for strontium in ceramic ferrite magnets; however, the resulting barium composite will have a reduced maximum operating temperature when compared with that of strontium composites. Substituting for strontium in pyrotechnics is hindered by difficulty in obtaining the desired brilliance and visibility imparted by strontium and its compounds. In drilling mud, barite is the preferred material, but celestite may substitute for some barite, especially when barite prices are high."
+}
+]
+},
+{
+"name": "Tantalum",
+"slug": "tantalum",
+"symbol": "Ta",
+"z": [
+73
+],
+"kind": "Metal",
+"steps": [
+{
+"name": "Concentrate",
+"text": "From mines, including small-scale mines, and tin slag.",
+"src": "P432"
+},
+{
+"name": "Powder, metal, carbide",
+"text": "Made from ore, concentrate and scrap.",
+"src": "M190"
+},
+{
+"name": "Products",
+"text": "Capacitors, alloys and cutting tools.",
+"src": "M190"
+}
+],
+"what": {
+"text": "A metal that lets electronics store charge in very small capacitors.",
+"src": "M190"
+},
+"form": {
+"text": "Traded as concentrate, powder, metal and scrap.",
+"src": "M190"
+},
+"by": {
+"text": "Partly recovered from tin slag.",
+"src": "P432"
+},
+"lists": {
+"US": 1,
+"EU": 1,
+"Japan": 1,
+"Korea": 1,
+"Korea51": 1
+},
+"usgs": [
+{
+"page": 190,
+"uses": "Tantalum has not been mined in the United States since 1959. Domestic tantalum resources are low grade; some are mineralogically complex, and most are not commercially recoverable. Companies in the United States produced tantalum alloys, capacitors, carbides, compounds, and tantalum metal from imported tantalum ores and concentrates and tantalum-containing materials. Tantalum metal and alloys were recovered from foreign and domestic scrap. Domestic tantalum consumption was not reported by consumers. The value of tantalum consumed in 2025 was estimated to be $190 million as measured by the value of imports.",
+"recycling": "Tantalum was recycled mostly from new scrap generated during the manufacture of tantalum-containing electronic components and from tantalum-containing cemented carbide and superalloy scrap. The amount of tantalum recycled was not available, but it may account for as much as 30% of consumption by domestic primary processors.",
+"resources": "Identified world resources of tantalum, most of which are in Australia, Brazil, Canada, and China, are considered adequate to supply projected needs. The United States has about 55,000 tons of tantalum resources in identified deposits, most of which were considered subeconomic at 2025 prices for tantalum.",
+"substitutes": "The following materials can be substituted for tantalum, but performance loss or higher costs may ensue: niobium and tungsten in carbides; aluminum, ceramics, and niobium in electronic capacitors; glass, molybdenum, nickel, niobium, platinum, stainless steel, titanium, and zirconium in corrosion-resistant applications; and hafnium, iridium, molybdenum, niobium, rhenium, and tungsten in high-temperature applications."
+}
+]
+},
+{
+"name": "Tellurium",
+"slug": "tellurium",
+"symbol": "Te",
+"z": [
+52
+],
+"kind": "Metalloid",
+"steps": [
+{
+"name": "Source",
+"text": "Copper anode slimes.",
+"src": "M192 P697"
+},
+{
+"name": "Refined tellurium",
+"text": "Often by way of copper telluride.",
+"src": "M192"
+},
+{
+"name": "Products",
+"text": "Cadmium telluride solar cells and thermoelectric devices.",
+"src": "M192"
+}
+],
+"what": {
+"text": "An element recovered from copper refining and used in thin-film solar cells.",
+"src": "M192"
+},
+"form": {
+"text": "Traded inside a customs code shared with boron.",
+"src": "M192"
+},
+"by": {
+"text": "More than 90% comes from the residue of electrolytic copper refining.",
+"src": "M192"
+},
+"lists": {
+"US": 1,
+"EU": 0,
+"Japan": 1,
+"Korea": 0,
+"Korea51": 0
+},
+"usgs": [
+{
+"page": 192,
+"uses": "Tellurium is recovered principally as a byproduct of the electrolytic refining of primary copper, where it accumulates in the residues of copper anodes. In 2025, two primary electrolytic copper refineries operated in the United States, one in Texas and one in Utah, and produced copper telluride from tellurium-bearing anode slimes. Tellurium was not refined in the United States; copper telluride from both U.S. facilities was exported for further processing. Downstream companies processed imported tellurium to manufacture high-purity tellurium products, tellurium compounds for specialty applications, and tellurium dioxide. Domestic tellurium production, consumption, and stocks were withheld to avoid disclosing company proprietary data. Tellurium was used predominantly in the production of cadmium telluride (CdTe) for thin-film solar cells. Another significant application was for the production of bismuth telluride (BiTe), which is used in thermoelectric devices for cooling and energy generation. Metallurgical uses were as an alloying additive in steel to improve machining characteristics, in cast iron to control the depth of chill, in lead alloys to improve resistance to vibration and fatigue, in malleable iron as a carbide stabilizer, and as a minor additive in copper alloys to improve machinability without reducing conductivity. Tellurium also was used in blasting caps, in the chemical industry as an accelerator and vulcanizing agent in the processing of rubber, as a component of catalysts for synthetic fiber production, in photodetectors, as pigments to produce various colors in glass and ceramics, and in thermal-imaging devices. In 2025, estimated end uses for tellurium in global consumption were solar power cells, 70%; thermoelectric devices, 15%; metallurgy, 10%; and other applications, 5%.",
+"recycling": "Tellurium was recycled from CdTe solar cells in the United States, but the quantity recycled was limited because most of these cells were relatively new and had not reached the end of their useful life.",
+"resources": "Reserves and resources of tellurium are generally not reported at the mine or country level and cannot be reliably quantified. More than 90% of tellurium has been produced from anode slimes as a byproduct of primary electrolytic copper refining, and the remainder was derived from skimmings at lead refineries and from flue dusts and gases generated during the smelting of bismuth, copper, and lead-zinc ores. Other potential sources of tellurium include bismuth telluride and gold telluride ores.",
+"substitutes": "Several materials can replace tellurium in most of its uses, but usually with losses in efficiency or product characteristics. Amorphous silicon and copper indium gallium diselenide are the two principal competitors with CdTe in thin-film photovoltaic cells. Bismuth selenide and organic polymers can substitute for BiTe in some thermoelectric devices. Bismuth, calcium, lead, phosphorus, selenium, and sulfur can replace tellurium in many free-machining steels. Several of the chemical process reactions catalyzed by tellurium can be carried out with other catalysts or by means of noncatalyzed processes. In rubber compounding, selenium and (or) sulfur can substitute as vulcanization agents. The selenides and sulfides of niobium and tantalum can serve as electrical-conducting solid lubricants in place of tellurides of those metals."
+}
+]
+},
+{
+"name": "Thallium",
+"slug": "thallium",
+"symbol": "Tl",
+"z": [
+81
+],
+"kind": "Metal",
+"steps": [
+{
+"name": "Source",
+"text": "Residues of copper, lead and zinc processing.",
+"src": "M194"
+},
+{
+"name": "Products",
+"text": "Medical imaging, radiation detectors and infrared optics.",
+"src": "M194"
+}
+],
+"what": {
+"text": "A toxic metal used in very small amounts.",
+"src": "M194"
+},
+"form": {
+"text": "Traded as metal.",
+"src": "-"
+},
+"by": {
+"text": "Recovered from traces in sulphide ores of copper, lead and zinc.",
+"src": "M194"
+},
+"lists": {
+"US": 0,
+"EU": 0,
+"Japan": 1,
+"Korea": 0,
+"Korea51": 0
+},
+"usgs": [
+{
+"page": 194,
+"uses": "There has been no domestic production of thallium since 1981. Small quantities are consumed annually, but variations in pricing and value complicate making accurate estimates of consumption value. The primary end uses included the following: radioisotope thallium-201 used for medical purposes in cardiovascular imaging; thallium used as an activator (sodium iodide crystal doped with thallium) in electronics for photoelectric cells and gamma radiation detection; thallium-barium-calcium-copper-oxide high-temperature superconductors; thallium used in lenses, prisms, and windows for infrared detection and transmission equipment; thallium-arsenic-selenium crystal filters used for light diffraction in acousto-optical measuring devices; and thallium used in mercury alloys for low temperature low-temperature thermometers and switches. Other uses include as an additive in glass to increase its refractive index and density, a catalyst for organic compound synthesis, a component in high-density liquids (thallium malonate formate or Clerici solution) for gravity separation of minerals.",
+"recycling": "None.",
+"resources": "Although thallium is reasonably abundant in the Earth’s crust, estimated at about 0.7 part per million, it exists mostly in association with potassium minerals in clays, granites, and soils, and it is not generally considered to be commercially recoverable from those materials. The major source of recoverable thallium is from trace amounts found in sulfide ores of copper, lead, zinc, and other metallic elements. Recent studies in northeastern China have revealed volcano-related uranium-molybdenum-thallium mineralization, indicating additional geologic environments in which thallium resources may be present. As such, world resources of thallium are adequate to supply world requirements.",
+"substitutes": "Although other materials and formulations can substitute for thallium in gamma radiation detection equipment and optics used for infrared detection and transmission, thallium materials are presently superior and more cost effective for these very specialized uses. The medical isotope technetium-99m is being used in cardiovascular-imaging applications instead of thallium. Nontoxic substitutes, such as tungsten compounds, are being marketed as substitutes for thallium in high-density liquids for gravity separation of minerals."
+}
+]
+},
+{
+"name": "Tin",
+"slug": "tin",
+"symbol": "Sn",
+"z": [
+50
+],
+"kind": "Metal",
+"steps": [
+{
+"name": "Ore",
+"text": "Cassiterite, tin oxide, often from river deposits.",
+"src": "P715 P716"
+},
+{
+"name": "Refined tin",
+"text": "Smelted.",
+"src": "M198"
+},
+{
+"name": "Products",
+"text": "Chemicals, tinplate, solder and alloys.",
+"src": "M198"
+}
+],
+"what": {
+"text": "A soft metal used in solder, which joins electronic parts, and to coat steel cans.",
+"src": "M198"
+},
+"form": {
+"text": "Traded as concentrate, refined metal and alloys.",
+"src": "-"
+},
+"lists": {
+"US": 1,
+"EU": 0,
+"Japan": 0,
+"Korea": 1,
+"Korea51": 1
+},
+"usgs": [
+{
+"page": 198,
+"uses": "Tin has not been mined or smelted in the United States since 1993 or 1989, respectively. Twenty-five firms accounted for more than 94% of the primary tin consumed domestically in 2025. The uses for tin in the United States were chemicals, 25%; tinplate, 16%; alloys, 12%; solder, 11%; babbitt, brass and bronze, and tinning, 7%; bar tin, 2%; and other, 27%. In 2025, the estimated customs value of imported refined tin was $970 million, and the estimated value of tin recovered from old scrap domestically was $340 million based on the average S&P Global Platts Metals Week New York dealer price for tin.",
+"recycling": "About 17,000 tons of tin from old and new scrap was estimated to have been recycled in 2025. Of this, about 10,000 tons was recovered from old scrap at 1 detinning plant and 31 secondary nonferrous-metal-processing plants, accounting for 22% of apparent consumption.",
+"resources": "Identified resources of tin in the United States, primarily in Alaska, were insignificant compared with those in the rest of the world. World resources, principally in western Africa, southeastern Asia, Australia, Bolivia, Brazil, Indonesia, and Russia, are extensive and, if developed, could sustain recent annual production rates well into the future.",
+"substitutes": "Aluminum, glass, paper, plastic, or tin-free steel substitute for tin in cans and containers. Other materials that substitute for tin are epoxy resins for solder; aluminum alloys, alternative copper-base alloys, and plastics for bronze; plastics for bearing metals that contain tin; and compounds of lead and sodium for some tin chemicals."
+}
+]
+},
+{
+"name": "Titanium",
+"slug": "titanium",
+"symbol": "Ti",
+"z": [
+22
+],
+"kind": "Metal",
+"steps": [
+{
+"name": "Ilmenite and rutile",
+"text": "Often mined from mineral sands.",
+"src": "M202"
+},
+{
+"name": "Slag or synthetic rutile",
+"text": "Ilmenite is upgraded.",
+"src": "P771"
+},
+{
+"name": "Pigment",
+"text": "By the sulphate or the chloride process.",
+"src": "P772"
+},
+{
+"name": "Sponge metal",
+"text": "A porous first form of the metal, used mostly in aircraft after melting.",
+"src": "M200"
+}
+],
+"what": {
+"text": "Two industries share one ore: white pigment (titanium dioxide) and titanium metal. Lists usually mean the metal.",
+"src": "P772 M202"
+},
+"form": {
+"text": "Traded as ilmenite and rutile concentrate, pigment, sponge and metal.",
+"src": "M200 M202"
+},
+"lists": {
+"US": 1,
+"EU": 1,
+"Japan": 1,
+"Korea": 1,
+"Korea51": 1
+},
+"usgs": [
+{
+"page": 200,
+"uses": "The United States did not produce titanium sponge metal in 2025. The last domestic sponge plant closed in 2024. The facility was in Utah and had an estimated capacity of 500 tons per year of sponge that was further refined for use in electronics. A second sponge facility in Henderson, NV, with an estimated capacity of 12,600 tons per year has been idled since 2020 owing to market conditions. A third facility in Rowley, UT, with an estimated capacity of 10,900 tons per year has remained idle since 2016. Although detailed 2025 consumption data were withheld to avoid disclosing proprietary data, the majority of titanium metal was used in aerospace applications, and the remainder was used in armor, chemical processing, marine hardware, medical implants, power generation, and other applications. The customs value of imported sponge was about $460 million, a 3% increase compared with $447 million in 2024. In 2025, titanium dioxide (TiO2) pigment production, by four companies operating five facilities in four States, was valued at an estimated $3 billion. The leading uses of TiO2 pigment were, in descending order, paints (including lacquers and varnishes), plastics, and paper. Other uses of TiO2 pigment included catalysts, ceramics, coated fabrics and textiles, floor coverings, printing ink, and roofing granules.",
+"recycling": "Owing to limited responses from voluntary surveys, consumption data for titanium scrap metal for the titanium metal industry were withheld. Consumption data for titanium scrap for the steel, superalloy, and other industries were not available.",
+"resources": "Resources of titanium minerals are discussed in the Titanium Mineral Concentrates chapter.",
+"substitutes": "Few materials possess titanium metal’s strength-to-weight ratio and corrosion resistance. In high-strength applications, titanium competes with aluminum, composites, intermetallics, steel, and superalloys. Aluminum, nickel, specialty steels, and zirconium alloys may be substituted for titanium for applications that require corrosion resistance. Ground calcium carbonate, precipitated calcium carbonate, kaolin, and talc compete with TiO2 as a white pigment."
+},
+{
+"page": 202,
+"uses": "In 2025, one company recovered ilmenite and rutile concentrates from its surface-mining operations near Nahunta, GA, and Starke, FL. A second company produced a mixed heavy-mineral concentrate from a mining operation in California. A third company began commercial production of ilmenite at a mine in Stony Creek, VA. Abrasive sands, monazite, and zircon were coproducts of domestic titanium minerals mining operations. Based on trade data through July, the estimated value of titanium mineral and synthetic concentrates imported into the United States in 2025 was $720 million. More than 95% of titanium mineral concentrates were consumed by domestic TiO2 pigment producers. The remainder was used in welding-rod coatings and for manufacturing carbides, chemicals, and titanium metal.",
+"recycling": "None.",
+"resources": "Ilmenite accounts for about 90% of the world’s consumption of titanium minerals. World resources of anatase, ilmenite, and rutile total more than 2 billion tons.",
+"substitutes": "Ilmenite, leucoxene, rutile, slag, and synthetic rutile compete as feedstock sources for producing TiO2 pigment, titanium metal, and welding-rod coatings."
+}
+]
+},
+{
+"name": "Tungsten",
+"slug": "tungsten",
+"symbol": "W",
+"z": [
+74
+],
+"kind": "Metal",
+"steps": [
+{
+"name": "Concentrate",
+"text": "Found on every continent except Antarctica.",
+"src": "M204"
+},
+{
+"name": "Ammonium paratungstate",
+"text": "The main intermediate chemical.",
+"src": "M204"
+},
+{
+"name": "Powder and carbide",
+"text": "Tungsten carbide powder.",
+"src": "M204"
+},
+{
+"name": "Products",
+"text": "Cutting and drilling tools, special steels and electrodes.",
+"src": "M204"
+}
+],
+"what": {
+"text": "A very dense metal, used for hardness.",
+"src": "M204"
+},
+"form": {
+"text": "Traded as concentrate, ammonium paratungstate, powder, carbide and scrap.",
+"src": "M204"
+},
+"lists": {
+"US": 1,
+"EU": 1,
+"Japan": 1,
+"Korea": 1,
+"Korea51": 1
+},
+"usgs": [
+{
+"page": 204,
+"uses": "Tungsten has not been mined commercially in the United States since 2015. There were seven U.S. companies that have the capability to convert tungsten concentrates, ammonium paratungstate (APT), tungsten oxide, and (or) scrap to tungsten metal powder, tungsten carbide powder, and (or) tungsten chemicals. An estimated 60% of the tungsten consumed in the United States was used in cemented carbide parts for cutting and wear-resistant applications, primarily in the construction, metalworking, mining, and oil- and gas-drilling industries. The remainder was used to make various alloys and specialty steels; electrodes, filaments, wires, and other components for electrical, electronic, heating, lighting, and welding applications; and chemicals for various applications.",
+"recycling": "The estimated quantity of secondary tungsten produced and the amount consumed from secondary sources by processors and end users in 2025 were withheld to avoid disclosing company proprietary data.",
+"resources": "World tungsten resources are geographically widespread. China ranked first in the world in tungsten resources and reserves. Significant tungsten resources have been identified on every continent except Antarctica.",
+"substitutes": "Potential substitutes for cemented tungsten carbides include cemented carbides based on molybdenum carbide, niobium carbide, or titanium carbide; ceramics; ceramic-metallic composites (cermets); and tool steels. Most of these options reduce rather than replace the amount of tungsten used. Potential substitutes for other applications are as follows: molybdenum for certain tungsten mill products; molybdenum steels for tungsten steels, although most molybdenum steels still contain tungsten; lighting based on carbon nanotube filaments, induction technology, and light-emitting diodes for lighting based on tungsten electrodes or filaments; depleted uranium or lead for tungsten or tungsten alloys in applications requiring high density or the ability to shield radiation; and depleted uranium alloys or hardened steel for cemented tungsten carbides or tungsten alloys in armor-piercing projectiles. In some applications, substitution would result in increased cost or a loss in product performance."
+}
+]
+},
+{
+"name": "Uranium",
+"slug": "uranium",
+"symbol": "U",
+"z": [
+92
+],
+"kind": "Metal",
+"steps": [
+{
+"name": "Ore",
+"text": "Mined, or dissolved underground (in situ leaching).",
+"src": "W"
+},
+{
+"name": "Oxide concentrate",
+"text": "Crushed, leached and precipitated. Also called yellowcake.",
+"src": "W"
+},
+{
+"name": "Conversion and enrichment",
+"text": "Turned into a gas and enriched in uranium-235.",
+"src": "W"
+},
+{
+"name": "Fuel",
+"text": "Pellets sealed in metal tubes.",
+"src": "W"
+}
+],
+"what": {
+"text": "The fuel of nuclear power stations. Some lists leave it out because it has its own rules.",
+"src": "W"
+},
+"form": {
+"text": "Traded as oxide concentrate, natural or enriched uranium.",
+"src": "W"
+},
+"lists": {
+"US": 1,
+"EU": 0,
+"Japan": 1,
+"Korea": 0,
+"Korea51": 0
+},
+"usgs": []
+},
+{
+"name": "Vanadium",
+"slug": "vanadium",
+"symbol": "V",
+"z": [
+23
+],
+"kind": "Metal",
+"steps": [
+{
+"name": "Ore or slag",
+"text": "Vanadium-bearing magnetite, or slag from steelmaking.",
+"src": "P814"
+},
+{
+"name": "Vanadium pentoxide",
+"text": "The main oxide.",
+"src": "P798"
+},
+{
+"name": "Ferrovanadium",
+"text": "An iron alloy.",
+"src": "P798"
+},
+{
+"name": "Products",
+"text": "Steel takes more than 90% of US use.",
+"src": "M206"
+}
+],
+"what": {
+"text": "A metal added to steel for strength.",
+"src": "M206"
+},
+"form": {
+"text": "Traded as vanadium pentoxide and ferrovanadium.",
+"src": "P798"
+},
+"by": {
+"text": "Most supply comes from iron-titanium ore and the steel slag made from it.",
+"src": "P814"
+},
+"lists": {
+"US": 1,
+"EU": 1,
+"Japan": 1,
+"Korea": 1,
+"Korea51": 1
+},
+"usgs": [
+{
+"page": 206,
+"uses": "Vanadium production in Utah from the mining of uraniferous sandstones on the Colorado Plateau ceased in early 2020 and was not restarted in 2025. Secondary vanadium production continued in Arkansas, Delaware, Ohio, Pennsylvania, and Texas, where processed waste materials (petroleum residues, spent catalysts, and utility ash) were used to produce ferrovanadium, vanadium-bearing chemicals or specialty alloys, and vanadium pentoxide. Estimated U.S. apparent consumption of vanadium in 2025 increased by 2% from that in 2024. Metallurgical use, primarily as an alloying agent for iron and steel, accounted for more than 90% of domestic reported vanadium consumption in 2025. Of the other uses for vanadium, the major nonmetallurgical use was in catalysts to produce maleic anhydride and sulfuric acid.",
+"recycling": "Recycling of vanadium is mainly associated with reprocessing vanadium catalysts into new catalysts. The range in vanadium content in spent catalysts varies depending on the crude oil feedstock and the uncertainty associated with the quantity of vanadium recycled from spent chemical process catalysts was significant.",
+"resources": "World resources of vanadium exceed 63 million tons. Vanadium occurs in deposits of phosphate rock, titaniferous magnetite, and uraniferous sandstone and siltstone, in which it constitutes less than 2% of the host rock. Significant quantities are also present in bauxite and carboniferous materials, such as coal, crude oil, oil shale, and tar sands. Because vanadium is typically recovered as a byproduct or coproduct, demonstrated world resources of the element are not fully indicative of available supplies.",
+"substitutes": "Steels containing various combinations of other alloying elements can be substituted for steels containing vanadium. Certain metals, such as manganese, molybdenum, niobium (columbium), titanium, and tungsten, are to some degree interchangeable with vanadium as alloying elements in steel. Platinum and nickel can replace vanadium compounds as catalysts in some chemical processes. Currently, no acceptable substitute for vanadium is available for use in aerospace titanium alloys."
+}
+]
+},
+{
+"name": "Zinc",
+"slug": "zinc",
+"symbol": "Zn",
+"z": [
+30
+],
+"kind": "Metal",
+"steps": [
+{
+"name": "Concentrate",
+"text": "Mined, often with lead.",
+"src": "M216 M118"
+},
+{
+"name": "Refined zinc",
+"text": "Smelted. Gallium, germanium and indium can be recovered here.",
+"src": "M216 M86 M92"
+},
+{
+"name": "Products",
+"text": "Galvanised steel, brass and castings.",
+"src": "M216"
+}
+],
+"what": {
+"text": "The metal that protects steel from rust.",
+"src": "M216"
+},
+"form": {
+"text": "Traded as concentrate, refined metal, alloys and oxide.",
+"src": "M216"
+},
+"lists": {
+"US": 1,
+"EU": 0,
+"Japan": 0,
+"Korea": 1,
+"Korea51": 1
+},
+"usgs": [
+{
+"page": 216,
+"uses": "The estimated value of zinc mined in 2025 was $2.2 billion. Zinc was mined in five States at six mining operations by five companies. Two smelter facilities, one primary and one secondary, operated by two companies, accounted for most of the commercial-grade zinc metal produced in the United States. Of the total reported zinc consumed, most was used to produce galvanized steel, followed by brass and bronze, zinc-base alloys, and other uses.",
+"recycling": "Refined zinc produced in the United States was recovered from secondary materials at both primary and secondary smelters. These secondary materials included galvanizing residues and crude zinc oxide recovered from electric arc furnace dust.",
+"resources": "Identified zinc resources of the world are about 1.9 billion tons.",
+"substitutes": "Aluminum and plastics substitute for galvanized sheet in automobiles; aluminum alloys, cadmium, paint, and plastic coatings replace zinc coatings in other applications. Aluminum- and magnesium-base alloys are major substitutes for zinc-base diecasting alloys. Many elements are substitutes for zinc in chemical, electronic, and pigment uses."
+}
+]
+},
+{
+"name": "Zirconium",
+"slug": "zirconium",
+"symbol": "Zr",
+"z": [
+40
+],
+"kind": "Metal",
+"steps": [
+{
+"name": "Zircon",
+"text": "Zirconium silicate.",
+"src": "M218"
+},
+{
+"name": "Zirconia",
+"text": "Zircon is reacted with caustic soda, chlorinated and calcined.",
+"src": "P836"
+},
+{
+"name": "Metal",
+"text": "The Kroll process uses magnesium.",
+"src": "P836"
+},
+{
+"name": "Products",
+"text": "Ceramics are the leading use. Also foundry sand and refractories.",
+"src": "M218"
+}
+],
+"what": {
+"text": "Used mostly as the mineral zircon, and as metal in nuclear reactors.",
+"src": "M218 P836"
+},
+"form": {
+"text": "Traded as zircon, zirconia, chemicals and metal.",
+"src": "M218 P836"
+},
+"by": {
+"text": "Mined with titanium minerals in heavy-mineral sands.",
+"src": "M218"
+},
+"lists": {
+"US": 1,
+"EU": 0,
+"Japan": 1,
+"Korea": 1,
+"Korea51": 1
+},
+"usgs": [
+{
+"page": 218,
+"uses": "In 2025, one company recovered zircon (zirconium silicate) from surface-mining operations in Florida and Georgia as a coproduct from the mining of heavy-mineral sands, and a second company processed existing mineral sands tailings in California. Zirconium metal and hafnium metal were produced from zirconium chemical intermediates by one producer in Oregon and one in Utah. Zirconium chemicals were produced from domestic and imported materials by the metal producer in Oregon and by at least five other companies. The leading end use for zircon was ceramics. Other primary uses of zircon included foundry sand, refractories, and zirconium chemicals. The leading use of hafnium metal was in superalloys.",
+"recycling": "Companies in Oregon and Utah recycled zirconium from new scrap generated during metal production and fabrication and (or) from post-commercial old scrap. Zircon foundry mold cores and spent or rejected zirconia refractories are often recycled but could not be quantified. Hafnium metal recycling was minimal.",
+"resources": "Resources of zircon in the United States included about 14 million tons associated with titanium resources in heavy-mineral-sand deposits. Phosphate rock and sand and gravel deposits could potentially yield substantial amounts of zircon as a byproduct. World resources of hafnium are associated with those of zircon and baddeleyite. Quantitative estimates of hafnium resources were not available.",
+"substitutes": "Chromite and olivine can substitute for zircon for some foundry applications. Dolomite and spinel refractories can also substitute for zircon in certain high-temperature applications. Niobium (columbium), stainless steel, and tantalum provide some substitution in nuclear applications, and titanium and synthetic materials may substitute in some chemical processing plant applications. Boron or cadmium-silver-indium alloys can substitute for hafnium metal in nuclear control rods. Zirconium can be used interchangeably with hafnium in certain superalloys."
+}
+]
+}
+]

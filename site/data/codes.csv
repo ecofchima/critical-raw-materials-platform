@@ -1,0 +1,321 @@
+hs2007,description,material,stage,position,shared,used,origin,use
+260600,Aluminium ores and concentrates,Aluminium,raw,"ore, concentrate or natural mineral",0,1,OECD,Main results
+262040,"Slag, ash and residues: (not from the manufacture of iron or steel), containing mainly aluminium",Aluminium,scrap,"slag, ash or residue",0,1,OECD,Main results
+281810,Aluminium oxide: artificial corundum,Aluminium,processed,chemical or compound,0,1,OECD,Main results
+281820,Aluminium oxide: other than artificial corundum,Aluminium,processed,chemical or compound,0,1,OECD,Main results
+281830,Aluminium hydroxide,Aluminium,processed,chemical or compound,0,1,OECD,Main results
+282612,Fluorides: of aluminium,Aluminium,processed,chemical or compound,1,1,OECD,Main results
+282732,Chlorides: of aluminium,Aluminium,processed,chemical or compound,0,1,OECD,Main results
+283322,Sulphates: of aluminium,Aluminium,processed,chemical or compound,0,1,OECD,Main results
+283330,Alums,Aluminium,processed,chemical or compound,0,1,OECD,Main results
+760110,"Aluminium: unwrought, (not alloyed)",Aluminium,processed,unwrought metal,0,1,OECD,Main results
+760120,"Aluminium: unwrought, alloys",Aluminium,processed,unwrought metal,0,1,OECD,Main results
+760200,Aluminium: waste and scrap,Aluminium,scrap,waste and scrap,0,1,OECD,Main results
+760310,Aluminium: powders of non-lamellar structure,Aluminium,processed,powder or flakes,0,1,OECD,Main results
+760320,"Aluminium: powders of lamellar structure, flakes",Aluminium,processed,powder or flakes,0,1,OECD,Main results
+760410,"Aluminium: (not alloyed), bars, rods and profiles",Aluminium,processed,semi-finished metal or article,0,1,OECD,Main results
+760421,"Aluminium: alloys, hollow profiles",Aluminium,processed,semi-finished metal or article,0,1,OECD,Main results
+760429,"Aluminium: alloys, bars, rods and profiles, other than hollow",Aluminium,processed,semi-finished metal or article,0,1,OECD,Main results
+760511,"Aluminium: (not alloyed), wire, maximum cross-sectional dimension exceeds 7mm",Aluminium,processed,semi-finished metal or article,0,1,OECD,Main results
+760519,"Aluminium: (not alloyed), wire, maximum cross-sectional dimension is 7mm or less",Aluminium,processed,semi-finished metal or article,0,1,OECD,Main results
+760521,"Aluminium: alloys, wire, maximum cross-sectional dimension exceeding 7mm",Aluminium,processed,semi-finished metal or article,0,1,OECD,Main results
+760529,"Aluminium: alloys, wire, maximum cross-sectional dimension is 7mm or less",Aluminium,processed,semi-finished metal or article,0,1,OECD,Main results
+760611,"Aluminium: plates, sheets and strip, thickness exceeding 0.2mm, (not alloyed), rectangular (including square)",Aluminium,processed,semi-finished metal or article,0,1,OECD,Main results
+760612,"Aluminium: plates, sheets and strip, thickness exceeding 0.2mm, alloys, rectangular (including square)",Aluminium,processed,semi-finished metal or article,0,1,OECD,Main results
+760691,"Aluminium: plates, sheets and strip, thickness exceeding 0.2mm, not alloyed, (not rectangular or square)",Aluminium,processed,semi-finished metal or article,0,1,OECD,Main results
+760692,"Aluminium: plates, sheets and strip, thickness exceeding 0.2mm, alloys, (not rectangular or square)",Aluminium,processed,semi-finished metal or article,0,1,OECD,Main results
+760711,"Aluminium: foil, (not backed), rolled (but not further worked), of a thickness not exceeding 0.2mm",Aluminium,processed,foil,0,1,OECD,Main results
+760719,"Aluminium: foil, (not backed), of a thickness not exceeding 0.2mm, not rolled",Aluminium,processed,foil,0,1,OECD,Main results
+760720,"Aluminium: foil, backed with paper, paperboard, plastics or similar backing materials, of a thickness (excluding any backing) not exceeding 0.2mm",Aluminium,processed,foil,0,1,OECD,Main results
+261710,Antimony ores and concentrates,Antimony,raw,"ore, concentrate or natural mineral",0,1,OECD,Main results
+262091,"Slag, ash and residues: (not from the manufacture of iron or steel), containing antimony, beryllium, cadmium, chromium or their mixtures",Antimony,scrap,"slag, ash or residue",1,1,OECD,Main results
+282580,Antimony oxides,Antimony,processed,chemical or compound,0,1,OECD,Main results
+811010,"Antimony and articles thereof: unwrought antimony, powders",Antimony,processed,unwrought metal or powder,0,1,OECD,Main results
+811020,Antimony: waste and scrap,Antimony,scrap,waste and scrap,0,1,OECD,Main results
+811090,"Antimony and articles thereof: wrought, other than waste and scrap",Antimony,processed,semi-finished metal or article,0,1,OECD,Main results
+262060,"Slag, ash and residues: (not from the manufacture of iron or steel), containing arsenic, mercury, thallium or their mixtures, of a kind used for the extraction of arsenic or those metals or for the manufacture of their chemical compounds",Arsenic,scrap,"slag, ash or residue",0,1,OECD,Main results
+280480,Arsenic,Arsenic,processed,element or metal,0,1,OECD,Main results
+251110,Barium sulphate (barytes): natural,Barytes,raw,"ore, concentrate or natural mineral",0,1,OECD,Main results
+281640,"Oxides, hydroxides and peroxides, of strontium or barium",Barytes,processed,chemical or compound,1,1,Added,"Main results, shared code"
+283327,Sulphates: of barium,Barytes,processed,chemical or compound,0,1,Added,Main results
+283660,Carbonates: barium carbonate,Barytes,processed,chemical or compound,0,1,Added,Main results
+262091,"Slag, ash and residues: (not from the manufacture of iron or steel), containing antimony, beryllium, cadmium, chromium or their mixtures",Beryllium,scrap,"slag, ash or residue",1,1,OECD,Main results
+280519,Alkali or alkali-earth metals: other than sodium and calcium,Beryllium,processed,element or metal,1,1,OECD,Main results
+811212,"Beryllium and articles thereof: unwrought beryllium, powders",Beryllium,processed,unwrought metal or powder,0,1,OECD,Main results
+811213,Beryllium: waste and scrap,Beryllium,scrap,waste and scrap,0,1,OECD,Main results
+811219,Beryllium and articles thereof: wrought other than waste and scrap,Beryllium,processed,semi-finished metal or article,0,1,OECD,Main results
+810600,"Bismuth: articles thereof, including waste and scrap",Bismuth,processed,metal in several forms,0,1,OECD,Main results
+252810,"Sodium borates: natural, whether or not calcined",Borates,raw,"ore, concentrate or natural mineral",0,1,OECD,Main results
+252890,"Borates: natural, and concentrates thereof, n.e.c. in heading no. 2528, excluding borates separated from natural brine: natural boric acid containing not more than 85% of H3Bo3 calculated on the dry weight",Borates,raw,"ore, concentrate or natural mineral",0,1,OECD,Main results
+280450,Boron: tellurium,Borates,processed,element or metal,1,1,OECD,Main results
+281000,Oxides of boron: boric acids,Borates,processed,chemical or compound,0,1,OECD,Main results
+284011,"Borates: disodium tetraborate (refined borax), anhydrous",Borates,processed,chemical or compound,0,1,OECD,Main results
+284019,"Borates: disodium tetraborate (refined borax), other than anhydrous",Borates,processed,chemical or compound,0,1,OECD,Main results
+284020,Borates: n.e.c. in heading no. 2840,Borates,processed,chemical or compound,0,1,OECD,Main results
+284030,Peroxoborates (perborates),Borates,processed,chemical or compound,0,1,OECD,Main results
+261000,Chromium ores and concentrates,Chromium,raw,"ore, concentrate or natural mineral",0,1,OECD,Main results
+262091,"Slag, ash and residues: (not from the manufacture of iron or steel), containing antimony, beryllium, cadmium, chromium or their mixtures",Chromium,scrap,"slag, ash or residue",1,1,OECD,Main results
+281910,Chromium trioxide,Chromium,processed,chemical or compound,0,1,OECD,Main results
+281990,Chromium oxides and hydroxides: excluding chromium trioxide,Chromium,processed,chemical or compound,0,1,OECD,Main results
+284130,Salts: sodium dichromate,Chromium,processed,chemical or compound,0,1,Added,Main results
+284150,"Salts: chromates, dichromates, peroxochromates: n.e.c. in heading no. 2841",Chromium,processed,chemical or compound,0,1,Added,Main results
+720241,"Ferro-alloys: ferro-chromium, containing by weight more than 4% of carbon",Chromium,processed,ferro-alloy,0,1,Added,Main results
+720249,"Ferro-alloys: ferro-chromium, containing by weight 4% or less of carbon",Chromium,processed,ferro-alloy,0,1,Added,Main results
+720250,Ferro-alloys: ferro-silico-chromium,Chromium,processed,ferro-alloy,0,1,Added,Main results
+811221,"Chromium and articles thereof: unwrought chromium, powders",Chromium,processed,unwrought metal or powder,0,1,OECD,Main results
+811222,Chromium: waste and scrap,Chromium,scrap,waste and scrap,0,1,OECD,Main results
+811229,Chromium and articles thereof: wrought other than waste and scrap,Chromium,processed,semi-finished metal or article,0,1,OECD,Main results
+260500,Cobalt ores and concentrates,Cobalt,raw,"ore, concentrate or natural mineral",0,1,OECD,Main results
+282200,Cobalt oxides and hydroxides: commercial cobalt oxides,Cobalt,processed,chemical or compound,0,1,OECD,Main results
+810520,"Cobalt: mattes and other intermediate products of cobalt metallurgy, unwrought cobalt, powders",Cobalt,processed,"intermediate, unwrought metal and powder",0,1,OECD,Main results
+810530,Cobalt: waste and scrap,Cobalt,scrap,waste and scrap,0,1,OECD,Main results
+810590,Cobalt: articles n.e.c. in heading no. 8105,Cobalt,processed,semi-finished metal or article,0,1,OECD,Main results
+270112,"Coal: bituminous, whether or not pulverised, but not agglomerated",Coking coal,raw,"ore, concentrate or natural mineral",0,1,OECD,Main results
+260300,Copper ores and concentrates,Copper,raw,"ore, concentrate or natural mineral",0,1,OECD,Main results
+262030,"Slag, ash and residues: (not from the manufacture of iron or steel), containing mainly copper",Copper,scrap,"slag, ash or residue",0,1,OECD,Main results
+282550,Copper oxides and hydroxides,Copper,processed,chemical or compound,0,1,OECD,Main results
+282741,Chloride oxides and chloride hydroxides: of copper,Copper,processed,chemical or compound,0,1,OECD,Main results
+283325,Sulphates: of copper,Copper,processed,chemical or compound,0,1,OECD,Main results
+740100,Copper mattes: cement copper (precipitated copper),Copper,processed,intermediate metal product,0,1,OECD,Main results
+740200,"Copper: unrefined, copper anodes for electrolytic refining",Copper,processed,intermediate metal product,0,1,OECD,Main results
+740311,"Copper: refined, unwrought, cathodes and sections of cathodes",Copper,processed,unwrought metal,0,1,OECD,Main results
+740312,"Copper: refined, unwrought, wire-bars",Copper,processed,unwrought metal,0,1,OECD,Main results
+740313,"Copper: refined, unwrought, billets",Copper,processed,unwrought metal,0,1,OECD,Main results
+740319,"Copper: refined, unwrought, n.e.c. in item no. 7403.1",Copper,processed,unwrought metal,0,1,OECD,Main results
+740321,Copper: copper-zinc base alloys (brass) unwrought,Copper,processed,unwrought metal,0,1,OECD,Main results
+740322,Copper: copper-tin base alloys (bronze) unwrought,Copper,processed,unwrought metal,0,1,OECD,Main results
+740329,Copper: copper alloys n.e.c. in heading no. 7403 (other than master alloys of heading no. 7405),Copper,processed,unwrought metal,0,1,OECD,Main results
+740400,Copper: waste and scrap,Copper,scrap,waste and scrap,0,1,OECD,Main results
+740500,Copper: master alloys of copper,Copper,processed,unwrought metal,0,1,OECD,Main results
+740610,Copper: powders of non-lamellar structure,Copper,processed,powder or flakes,0,1,OECD,Main results
+740620,"Copper: powders of lamellar structure, flakes",Copper,processed,powder or flakes,0,1,OECD,Main results
+740710,"Copper: bars, rods and profiles, of refined copper",Copper,processed,semi-finished metal or article,0,1,OECD,Main results
+740721,"Copper: bars, rods and profiles, of copper-zinc base alloys (brass)",Copper,processed,semi-finished metal or article,0,1,OECD,Main results
+740729,"Copper: bars, rods and profiles, of copper alloys (other than copper-zinc base alloys)",Copper,processed,semi-finished metal or article,0,1,OECD,Main results
+740811,"Copper: wire, of refined copper, of which the maximum cross-sectional dimension exceeds 6mm",Copper,processed,semi-finished metal or article,0,1,OECD,Main results
+740819,"Copper: wire, of refined copper, of which the maximum cross-sectional dimension is 6mm or less",Copper,processed,semi-finished metal or article,0,1,OECD,Main results
+740821,"Copper: wire, of copper-zinc base alloys (brass)",Copper,processed,semi-finished metal or article,0,1,OECD,Main results
+740822,"Copper: wire, of copper-nickel base alloys (cupro-nickel) or copper-nickel-zinc base alloys (nickel silver)",Copper,processed,semi-finished metal or article,0,1,OECD,Main results
+740829,"Copper: wire, of copper alloys (other than copper-zinc base alloys, copper-nickel base alloys or copper-nickel-zinc base alloys)",Copper,processed,semi-finished metal or article,0,1,OECD,Main results
+740911,"Copper: strip, of a thickness exceeding 0.15mm, of refined copper, in coils",Copper,processed,semi-finished metal or article,0,1,OECD,Main results
+740919,"Copper: plates and sheets, of a thickness exceeding 0.15mm, of refined copper, not in coils",Copper,processed,semi-finished metal or article,0,1,OECD,Main results
+740921,"Copper: strip, of a thickness exceeding 0.15mm, of copper-zinc base alloys (brass), in coils",Copper,processed,semi-finished metal or article,0,1,OECD,Main results
+740929,"Copper: plates and sheets, of a thickness exceeding 0.15mm, of copper-zinc base alloys (brass), not in coils",Copper,processed,semi-finished metal or article,0,1,OECD,Main results
+740931,"Copper: strip, of a thickness exceeding 0.15mm, of copper-tin base alloys (bronze), in coils",Copper,processed,semi-finished metal or article,0,1,OECD,Main results
+740939,"Copper: plates and sheets, of a thickness exceeding 0.15mm, of copper-tin base alloys, not in coils",Copper,processed,semi-finished metal or article,0,1,OECD,Main results
+740940,"Copper: plates, sheets and strip, of a thickness exceeding 0.15mm, of copper-nickel base alloys (cupro-nickel) or copper-nickel-zinc base alloys (nickel silver)",Copper,processed,semi-finished metal or article,0,1,OECD,Main results
+740990,"Copper: plates, sheets and strip, of a thickness exceeding 0.15mm, of copper alloys (other than copper-zinc base alloys, copper-tin base alloys, copper-nickel base alloys or copper-nickel-zinc base alloys)",Copper,processed,semi-finished metal or article,0,1,OECD,Main results
+741011,"Copper: foil, not backed, of a thickness not exceeding 0.15mm, of refined copper",Copper,processed,foil,0,1,OECD,Main results
+741012,"Copper: foil, not backed, of a thickness not exceeding 0.15mm, of copper alloys",Copper,processed,foil,0,1,OECD,Main results
+741021,"Copper: foil, backed with paper, paperboard, plastics or similar backing material, of a thickness (excluding any backing) not exceeding 0.15mm, of refined copper",Copper,processed,foil,0,1,OECD,Main results
+741022,"Copper: foil, backed with paper, paperboard, plastics or similar backing material, of a thickness (excluding any backing) not exceeding 0.15mm, of copper alloys",Copper,processed,foil,0,1,OECD,Main results
+252910,Feldspar,Feldspar,raw,"ore, concentrate or natural mineral",0,1,OECD,Main results
+252921,Fluorspar: containing by weight 97% or less of calcium fluoride,Fluorspar,raw,"ore, concentrate or natural mineral",0,1,OECD,Main results
+252922,Fluorspar: containing by weight more than 97% of calcium fluoride,Fluorspar,raw,"ore, concentrate or natural mineral",0,1,OECD,Main results
+252930,Leucite: nepheline and nepheline syenite,Fluorspar,raw,"ore, concentrate or natural mineral",0,1,OECD,Main results
+281111,Hydrogen fluoride (hydrofluoric acid),Fluorspar,processed,chemical or compound,0,1,Added,Main results
+282612,Fluorides: of aluminium,Fluorspar,processed,chemical or compound,1,1,Added,"Main results, shared code"
+282630,Sodium hexafluoroaluminate (synthetic cryolite),Fluorspar,processed,chemical or compound,0,1,Added,Main results
+811292,"Gallium, germanium, hafnium, indium, niobium (columbium), rhenium and vanadium: articles thereof, unwrought, including waste and scrap, powders",Gallium,processed,metal in several forms,1,1,OECD,Main results
+811299,"Gallium, germanium, hafnium, indium, niobium (columbium), rhenium and vanadium: articles thereof, other than unwrought including waste and scrap and powders",Gallium,processed,metal in several forms,1,1,OECD,Main results
+282560,Germanium oxides and zirconium dioxide,Germanium,processed,chemical or compound,1,1,OECD,Main results
+811292,"Gallium, germanium, hafnium, indium, niobium (columbium), rhenium and vanadium: articles thereof, unwrought, including waste and scrap, powders",Germanium,processed,metal in several forms,1,1,OECD,Main results
+811299,"Gallium, germanium, hafnium, indium, niobium (columbium), rhenium and vanadium: articles thereof, other than unwrought including waste and scrap and powders",Germanium,processed,metal in several forms,1,1,OECD,Main results
+811292,"Gallium, germanium, hafnium, indium, niobium (columbium), rhenium and vanadium: articles thereof, unwrought, including waste and scrap, powders",Hafnium,processed,metal in several forms,1,1,Added,"Main results, shared code"
+811299,"Gallium, germanium, hafnium, indium, niobium (columbium), rhenium and vanadium: articles thereof, other than unwrought including waste and scrap and powders",Hafnium,processed,metal in several forms,1,1,Added,"Main results, shared code"
+811292,"Gallium, germanium, hafnium, indium, niobium (columbium), rhenium and vanadium: articles thereof, unwrought, including waste and scrap, powders",Indium,processed,metal in several forms,1,1,OECD,Main results
+811299,"Gallium, germanium, hafnium, indium, niobium (columbium), rhenium and vanadium: articles thereof, other than unwrought including waste and scrap and powders",Indium,processed,metal in several forms,1,1,OECD,Main results
+260700,Lead ores and concentrates,Lead,raw,"ore, concentrate or natural mineral",0,1,OECD,Main results
+262021,"Slag, ash and residues: (not from the manufacture of iron or steel), containing mainly lead: leaded gasoline sludges and leaded anti-knock compound sludges",Lead,scrap,"slag, ash or residue",0,1,OECD,Main results
+262029,"Slag, ash and residues: (not from the manufacture of iron or steel), containing mainly lead: excluding leaded gasoline sludges and leaded anti-knock compound sludges",Lead,scrap,"slag, ash or residue",0,1,OECD,Main results
+282410,"Lead: lead monoxide (litharge, massicot)",Lead,processed,chemical or compound,0,1,OECD,Main results
+282490,Lead oxides: n.e.c. in heading no. 2824,Lead,processed,chemical or compound,0,1,OECD,Main results
+780110,"Lead: unwrought, refined",Lead,processed,unwrought metal,0,1,OECD,Main results
+780191,"Lead: unwrought, unrefined, containing by weight antimony as the principal other element",Lead,processed,unwrought metal,0,1,OECD,Main results
+780199,"Lead: unwrought, unrefined, not containing by weight antimony as the principal other element",Lead,processed,unwrought metal,0,1,OECD,Main results
+780200,Lead: waste and scrap,Lead,scrap,waste and scrap,0,1,OECD,Main results
+780411,"Lead: sheets, strip and foil, of a thickness (excluding any backing) not exceeding 0.2mm",Lead,processed,semi-finished metal or article,0,1,OECD,Main results
+780419,"Lead: plates, sheets, strip and foil, of a thickness (excluding any backing) exceeding 0.2mm",Lead,processed,semi-finished metal or article,0,1,OECD,Main results
+780420,Lead: powders and flakes,Lead,processed,powder or flakes,0,1,OECD,Main results
+780600,Lead: articles n.e.c. in chapter 78,Lead,processed,semi-finished metal or article,0,1,OECD,Main results
+282520,Lithium oxide and hydroxide,Lithium,processed,chemical or compound,0,1,OECD,Main results
+283691,Carbonates: lithium carbonate,Lithium,processed,chemical or compound,0,1,OECD,Main results
+251910,Magnesium carbonate (magnesite): natural,Magnesium,raw,"ore, concentrate or natural mineral",0,1,Added,Main results
+251990,"Magnesia, fused or dead-burned (sintered): whether or not containing small quantities of other oxides added before sintering, other magnesium oxide, whether or not pure, (not natural magnesium carbonate)",Magnesium,processed,chemical or compound,0,1,Added,Main results
+253020,"Kieserite, epsomite (natural magnesium sulphates)",Magnesium,raw,"ore, concentrate or natural mineral",0,1,Added,Main results
+280519,Alkali or alkali-earth metals: other than sodium and calcium,Magnesium,processed,element or metal,1,1,OECD,Main results
+281610,Hydroxide and peroxide of magnesium,Magnesium,processed,chemical or compound,0,1,OECD,Main results
+282731,Chlorides: of magnesium,Magnesium,processed,chemical or compound,0,1,OECD,Main results
+283321,Sulphates: of magnesium,Magnesium,processed,chemical or compound,0,1,OECD,Main results
+810411,"Magnesium: unwrought, containing at least 99.8% by weight of magnesium",Magnesium,processed,unwrought metal or powder,0,1,OECD,Main results
+810419,"Magnesium: unwrought, containing less than 99.8% by weight of magnesium",Magnesium,processed,unwrought metal or powder,0,1,OECD,Main results
+810420,Magnesium: waste and scrap,Magnesium,scrap,waste and scrap,0,1,OECD,Main results
+810430,"Magnesium: raspings, turnings and granules, graded according to size, powders",Magnesium,processed,unwrought metal or powder,0,1,OECD,Main results
+810490,Magnesium: articles n.e.c. in heading no. 8104,Magnesium,processed,semi-finished metal or article,0,1,OECD,Main results
+260200,"Manganese ores and concentrates, including ferruginous manganese ores and concentrates with a manganese content of 20% or more, calculated on the dry weight",Manganese,raw,"ore, concentrate or natural mineral",0,1,OECD,Main results
+282010,Manganese dioxide,Manganese,processed,chemical or compound,0,1,OECD,Main results
+282090,Manganese oxides: excluding manganese dioxide,Manganese,processed,chemical or compound,0,1,OECD,Main results
+284161,"Salts: of oxometallic or peroxometallic acids, manganites, manganates and permanganates, potassium permanganate",Manganese,processed,chemical or compound,0,1,OECD,Main results
+284169,"Salts: of oxometallic or peroxometallic acids, manganites, manganates and permanganates, other than potassium permanganate",Manganese,processed,chemical or compound,0,1,OECD,Main results
+720211,"Ferro-alloys: ferro-manganese, containing by weight more than 2% of carbon",Manganese,processed,ferro-alloy,0,1,Added,Main results
+720219,"Ferro-alloys: ferro-manganese, containing by weight 2% or less of carbon",Manganese,processed,ferro-alloy,0,1,Added,Main results
+720230,Ferro-alloys: ferro-silico-manganese,Manganese,processed,ferro-alloy,0,1,Added,Main results
+811100,"Manganese: articles thereof, including waste and scrap",Manganese,processed,metal in several forms,0,1,OECD,Main results
+261310,Molybdenum ores and concentrates: roasted,Molybdenum,processed,roasted concentrate,0,1,OECD,Main results
+261390,Molybdenum ores and concentrates: other than roasted,Molybdenum,raw,"ore, concentrate or natural mineral",0,1,OECD,Main results
+282570,Molybdenum oxides and hydroxides,Molybdenum,processed,chemical or compound,0,1,OECD,Main results
+284170,Salts: molybdates,Molybdenum,processed,chemical or compound,0,1,OECD,Main results
+720270,Ferro-alloys: ferro-molybdenum,Molybdenum,processed,ferro-alloy,0,1,Added,Main results
+810210,"Molybdenum: articles thereof, including waste and scrap, powders",Molybdenum,processed,powder or flakes,0,1,OECD,Main results
+810294,"Molybdenum: unwrought, including bars and rods obtained simply by sintering",Molybdenum,processed,unwrought metal or powder,0,1,OECD,Main results
+810295,"Molybdenum: bars and rods, other than those obtained simply by sintering, profiles, plates, sheets, strip and foil",Molybdenum,processed,semi-finished metal or article,0,1,OECD,Main results
+810296,Molybdenum: wire,Molybdenum,processed,semi-finished metal or article,0,1,OECD,Main results
+810297,Molybdenum: waste and scrap,Molybdenum,scrap,waste and scrap,0,1,OECD,Main results
+810299,Molybdenum: articles n.e.c. in heading no. 8102,Molybdenum,processed,semi-finished metal or article,0,1,OECD,Main results
+250410,"Graphite: natural, in powder or in flakes",Natural graphite,raw,"ore, concentrate or natural mineral",0,1,OECD,Main results
+250490,"Graphite: natural, in other forms, excluding powder or flakes",Natural graphite,raw,"ore, concentrate or natural mineral",0,1,OECD,Main results
+380120,Graphite: colloidal or semi-colloidal,Natural graphite,processed,graphite product,0,0,Added,Keep apart from main results
+380190,"Graphite or other carbon based preparations: in the form of pastes, blocks, plates or other semi-manufactures",Natural graphite,processed,graphite product,0,0,Added,Keep apart from main results
+260400,Nickel ores and concentrates,Nickel,raw,"ore, concentrate or natural mineral",0,1,OECD,Main results
+282540,Nickel oxides and hydroxides,Nickel,processed,chemical or compound,0,1,OECD,Main results
+282735,Chlorides: of nickel,Nickel,processed,chemical or compound,0,1,OECD,Main results
+283324,Sulphates: of nickel,Nickel,processed,chemical or compound,0,1,OECD,Main results
+720260,Ferro-alloys: ferro-nickel,Nickel,processed,ferro-alloy,0,1,Added,Main results
+750110,Nickel: nickel mattes,Nickel,processed,intermediate metal product,0,1,OECD,Main results
+750120,Nickel: oxide sinters and other intermediate products of nickel metallurgy,Nickel,processed,intermediate metal product,0,1,OECD,Main results
+750210,"Nickel: unwrought, not alloyed",Nickel,processed,unwrought metal,0,1,OECD,Main results
+750220,"Nickel: unwrought, alloys",Nickel,processed,unwrought metal,0,1,OECD,Main results
+750300,Nickel: waste and scrap,Nickel,scrap,waste and scrap,0,1,OECD,Main results
+750400,Nickel: powders and flakes,Nickel,processed,powder or flakes,0,1,OECD,Main results
+750511,"Nickel: bars, rods and profiles, not alloyed",Nickel,processed,semi-finished metal or article,0,1,OECD,Main results
+750512,"Nickel: bars, rods and profiles, of nickel alloys",Nickel,processed,semi-finished metal or article,0,1,OECD,Main results
+750521,"Nickel: wire, not alloyed",Nickel,processed,semi-finished metal or article,0,1,OECD,Main results
+750522,"Nickel: wire, of nickel alloys",Nickel,processed,semi-finished metal or article,0,1,OECD,Main results
+750610,"Nickel: plates, sheets, strip and foil, not alloyed",Nickel,processed,semi-finished metal or article,0,1,OECD,Main results
+750620,"Nickel: plates, sheets, strip and foil, of nickel alloys",Nickel,processed,semi-finished metal or article,0,1,OECD,Main results
+261590,"Niobium, tantalum, vanadium ores and concentrates",Niobium,raw,"ore, concentrate or natural mineral",1,1,OECD,Main results
+720293,Ferro-alloys: ferro-niobium,Niobium,processed,ferro-alloy,0,1,Added,Main results
+811292,"Gallium, germanium, hafnium, indium, niobium (columbium), rhenium and vanadium: articles thereof, unwrought, including waste and scrap, powders",Niobium,processed,metal in several forms,1,1,OECD,Main results
+811299,"Gallium, germanium, hafnium, indium, niobium (columbium), rhenium and vanadium: articles thereof, other than unwrought including waste and scrap and powders",Niobium,processed,metal in several forms,1,1,OECD,Main results
+251010,"Natural calcium phosphates, natural aluminium calcium phosphates and phosphatic chalk: unground",Phosphates,raw,"ore, concentrate or natural mineral",0,1,OECD,Main results
+251020,"Natural calcium phosphates, natural aluminium calcium phosphates and phosphatic chalk: ground",Phosphates,raw,"ore, concentrate or natural mineral",0,1,OECD,Main results
+280470,Phosphorus,Phosphates,processed,element or metal,0,1,OECD,Main results
+280920,Phosphoric acid and polyphosphoric acids,Phosphates,processed,chemical or compound,0,1,OECD,Main results
+283522,Phosphates: of mono- or disodium,Phosphates,processed,chemical or compound,0,1,OECD,Main results
+283524,Phosphates: of potassium,Phosphates,processed,chemical or compound,0,1,OECD,Main results
+283525,Phosphates: calcium hydrogenorthophosphate (dicalcium phosphate),Phosphates,processed,chemical or compound,0,1,OECD,Main results
+283526,Phosphates: of calcium n.e.c. in item no. 2835.25,Phosphates,processed,chemical or compound,0,1,OECD,Main results
+283529,"Phosphates: (other than of mono- or disodium, other than of potassium or of calcium hydrogenorthophosphate (dicalcium phosphate) and excluding other phosphates of calcium)",Phosphates,processed,chemical or compound,0,1,OECD,Main results
+283531,Polyphosphates: sodium triphosphate (sodium tripolyphosphate),Phosphates,processed,chemical or compound,0,1,OECD,Main results
+283539,Polyphosphates: other than sodium triphosphate (sodium tripolyphosphate),Phosphates,processed,chemical or compound,0,1,OECD,Main results
+310310,"Fertilizers, mineral or chemical: phosphatic, superphosphates",Phosphates,processed,fertiliser,0,0,Added,Keep apart from main results
+310530,"Fertilizers, mineral or chemical: diammonium hydrogenorthophosphate (diammonium phosphate)",Phosphates,processed,fertiliser,0,0,Added,Keep apart from main results
+310540,"Fertilizers, mineral or chemical: ammonium dihydrogenorthophosphate (monoammonium phosphate) and mixtures thereof with diammonium hydrogenorthophosphate (diammonium phosphate)",Phosphates,processed,fertiliser,0,0,Added,Keep apart from main results
+261690,Precious metal ores and concentrates: (excluding silver),Platinum-group metals,raw,"ore, concentrate or natural mineral",0,1,OECD,Main results
+284310,Colloidal precious metals: whether or not chemically defined,Platinum-group metals,processed,chemical or compound,1,1,OECD,Main results
+284390,"Inorganic or organic compounds: of precious metals (excluding gold and silver), whether or not chemically defined, amalgams of precious metals",Platinum-group metals,processed,chemical or compound,0,1,OECD,Main results
+711011,"Metals: platinum, unwrought or in powder form",Platinum-group metals,processed,unwrought metal or powder,0,1,OECD,Main results
+711019,"Metals: platinum, semi-manufactured",Platinum-group metals,processed,semi-finished metal,0,1,OECD,Main results
+711021,"Metals: palladium, unwrought or in powder form",Platinum-group metals,processed,unwrought metal or powder,0,1,OECD,Main results
+711029,"Metals: palladium, semi-manufactured",Platinum-group metals,processed,semi-finished metal,0,1,OECD,Main results
+711031,"Metals: rhodium, unwrought or in powder form",Platinum-group metals,processed,unwrought metal or powder,0,1,OECD,Main results
+711039,"Metals: rhodium, semi-manufactured",Platinum-group metals,processed,semi-finished metal,0,1,OECD,Main results
+711041,"Metals: iridium, osmium, ruthenium, unwrought or in powder form",Platinum-group metals,processed,unwrought metal or powder,0,1,OECD,Main results
+711049,"Metals: iridium, osmium, ruthenium, semi-manufactured",Platinum-group metals,processed,semi-finished metal,0,1,OECD,Main results
+711100,"Base metals, silver or gold, clad with platinum: not further worked than semi-manufactured",Platinum-group metals,processed,semi-finished metal,0,1,OECD,Main results
+711230,Waste and scrap of precious metal or of metal clad with precious metal: ash containing precious metal or precious metal compounds,Platinum-group metals,scrap,waste and scrap,1,1,OECD,Main results
+711292,"Waste and scrap of precious metals: of platinum, including metal clad with platinum but excluding sweepings containing other precious metals",Platinum-group metals,scrap,waste and scrap,0,1,OECD,Main results
+711299,"Waste and scrap of precious metals: waste and scrap of precious metals including metal clad with precious metals, other than that of gold and platinum and excluding ash which contains precious metal or precious metal compounds",Platinum-group metals,scrap,waste and scrap,1,1,OECD,Main results
+283421,Nitrates: of potassium,Potash,processed,chemical or compound,0,1,Added,Main results
+310420,"Fertilizers, mineral or chemical: potassic, potassium chloride",Potash,processed,fertiliser,0,1,OECD,Main results
+310430,"Fertilizers, mineral or chemical: potassic, potassium sulphate",Potash,processed,fertiliser,0,1,OECD,Main results
+310490,"Fertilizers, mineral or chemical: potassic, n.e.c. in heading no. 3104",Potash,processed,fertiliser,0,1,OECD,Main results
+280530,"Earth-metals, rare: scandium and yttrium, whether or not intermixed or interalloyed",Rare-earth elements,processed,element or metal,0,1,OECD,Main results
+284610,Cerium compounds,Rare-earth elements,processed,chemical or compound,0,1,OECD,Main results
+284690,"Compounds, inorganic or organic (excluding cerium), of rare-earth metals, of yttrium, scandium or of mixtures of these metals",Rare-earth elements,processed,chemical or compound,0,1,OECD,Main results
+811292,"Gallium, germanium, hafnium, indium, niobium (columbium), rhenium and vanadium: articles thereof, unwrought, including waste and scrap, powders",Rhenium,processed,metal in several forms,1,1,OECD,Main results
+811299,"Gallium, germanium, hafnium, indium, niobium (columbium), rhenium and vanadium: articles thereof, other than unwrought including waste and scrap and powders",Rhenium,processed,metal in several forms,1,1,OECD,Main results
+280490,Selenium,Selenium,processed,element or metal,0,1,OECD,Main results
+280461,Silicon: containing by weight not less than 99.99% of silicon,Silicon,processed,element or metal,0,1,OECD,Main results
+280469,Silicon: containing by weight less than 99.99% of silicon,Silicon,processed,element or metal,0,1,OECD,Main results
+281122,Silicon dioxide,Silicon,processed,chemical or compound,0,1,OECD,Main results
+283911,Silicates: sodium metasilicates,Silicon,processed,chemical or compound,0,1,OECD,Main results
+283919,Silicates: of sodium (excluding sodium metasilicates),Silicon,processed,chemical or compound,0,1,OECD,Main results
+283990,"Silicates: commercial alkali metal silicates, other than of sodium",Silicon,processed,chemical or compound,0,1,OECD,Main results
+284210,"Salts: double or complex silicates, including aluminosilicates, whether or not chemically defined",Silicon,processed,chemical or compound,0,1,OECD,Main results
+284920,"Carbides: of silicon, whether or not chemically defined",Silicon,processed,chemical or compound,0,1,OECD,Main results
+720221,"Ferro-alloys: ferro-silicon, containing by weight more than 55% of silicon",Silicon,processed,ferro-alloy,0,1,Added,Main results
+720229,"Ferro-alloys: ferro-silicon, containing by weight 55% or less of silicon",Silicon,processed,ferro-alloy,0,1,Added,Main results
+261610,Silver ores and concentrates,Silver,raw,"ore, concentrate or natural mineral",0,1,OECD,Main results
+284310,Colloidal precious metals: whether or not chemically defined,Silver,processed,chemical or compound,1,1,OECD,Main results
+284321,Silver compounds: silver nitrates,Silver,processed,chemical or compound,0,1,OECD,Main results
+284329,Silver compounds: excluding silver nitrates,Silver,processed,chemical or compound,0,1,OECD,Main results
+710610,Metals: silver powder,Silver,processed,unwrought metal or powder,0,1,OECD,Main results
+710691,"Metals: silver, unwrought, (but not powder)",Silver,processed,unwrought metal or powder,0,1,OECD,Main results
+710692,"Metals: silver, semi-manufactured",Silver,processed,semi-finished metal,0,1,OECD,Main results
+710700,Base metals clad with silver: not further worked than semi-manufactured,Silver,processed,semi-finished metal,0,1,OECD,Main results
+711230,Waste and scrap of precious metal or of metal clad with precious metal: ash containing precious metal or precious metal compounds,Silver,scrap,waste and scrap,1,1,OECD,Main results
+711299,"Waste and scrap of precious metals: waste and scrap of precious metals including metal clad with precious metals, other than that of gold and platinum and excluding ash which contains precious metal or precious metal compounds",Silver,scrap,waste and scrap,1,1,OECD,Main results
+280519,Alkali or alkali-earth metals: other than sodium and calcium,Strontium,processed,element or metal,1,1,OECD,Main results
+281640,"Oxides, hydroxides and peroxides, of strontium or barium",Strontium,processed,chemical or compound,1,1,OECD,Main results
+283692,Carbonates: strontium carbonate,Strontium,processed,chemical or compound,0,1,OECD,Main results
+261590,"Niobium, tantalum, vanadium ores and concentrates",Tantalum,raw,"ore, concentrate or natural mineral",1,1,OECD,Main results
+810320,"Tantalum: unwrought, including bars and rods obtained simply by sintering, powders",Tantalum,processed,unwrought metal or powder,0,1,OECD,Main results
+810330,Tantalum: waste and scrap,Tantalum,scrap,waste and scrap,0,1,OECD,Main results
+810390,Tantalum: articles n.e.c. in heading no. 8103,Tantalum,processed,semi-finished metal or article,0,1,OECD,Main results
+280450,Boron: tellurium,Tellurium,processed,element or metal,1,1,OECD,Main results
+811251,"Thallium and articles thereof: unwrought thallium, powders",Thallium,processed,unwrought metal or powder,0,1,Added,Main results
+811252,Thallium: waste and scrap,Thallium,scrap,waste and scrap,0,1,Added,Main results
+811259,"Thallium and articles thereof: other than unwrought thallium, powders or waste and scrap",Thallium,processed,semi-finished metal or article,0,1,Added,Main results
+260900,Tin ores and concentrates,Tin,raw,"ore, concentrate or natural mineral",0,1,OECD,Main results
+800110,"Tin: unwrought, not alloyed",Tin,processed,unwrought metal,0,1,OECD,Main results
+800120,"Tin: unwrought, alloys",Tin,processed,unwrought metal,0,1,OECD,Main results
+800200,Tin: waste and scrap,Tin,scrap,waste and scrap,0,1,OECD,Main results
+800300,"Tin: bars, rods, profiles and wire",Tin,processed,semi-finished metal or article,0,1,OECD,Main results
+800700,Tin: articles n.e.c. in chapter 80,Tin,processed,semi-finished metal or article,0,1,OECD,Main results
+261400,Titanium ores and concentrates,Titanium,raw,"ore, concentrate or natural mineral",0,1,OECD,Main results
+282300,Titanium oxides,Titanium,processed,chemical or compound,0,1,OECD,Main results
+320611,"Colouring matter: pigments and preparations based on titanium dioxide, containing 80% or more by weight of titanium dioxide calculated on the dry matter",Titanium,processed,pigment,0,0,Added,Keep apart from main results
+320619,"Colouring matter: pigments and preparations based on titanium dioxide, containing less than 80% by weight of titanium dioxide calculated on the dry weight",Titanium,processed,pigment,0,0,Added,Keep apart from main results
+720291,Ferro-alloys: ferro-titanium and ferro-silico-titanium,Titanium,processed,ferro-alloy,0,1,Added,Main results
+810820,"Titanium: unwrought, powders",Titanium,processed,unwrought metal or powder,0,1,OECD,Main results
+810830,Titanium: waste and scrap,Titanium,scrap,waste and scrap,0,1,OECD,Main results
+810890,"Titanium: other than unwrought, n.e.c. in heading no. 8108",Titanium,processed,semi-finished metal or article,0,1,OECD,Main results
+261100,Tungsten ores and concentrates,Tungsten,raw,"ore, concentrate or natural mineral",0,1,OECD,Main results
+284180,Salts: tungstates (wolframates),Tungsten,processed,chemical or compound,0,1,OECD,Main results
+720280,Ferro-alloys: ferro-tungsten and ferro-silico-tungsten,Tungsten,processed,ferro-alloy,0,1,Added,Main results
+810110,"Tungsten (wolfram): articles thereof, including waste and scrap, powders",Tungsten,processed,powder or flakes,0,1,OECD,Main results
+810194,"Tungsten (wolfram): unwrought, including bars and rods obtained simply by sintering",Tungsten,processed,unwrought metal or powder,0,1,OECD,Main results
+810196,Tungsten (wolfram): wire,Tungsten,processed,semi-finished metal or article,0,1,OECD,Main results
+810197,Tungsten (wolfram): waste and scrap,Tungsten,scrap,waste and scrap,0,1,OECD,Main results
+810199,Tungsten (wolfram): articles n.e.c. in heading no. 8101,Tungsten,processed,semi-finished metal or article,0,1,OECD,Main results
+261210,Uranium ores and concentrates,Uranium,raw,"ore, concentrate or natural mineral",0,1,Added,Main results
+284410,"Uranium: natural uranium and its compounds, alloys, dispersions (including cermets), ceramic products and mixtures containing natural uranium or natural uranium compounds",Uranium,processed,chemical or compound,0,1,Added,Main results
+284420,"Uranium: enriched in U235, plutonium, their compounds, alloys dispersions (including cermets), ceramic products and mixtures containing uranium enriched in U235, plutonium or compounds of these products",Uranium,processed,chemical or compound,0,1,Added,Main results
+284430,"Uranium: depleted in U235, thorium, their compounds, alloys, dispersions (including cermets), ceramic products and mixtures containing uranium depleted in U235, thorium: compounds of these products",Uranium,processed,chemical or compound,0,0,Added,Keep apart from main results
+261590,"Niobium, tantalum, vanadium ores and concentrates",Vanadium,raw,"ore, concentrate or natural mineral",1,1,OECD,Main results
+282530,Vanadium oxides and hydroxides,Vanadium,processed,chemical or compound,0,1,OECD,Main results
+720292,Ferro-alloys: ferro-vanadium,Vanadium,processed,ferro-alloy,0,1,Added,Main results
+811292,"Gallium, germanium, hafnium, indium, niobium (columbium), rhenium and vanadium: articles thereof, unwrought, including waste and scrap, powders",Vanadium,processed,metal in several forms,1,1,OECD,Main results
+811299,"Gallium, germanium, hafnium, indium, niobium (columbium), rhenium and vanadium: articles thereof, other than unwrought including waste and scrap and powders",Vanadium,processed,metal in several forms,1,1,OECD,Main results
+260800,Zinc ores and concentrates,Zinc,raw,"ore, concentrate or natural mineral",0,1,OECD,Main results
+262011,"Slag, ash and residues: (not from the manufacture of iron or steel), containing mainly zinc, hard zinc spelter",Zinc,scrap,"slag, ash or residue",0,1,OECD,Main results
+262019,"Slag, ash and residues: (not from the manufacture of iron or steel), containing mainly zinc, other than hard zinc spelter",Zinc,scrap,"slag, ash or residue",0,1,OECD,Main results
+281700,Zinc: oxide and peroxide,Zinc,processed,chemical or compound,0,1,OECD,Main results
+790111,"Zinc: unwrought, (not alloyed), containing by weight 99.99% or more of zinc",Zinc,processed,unwrought metal,0,1,OECD,Main results
+790112,"Zinc: unwrought, (not alloyed), containing by weight less than 99.99% of zinc",Zinc,processed,unwrought metal,0,1,OECD,Main results
+790120,"Zinc: unwrought, alloys",Zinc,processed,unwrought metal,0,1,OECD,Main results
+790200,Zinc: waste and scrap,Zinc,scrap,waste and scrap,0,1,OECD,Main results
+790310,Zinc dust,Zinc,processed,powder or flakes,0,1,OECD,Main results
+790390,Zinc: powders and flakes,Zinc,processed,powder or flakes,0,1,OECD,Main results
+790400,"Zinc: bars, rods, profiles and wire",Zinc,processed,semi-finished metal or article,0,1,OECD,Main results
+790500,"Zinc: plates, sheets, strip and foil",Zinc,processed,semi-finished metal or article,0,1,OECD,Main results
+790700,Zinc: articles n.e.c. in chapter 79,Zinc,processed,semi-finished metal or article,0,1,OECD,Main results
+261510,Zirconium ores and concentrates,Zirconium,raw,"ore, concentrate or natural mineral",0,1,OECD,Main results
+282560,Germanium oxides and zirconium dioxide,Zirconium,processed,chemical or compound,1,1,OECD,Main results
+810920,"Zirconium: unwrought, powders",Zirconium,processed,unwrought metal or powder,0,1,OECD,Main results
+810930,Zirconium: waste and scrap,Zirconium,scrap,waste and scrap,0,1,OECD,Main results
+810990,"Zirconium: other than unwrought, n.e.c. in heading no. 8109",Zirconium,processed,semi-finished metal or article,0,1,OECD,Main results
+380110,Graphite: artificial,Artificial graphite,processed,artificial graphite,0,1,Added by the study,Main results
+850511,"Magnets: permanent magnets and articles intended to become permanent magnets after magnetisation, of metal",Metal permanent magnets,component,component,0,1,Added by the study,Results until 2023
+853400,Circuits: printed,Printed circuits,component,component,0,1,Added by the study,Results until 2023

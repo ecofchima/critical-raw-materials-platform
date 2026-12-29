@@ -1,0 +1,230 @@
+iso3,name,eu
+EU,European Union,0
+AFG,Afghanistan,0
+ALB,Albania,0
+DZA,Algeria,0
+ASM,American Samoa,0
+AND,Andorra,0
+AGO,Angola,0
+ATG,Antigua and Barbuda,0
+AZE,Azerbaijan,0
+ARG,Argentina,0
+AUS,Australia,0
+AUT,Austria,1
+BHS,Bahamas,0
+BHR,Bahrain,0
+BGD,Bangladesh,0
+ARM,Armenia,0
+BRB,Barbados,0
+BEL,Belgium,1
+BMU,Bermuda,0
+BTN,Bhutan,0
+BOL,Bolivia,0
+BIH,Bosnia and Herzegovina,0
+BWA,Botswana,0
+BRA,Brazil,0
+BLZ,Belize,0
+IOT,Br. Indian Ocean Terr.,0
+SLB,Solomon Isds,0
+VGB,Br. Virgin Isds,0
+BRN,Brunei,0
+BGR,Bulgaria,1
+MMR,Myanmar,0
+BDI,Burundi,0
+BLR,Belarus,0
+KHM,Cambodia,0
+CMR,Cameroon,0
+CAN,Canada,0
+CPV,Cabo Verde,0
+CYM,Cayman Isds,0
+CAF,Central African Republic,0
+LKA,Sri Lanka,0
+TCD,Chad,0
+CHL,Chile,0
+CHN,China,0
+CXR,Christmas Isds,0
+CCK,Cocos Isds,0
+COL,Colombia,0
+COM,Comoros,0
+MYT,Mayotte (Overseas France),0
+COG,Congo Republic,0
+COD,DR Congo,0
+COK,Cook Isds,0
+CRI,Costa Rica,0
+HRV,Croatia,1
+CUB,Cuba,0
+CYP,Cyprus,1
+CZE,Czechia,1
+BEN,Benin,0
+DNK,Denmark,1
+DMA,Dominica,0
+DOM,Dominican Republic,0
+ECU,Ecuador,0
+SLV,El Salvador,0
+GNQ,Equatorial Guinea,0
+ETH,Ethiopia,0
+ERI,Eritrea,0
+EST,Estonia,1
+FLK,Falkland Isds (Malvinas),0
+FJI,Fiji,0
+FIN,Finland,1
+FRA,France,1
+PYF,French Polynesia,0
+ATF,Fr. South Antarctic Terr.,0
+DJI,Djibouti,0
+GAB,Gabon,0
+GEO,Georgia,0
+GMB,Gambia,0
+PSE,State of Palestine,0
+DEU,Germany,1
+GHA,Ghana,0
+GIB,Gibraltar,0
+KIR,Kiribati,0
+GRC,Greece,1
+GRL,Greenland,0
+GRD,Grenada,0
+GUM,Guam,0
+GTM,Guatemala,0
+GIN,Guinea,0
+GUY,Guyana,0
+HTI,Haiti,0
+HND,Honduras,0
+HKG,Hong Kong,0
+HUN,Hungary,1
+ISL,Iceland,0
+IDN,Indonesia,0
+IRN,Iran,0
+IRQ,Iraq,0
+IRL,Ireland,1
+ISR,Israel,0
+ITA,Italy,1
+CIV,Côte d'Ivoire,0
+JAM,Jamaica,0
+JPN,Japan,0
+KAZ,Kazakhstan,0
+JOR,Jordan,0
+KEN,Kenya,0
+PRK,North Korea,0
+KOR,Korea,0
+KWT,Kuwait,0
+KGZ,Kyrgyzstan,0
+LAO,Laos,0
+LBN,Lebanon,0
+LSO,Lesotho,0
+LVA,Latvia,1
+LBR,Liberia,0
+LBY,Libya,0
+LTU,Lithuania,1
+LUX,Luxembourg,1
+MAC,"China, Macao SAR",0
+MDG,Madagascar,0
+MWI,Malawi,0
+MYS,Malaysia,0
+MDV,Maldives,0
+MLI,Mali,0
+MLT,Malta,1
+MRT,Mauritania,0
+MUS,Mauritius,0
+MEX,Mexico,0
+S19,Taiwan*,0
+MNG,Mongolia,0
+MDA,Moldova,0
+MNE,Montenegro,0
+MSR,Montserrat,0
+MAR,Morocco,0
+MOZ,Mozambique,0
+OMN,Oman,0
+NAM,Namibia,0
+NRU,Nauru,0
+NPL,Nepal,0
+NLD,Netherlands,1
+ANT,Netherlands Antilles (...2010),0
+CUW,Curaçao,0
+ABW,Aruba,0
+SXM,Saint Maarten,0
+BES,Bonaire,0
+NCL,New Caledonia,0
+VUT,Vanuatu,0
+NZL,New Zealand,0
+NIC,Nicaragua,0
+NER,Niger,0
+NGA,Nigeria,0
+NIU,Niue,0
+NFK,Norfolk Isds,0
+NOR,Norway,0
+MNP,N. Mariana Isds,0
+FSM,FS Micronesia,0
+MHL,Marshall Isds,0
+PLW,Palau,0
+PAK,Pakistan,0
+PAN,Panama,0
+PNG,Papua New Guinea,0
+PRY,Paraguay,0
+PER,Peru,0
+PHL,Philippines,0
+PCN,Pitcairn,0
+POL,Poland,1
+PRT,Portugal,1
+GNB,Guinea-Bissau,0
+TLS,Timor-Leste,0
+QAT,Qatar,0
+ROU,Romania,1
+RUS,Russia,0
+RWA,Rwanda,0
+BLM,Saint Barthélemy,0
+SHN,Saint Helena,0
+KNA,Saint Kitts and Nevis,0
+AIA,Anguilla,0
+LCA,Saint Lucia,0
+SPM,Saint Pierre and Miquelon,0
+VCT,Saint Vincent and the Grenadines,0
+SMR,San Marino,0
+STP,Sao Tome and Principe,0
+SAU,Saudi Arabia,0
+SEN,Senegal,0
+SRB,Serbia,0
+SYC,Seychelles,0
+SLE,Sierra Leone,0
+IND,India,0
+SGP,Singapore,0
+SVK,Slovakia,1
+VNM,Viet Nam,0
+SVN,Slovenia,1
+SOM,Somalia,0
+ZAF,South Africa,0
+ZWE,Zimbabwe,0
+ESP,Spain,1
+SSD,South Sudan,0
+SDN,Sudan,0
+SUR,Suriname,0
+SWZ,Eswatini,0
+SWE,Sweden,1
+CHE,Switzerland,0
+SYR,Syria,0
+TJK,Tajikistan,0
+THA,Thailand,0
+TGO,Togo,0
+TKL,Tokelau,0
+TON,Tonga,0
+TTO,Trinidad and Tobago,0
+ARE,United Arab Emirates,0
+TUN,Tunisia,0
+TUR,Türkiye,0
+TKM,Turkmenistan,0
+TCA,Turks and Caicos Isds,0
+TUV,Tuvalu,0
+UGA,Uganda,0
+UKR,Ukraine,0
+MKD,North Macedonia,0
+EGY,Egypt,0
+GBR,United Kingdom,0
+TZA,Tanzania,0
+USA,United States,0
+BFA,Burkina Faso,0
+URY,Uruguay,0
+UZB,Uzbekistan,0
+VEN,Venezuela,0
+WLF,Wallis and Futuna Isds,0
+WSM,Samoa,0
+YEM,Yemen,0
+ZMB,Zambia,0

@@ -1,0 +1,48 @@
+material,slug,window,world_exports_kusd,top_exporter,top_exporter_share,hhi_exports,basis
+Aluminium,aluminium,2022-2024,179251664,CHN,0.1281,0.0515,own codes
+Antimony,antimony,2022-2024,1712780,CHN,0.3235,0.1508,own codes
+Arsenic,arsenic,2022-2024,16182,CHN,0.4083,0.2956,own codes
+Barytes,barytes,2022-2024,1180919,CHN,0.2681,0.1468,own codes
+Beryllium,beryllium,2022-2024,62249,KAZ,0.5238,0.3869,own codes
+Bismuth,bismuth,2022-2024,91811,CHN,0.4696,0.2658,own codes
+Borates,borates,2022-2024,2449725,TUR,0.5251,0.3414,own codes
+Chromium,chromium,2022-2024,17403623,ZAF,0.514,0.3048,own codes
+Cobalt,cobalt,2022-2024,8274424,COD,0.5789,0.3502,own codes
+Coking coal,coking-coal,2022-2024,149203599,AUS,0.4009,0.2152,own codes
+Copper,copper,2022-2024,270168386,CHL,0.175,0.0627,own codes
+Feldspar,feldspar,2022-2024,617078,TUR,0.5122,0.2962,own codes
+Fluorspar,fluorspar,2022-2024,2117497,CHN,0.3286,0.1684,own codes
+Gallium,gallium,2022-2024,1645645,CHN,0.2694,0.1469,shared codes only
+Germanium,germanium,2022-2024,2051544,CHN,0.301,0.1501,shared codes only
+Hafnium,hafnium,2022-2024,1645645,CHN,0.2694,0.1469,shared codes only
+Indium,indium,2022-2024,1645645,CHN,0.2694,0.1469,shared codes only
+Lead,lead,2022-2024,13770198,MEX,0.1238,0.0517,own codes
+Lithium,lithium,2022-2024,12984907,CHL,0.5235,0.4027,own codes
+Magnesium,magnesium,2022-2024,5845190,CHN,0.5707,0.3452,own codes
+Manganese,manganese,2022-2024,15721703,ZAF,0.2324,0.112,own codes
+Molybdenum,molybdenum,2022-2024,11127941,CHL,0.2468,0.1194,own codes
+Natural graphite,natural-graphite,2022-2024,660347,CHN,0.5346,0.3139,own codes
+Nickel,nickel,2022-2024,61969328,IDN,0.3494,0.1508,own codes
+Niobium,niobium,2022-2024,3104280,BRA,0.8182,0.6803,own codes
+Phosphates,phosphates,2022-2024,16866442,MAR,0.2041,0.0937,own codes
+Platinum-group metals,platinum-group-metals,2022-2024,75870059,ZAF,0.2763,0.1284,own codes
+Potash,potash,2022-2024,26715581,CAN,0.3942,0.2105,own codes
+Rare-earth elements,rare-earth-elements,2022-2024,3773503,MMR,0.253,0.1493,own codes
+Rhenium,rhenium,2022-2024,1645645,CHN,0.2694,0.1469,shared codes only
+Selenium,selenium,2022-2024,113681,JPN,0.147,0.0996,own codes
+Silicon,silicon,2022-2024,18584322,CHN,0.2663,0.1239,own codes
+Silver,silver,2022-2024,32246630,CHN,0.1414,0.0712,own codes
+Strontium,strontium,2022-2024,92276,EU,0.6325,0.4649,own codes
+Tantalum,tantalum,2022-2024,1055049,CHN,0.2646,0.1788,own codes
+Tellurium,tellurium,2022-2024,211136,CHN,0.2909,0.1569,shared codes only
+Thallium,thallium,2022-2024,3346,CHN,0.4195,0.3135,own codes
+Tin,tin,2022-2024,8379429,IDN,0.2819,0.1143,own codes
+Titanium,titanium,2022-2024,11524205,USA,0.1804,0.082,own codes
+Tungsten,tungsten,2022-2024,1777874,CHN,0.3159,0.141,own codes
+Uranium,uranium,2022-2024,16521516,KAZ,0.2264,0.1438,own codes
+Vanadium,vanadium,2022-2024,1113284,EU,0.2211,0.1555,own codes
+Zinc,zinc,2022-2024,27983233,AUS,0.1082,0.0575,own codes
+Zirconium,zirconium,2022-2024,2226000,ZAF,0.2755,0.1276,own codes
+Artificial graphite,artificial-graphite,2022-2024,2294553,CHN,0.6059,0.3902,code added by the study
+Metal permanent magnets,metal-permanent-magnets,2021-2023,5682904,CHN,0.6352,0.4272,code added by the study
+Printed circuits,printed-circuits,2021-2023,52801906,CHN,0.4888,0.278,code added by the study
