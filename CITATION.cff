@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: Critical Raw Materials Platform (CRMP)
+message: Please cite the platform, and the source printed below each chart.
+type: software
+authors:
+  - family-names: Chima Hernández
+    given-names: María Fernanda
+url: https://crm.data204.com
+date-released: 2026-12-28
+license: MIT

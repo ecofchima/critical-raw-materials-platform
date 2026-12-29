@@ -1,0 +1,66 @@
+material,exchange,contracts,source
+Aluminium,London Metal Exchange,Aluminium,https://www.lme.com/en/Metals
+Aluminium,London Metal Exchange,Alumina (Platts),https://www.lme.com/en/Metals
+Aluminium,CME Group (COMEX and NYMEX),Aluminium; Alumina FOB Australia,https://www.cmegroup.com/markets/metals/metals-product-guide
+Aluminium,Shanghai Futures Exchange,Aluminium,https://www.orientfutures.com.sg/china-market-access/shanghai-futures-exchange-shfe/
+Aluminium,Shanghai Futures Exchange,Alumina,https://www.yieh.com/en/alumina-futures-listed-for-trading-on-shfe/141862
+Antimony,No exchange contract found,Sold in contracts between firms; the yearly price comes from a price report or from customs values,See prices.csv
+Arsenic,No exchange contract found,Sold in contracts between firms; the yearly price comes from a price report or from customs values,See prices.csv
+Barytes,No exchange contract found,Sold in contracts between firms; the yearly price comes from a price report or from customs values,See prices.csv
+Beryllium,No exchange contract found,Sold in contracts between firms; the yearly price comes from a price report or from customs values,See prices.csv
+Bismuth,No exchange contract found,Sold in contracts between firms; the yearly price comes from a price report or from customs values,See prices.csv
+Borates,No exchange contract found,Sold in contracts between firms; the yearly price comes from a price report or from customs values,See prices.csv
+Caesium,No exchange contract found,"No market price: caesium metal is not traded in commercial quantities (USGS 2026, page 68)",
+Chromium,No exchange contract found,Sold in contracts between firms; the yearly price comes from a price report or from customs values,See prices.csv
+Cobalt,London Metal Exchange,Cobalt; Cobalt (Fastmarkets),https://www.lme.com/en/Metals
+Cobalt,CME Group (COMEX and NYMEX),Cobalt metal; Cobalt hydroxide CIF China,https://www.cmegroup.com/markets/metals/metals-product-guide
+Coking coal,No exchange contract found,Not covered by the sources used,
+Copper,London Metal Exchange,Copper,https://www.lme.com/en/Metals
+Copper,CME Group (COMEX and NYMEX),Copper,https://www.cmegroup.com/markets/metals/metals-product-guide
+Copper,Shanghai Futures Exchange,Copper,https://www.orientfutures.com.sg/china-market-access/shanghai-futures-exchange-shfe/
+Feldspar,No exchange contract found,Sold in contracts between firms; the yearly price comes from a price report or from customs values,See prices.csv
+Fluorspar,No exchange contract found,Sold in contracts between firms; the yearly price comes from a price report or from customs values,See prices.csv
+Gallium,No exchange contract found,Sold in contracts between firms; the yearly price comes from a price report or from customs values,See prices.csv
+Germanium,No exchange contract found,Sold in contracts between firms; the yearly price comes from a price report or from customs values,See prices.csv
+Hafnium,No exchange contract found,Sold in contracts between firms; the yearly price comes from a price report or from customs values,See prices.csv
+Helium,No exchange contract found,No yearly price series. USGS gives an estimated base price of about USD 12 per cubic metre in 2025 (page 100),
+Indium,No exchange contract found,Sold in contracts between firms; the yearly price comes from a price report or from customs values,See prices.csv
+Lead,London Metal Exchange,Lead,https://www.lme.com/en/Metals
+Lead,CME Group (COMEX and NYMEX),Lead,https://www.cmegroup.com/markets/metals/metals-product-guide
+Lead,Shanghai Futures Exchange,Lead,https://www.orientfutures.com.sg/china-market-access/shanghai-futures-exchange-shfe/
+Lithium,London Metal Exchange,Lithium hydroxide CIF (Fastmarkets),https://www.lme.com/en/Metals
+Lithium,CME Group (COMEX and NYMEX),Lithium hydroxide; Lithium carbonate; Spodumene CIF China,https://www.cmegroup.com/markets/metals/metals-product-guide
+Lithium,Guangzhou Futures Exchange,Lithium carbonate,https://www.argusmedia.com/en/news-and-insights/latest-market-news/2642077-china-s-gfex-launches-polysilicon-futures-contracts
+Magnesium,No exchange contract found,Sold in contracts between firms; the yearly price comes from a price report or from customs values,See prices.csv
+Manganese,No exchange contract found,Sold in contracts between firms; the yearly price comes from a price report or from customs values,See prices.csv
+Molybdenum,London Metal Exchange,Molybdenum (Platts),https://www.lme.com/en/Metals
+Molybdenum,CME Group (COMEX and NYMEX),Molybdenum oxide (Platts),https://www.cmegroup.com/markets/metals/metals-product-guide
+Natural graphite,No exchange contract found,Sold in contracts between firms; the yearly price comes from a price report or from customs values,See prices.csv
+Nickel,London Metal Exchange,Nickel,https://www.lme.com/en/Metals
+Nickel,Shanghai Futures Exchange,Nickel,https://www.orientfutures.com.sg/china-market-access/shanghai-futures-exchange-shfe/
+Niobium,No exchange contract found,Sold in contracts between firms; the yearly price comes from a price report or from customs values,See prices.csv
+Phosphates,No exchange contract found,Sold in contracts between firms; the yearly price comes from a price report or from customs values,See prices.csv
+Platinum-group metals,CME Group (COMEX and NYMEX),Platinum; Palladium,https://www.cmegroup.com/markets/metals/metals-product-guide
+Platinum-group metals,Guangzhou Futures Exchange,Platinum; Palladium,https://platinuminvestment.com/investment-research/perspectives/launch-of-gfex-platinum-and-palladium-futures-and-options-supports-china-demand-growth
+Potash,No exchange contract found,Sold in contracts between firms; the yearly price comes from a price report or from customs values,See prices.csv
+Rare-earth elements,No exchange contract found,Sold in contracts between firms; the yearly price comes from a price report or from customs values,See prices.csv
+Rhenium,No exchange contract found,Sold in contracts between firms; the yearly price comes from a price report or from customs values,See prices.csv
+Rubidium,No exchange contract found,"No market price; only small laboratory lots (USGS 2026, page 162)",
+Selenium,No exchange contract found,Sold in contracts between firms; the yearly price comes from a price report or from customs values,See prices.csv
+Silicon,Guangzhou Futures Exchange,Industrial silicon; Polysilicon,https://www.argusmedia.com/en/news-and-insights/latest-market-news/2642077-china-s-gfex-launches-polysilicon-futures-contracts
+Silver,CME Group (COMEX and NYMEX),Silver,https://www.cmegroup.com/markets/metals/metals-product-guide
+Silver,Shanghai Futures Exchange,Silver,https://www.orientfutures.com.sg/china-market-access/shanghai-futures-exchange-shfe/
+Strontium,No exchange contract found,Sold in contracts between firms; the yearly price comes from a price report or from customs values,See prices.csv
+Tantalum,No exchange contract found,Sold in contracts between firms; the yearly price comes from a price report or from customs values,See prices.csv
+Tellurium,No exchange contract found,Sold in contracts between firms; the yearly price comes from a price report or from customs values,See prices.csv
+Thallium,No exchange contract found,Sold in contracts between firms; the yearly price comes from a price report or from customs values,See prices.csv
+Tin,London Metal Exchange,Tin,https://www.lme.com/en/Metals
+Tin,Shanghai Futures Exchange,Tin,https://www.orientfutures.com.sg/china-market-access/shanghai-futures-exchange-shfe/
+Titanium,No exchange contract found,Sold in contracts between firms; the yearly price comes from a price report or from customs values,See prices.csv
+Tungsten,No exchange contract found,Sold in contracts between firms; the yearly price comes from a price report or from customs values,See prices.csv
+Uranium,CME Group (COMEX and NYMEX),Uranium U3O8 (UxC),https://www.cmegroup.com/markets/metals/metals-product-guide
+Vanadium,No exchange contract found,Sold in contracts between firms; the yearly price comes from a price report or from customs values,See prices.csv
+Zinc,London Metal Exchange,Zinc,https://www.lme.com/en/Metals
+Zinc,CME Group (COMEX and NYMEX),Zinc,https://www.cmegroup.com/markets/metals/metals-product-guide
+Zinc,Shanghai Futures Exchange,Zinc,https://www.orientfutures.com.sg/china-market-access/shanghai-futures-exchange-shfe/
+Zirconium,No exchange contract found,Sold in contracts between firms; the yearly price comes from a price report or from customs values,See prices.csv

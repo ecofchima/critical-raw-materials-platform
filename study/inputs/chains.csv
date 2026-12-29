@@ -1,0 +1,36 @@
+chain,position,step,hs2007,last_year
+Copper,1,Copper ore,260300,2024
+Copper,2,Refined copper,740311;740312;740313;740319,2024
+Copper,3,Copper foil,741011;741021,2024
+Copper,4,Printed circuits,853400,2023
+Cobalt,1,Cobalt intermediates and metal,810520,2024
+Cobalt,2,Cobalt oxides and hydroxides,282200,2024
+Rare-earth elements,1,Rare earth compounds,284610;284690,2024
+Rare-earth elements,2,Rare earth metals,280530,2024
+Rare-earth elements,3,Permanent magnets of metal,850511,2023
+Aluminium,1,Bauxite,260600,2024
+Aluminium,2,Alumina,281820,2024
+Aluminium,3,Unwrought aluminium,760110;760120,2024
+Aluminium,4,Aluminium foil,760711;760719;760720,2024
+Nickel,1,Nickel ore,260400,2024
+Nickel,2,Nickel matte and intermediates,750110;750120,2024
+Nickel,3,Unwrought nickel,750210;750220,2024
+Lithium,1,Lithium carbonate,283691,2024
+Lithium,2,Lithium oxide and hydroxide,282520,2024
+Tin,1,Tin ore,260900,2024
+Tin,2,Unwrought tin,800110;800120,2024
+Zinc,1,Zinc ore,260800,2024
+Zinc,2,Unwrought zinc,790111;790112;790120,2024
+Lead,1,Lead ore,260700,2024
+Lead,2,Unwrought lead,780110;780191;780199,2024
+Chromium,1,Chromium ore,261000,2024
+Chromium,2,Ferro-chromium,720241;720249,2024
+Manganese,1,Manganese ore,260200,2024
+Manganese,2,Ferro-manganese and silico-manganese,720211;720219;720230,2024
+Tungsten,1,Tungsten ore,261100,2024
+Tungsten,2,Tungstates,284180,2024
+Tungsten,3,Tungsten powder,810110,2024
+Titanium,1,Titanium ore,261400,2024
+Titanium,2,Titanium sponge and powder,810820,2024
+Phosphates,1,Phosphate rock,251010;251020,2024
+Phosphates,2,Phosphoric acid,280920,2024

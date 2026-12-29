@@ -1,0 +1,326 @@
+# One block per material. Written by hand from the sources named in each line.
+# src codes: M = USGS Mineral Commodity Summaries 2026 (page of the PDF), P = USGS Professional Paper 1802 (page of the PDF),
+#            E = US Energy Information Administration, "today in energy" 67385, W = World Nuclear Association, fuel cycle overview,
+#            - = no source page recorded yet (the site shows this as an open gap)
+# line types: @ name|symbol|atomic numbers|kind   what: text|src   form: text|src   step: name|text|src   by: text|src
+@ Aluminium|Al|13|Metal
+what: A light metal. The ore, bauxite, is a rock, not a metal. Lists differ in whether they name bauxite, alumina or aluminium.|M54
+form: Traded as bauxite, alumina (aluminium oxide), unwrought metal, and sheet, foil and wire.|M44 M54
+step: Bauxite|Mined, mostly from the surface.|-
+step: Alumina|The Bayer process refines bauxite into alumina.|M54
+step: Aluminium metal|Smelters turn alumina into primary metal.|M44 M54
+step: Sheet, foil, wire|Used in transport, packaging, building and electrical goods.|M44
+@ Antimony|Sb|51|Metalloid
+what: A brittle element used inside alloys and as an oxide. The main ore mineral is stibnite, antimony sulphide.|P65
+form: Traded as ore, metal and antimony trioxide.|M46
+step: Ore|Stibnite is the most common ore mineral.|P65
+step: Metal or oxide|Primary metal and oxide are made from concentrate. Antimony is also recovered from lead-acid batteries.|M46
+step: Products|Flame retardants, lead alloys and ammunition, glass and ceramics.|M46
+@ Arsenic|As|33|Metalloid
+what: A toxic element, mostly recovered while other metals are smelted.|M48
+form: Traded as arsenic trioxide and arsenic metal.|M48
+by: Flue dust of copper, gold and lead smelters is a source, along with the roasting of arsenopyrite.|M48
+step: Source|Smelter flue dust or roasted arsenopyrite.|M48
+step: Arsenic trioxide|Used to make arsenic acid for wood preservatives.|M48
+step: High-purity metal|Used to make gallium arsenide for chips, solar cells and telecoms.|M48
+@ Barytes|BaSO4|56|Mineral
+what: A heavy mineral, barium sulphate, also written barite. It is wanted for its weight, not for a metal.|M52 P85
+form: Traded as crude or ground mineral. Barium chemicals are a smaller trade.|M52
+step: Ore|Mined.|M52
+step: Ground barite|Crushed and ground.|M52
+step: Products|Mostly a weighting agent in drilling fluids; also filler in paint, plastics and rubber.|M52
+@ Beryllium|Be|4|Metal
+what: A very light, stiff metal, used mostly as a small addition to copper.|M56
+form: Traded as hydroxide, metal, oxide and beryllium-copper alloy.|M56
+step: Ore|Bertrandite and beryl.|M56 P123
+step: Beryllium hydroxide|Both ores are converted to hydroxide.|M56 P123
+step: Metal, oxide, copper alloy|Beryllium-copper master alloy is the main route.|M56 P123
+step: Products|Consumer electronics, aerospace and defence, and industrial components.|M56
+@ Bismuth|Bi|83|Metal
+what: A heavy metal with low-toxicity uses, including stomach medicine.|M58
+form: Traded as refined metal and as chemicals.|M58
+by: Mostly a by-product of lead ore processing. In China and Viet Nam also of tungsten.|M58
+step: Source|Residues of lead or tungsten processing.|M58
+step: Refined bismuth|Metal.|M58
+step: Products|Medicines, pigments, glazes, solders and alloys.|M58
+@ Borates|B|5|Mineral
+what: Minerals that contain boron. Lists name either borates (the minerals) or boron (the element).|M60
+form: Traded as borate minerals, boric acid and sodium borates.|M60
+step: Ore or brine|Kernite, tincal, ulexite and colemanite, or brines.|M60
+step: Boric acid, sodium borate|Kernite is used for boric acid and tincal for sodium borate.|M60
+step: Products|Glass, ceramics, detergents and insulation. Boron is also part of neodymium-iron-boron magnets.|M60 P541
+@ Caesium|Cs|55|Metal
+what: A soft, reactive metal used in very small amounts. No current primary mine supply is documented by an official source.|M68
+form: Used as compounds: carbonate, hydroxide, formate, iodide.|M68
+step: Ore|Pollucite, found in lithium-rich pegmatite rock.|M68
+step: Compounds|Caesium carbonate and hydroxide lead by quantity.|M68
+step: Products|Catalysts, and drilling brines that are rented and recycled.|M68
+@ Chromium|Cr|24|Metal
+what: The metal that makes steel stainless. The ore mineral is chromite.|M70
+form: Traded as chromite ore, ferrochromium, chromium chemicals and metal.|M70
+step: Ore|Chromite.|M70
+step: Ferrochromium|An alloy of iron and chromium, used mainly by stainless steel makers.|M70
+step: Stainless steel, superalloys|No substitute in either use.|M70
+@ Cobalt|Co|27|Metal
+what: A metal used in battery cathodes and in alloys that keep strength at high temperature.|M74
+form: Traded as intermediates (such as hydroxide), oxides, sulphate, metal and powder.|M74
+by: Usually produced with copper or nickel.|P152 M74
+step: Ore|Copper-cobalt or nickel ores, made into concentrate by crushing, grinding and flotation.|P152
+step: Intermediate|Leaching, sometimes after roasting or smelting.|P152
+step: Refined metal or chemicals|Solutions are purified by precipitation, solvent extraction or electrowinning.|P152
+step: Products|Lithium-ion batteries (the leading use worldwide), superalloys, cutting tools.|M74
+@ Coking coal|C|6|Rock
+what: A low-ash, low-sulphur bituminous coal used to make coke for steel. It is chosen for its behaviour in the oven, not for an element it contains.|E
+form: Traded inside a customs code for all bituminous coal, so coal for power stations is counted too.|-
+step: Metallurgical coal|Mined.|E
+step: Coke|Heated without air in a coke oven, which leaves nearly pure carbon.|E
+step: Pig iron and steel|Coke is fuel and reducing agent in the blast furnace.|E
+@ Copper|Cu|29|Metal
+what: A metal used wherever electricity is carried, and in buildings.|M76
+form: Traded as concentrate, unrefined and refined metal, wire, sheet and foil, and scrap.|M76
+step: Concentrate|Ore is mined and concentrated.|M76
+step: Refined cathode|Smelting and electrolytic refining, or electrowinning straight from solution.|M76
+step: Wire, sheet, foil|Brass mills and rod mills shape the metal.|M76
+step: Products|Buildings, electrical goods, machinery and vehicles.|M76
+@ Feldspar|KAlSi3O8|19|Mineral
+what: A group of common rock-forming minerals, used as they are after grinding.|M82
+form: Traded as ground mineral.|M82
+step: Ore|Mined, with mica and silica sand sometimes recovered too.|M82
+step: Ground feldspar|About 20 mesh for glass and 200 mesh or finer for ceramics.|M82
+step: Products|Works as a flux in ceramics and glass.|M82
+@ Fluorspar|CaF2|9|Mineral
+what: The mineral calcium fluoride, the main source of fluorine.|M84 P183
+form: Traded in metallurgical and acid grades, and further along as hydrogen fluoride.|P183
+step: Ore|Mined and concentrated, by flotation for acid grade.|P206
+step: Hydrogen fluoride|Acid-grade fluorspar is the feedstock.|M84 P183
+step: Fluorine chemicals|Refrigerants, fluoropolymers and aluminium fluoride.|M84 P181
+@ Gallium|Ga|31|Metal
+what: A soft metal recovered from the ores of other metals. A small quantity supports a large part of the chip industry.|M86 P263
+form: Traded as low-purity metal, high-purity metal, and wafers.|M86
+by: Mostly a by-product of processing bauxite, and the rest of zinc residues.|M86
+step: Source|Bauxite holds about 50 grams per tonne.|M86
+step: Low-purity gallium|Recovered while bauxite is processed.|M86
+step: High-purity gallium|Refined from primary metal and factory scrap.|M86
+step: Wafers and chips|Gallium arsenide and gallium nitride, for radio chips, LEDs and lasers.|M86 P263
+@ Germanium|Ge|32|Metalloid
+what: A semiconductor element used where light must pass: fibre optics and infrared lenses.|M92 P302
+form: Traded as metal, germanium dioxide and germanium tetrachloride.|M92
+by: Found in some zinc and lead-zinc-copper ores, and in lignite coal.|M92
+step: Source|Zinc concentrate, from which a germanium residue is recovered.|M92
+step: Germanium tetrachloride|The residue is chlorinated and distilled.|P302
+step: Dioxide and metal|Further refining.|M92
+step: Products|Fibre optics, infrared optics and solar cells for satellites.|M92 P302
+@ Hafnium|Hf|72|Metal
+what: A heat-resistant metal always found with zirconium, at about 1 part to 50 in zircon.|P836
+form: Traded as metal, inside a customs code shared by several metals.|M218
+by: Exists as a by-product of zirconium for nuclear use, where the two must be separated.|P836
+step: Zircon|Mineral sands.|M218
+step: Separation|Hafnium is chemically separated from zirconium.|P836
+step: Metal|The Kroll process reduces the chloride with magnesium.|P836
+step: Products|Superalloys are the leading use.|M218
+@ Helium|He|2|Gas
+what: A gas, not a metal or a mineral. It is taken from natural gas fields.|M100
+form: Traded as crude, gaseous and Grade-A helium.|M100
+step: Natural gas|Some fields hold recoverable helium.|M100
+step: Crude helium|60% to 80% helium.|M100
+step: Grade-A helium|99.997% helium or more.|M100
+step: Products|Laboratories, chips and fibre optics, lifting gas, MRI scanners.|M100
+@ Indium|In|49|Metal
+what: A soft metal that, as indium tin oxide, makes a transparent layer that conducts electricity.|M102
+form: Traded as metal, inside a customs code shared by several metals.|M102
+by: Most often recovered from the zinc mineral sphalerite.|M102
+step: Source|Zinc smelter residues.|M102 P311
+step: Indium sponge|Indium is taken from solution by cementation.|P311
+step: Refined metal|Electrolytic refining to 99.97% or 99.99%.|P311
+step: Products|Flat screens, solders and semiconductors.|M102
+@ Lead|Pb|82|Metal
+what: A heavy metal used mostly in batteries.|M118
+form: Traded as concentrate, refined metal and scrap.|M118
+step: Concentrate|Mined as lead ore, or with zinc and silver.|M118
+step: Refined lead|From concentrate, or from recycled batteries.|M118
+step: Products|Lead-acid batteries for vehicles and standby power.|M118
+@ Lithium|Li|3|Metal
+what: A very light metal. Battery makers buy its compounds, carbonate and hydroxide.|M122 P359
+form: Traded as spodumene concentrate, lithium carbonate and lithium hydroxide.|M122 P372
+step: Brine or hard rock|Brine is pumped from under salt flats, or spodumene is mined.|P359 P372
+step: Concentrate|Brine is evaporated in ponds. Spodumene is crushed and concentrated.|P366 P372
+step: Carbonate or hydroxide|Chemical plants make battery and technical grades.|P366 M122
+step: Products|Batteries take an estimated 88% of world use.|M122
+@ Magnesium|Mg|12|Metal
+what: A light metal. Lists may mean the metal, or the mineral magnesite.|M124 M126
+form: Traded as metal, magnesia, magnesite and magnesium salts.|M124 M126
+step: Brine, magnesite or dolomite|Resources are very large and widespread.|M126
+step: Metal|From brine by electrolysis. Other routes are used elsewhere.|M126
+step: Products|Castings for cars, aluminium alloys, and removing sulphur from steel.|M126
+@ Manganese|Mn|25|Metal
+what: A metal used mainly to make steel, in the form of alloys with iron.|P384 M128
+form: Traded as ore, ferromanganese, silicomanganese, dioxide and metal.|P382
+step: Ore|South Africa holds an estimated 70% of world resources.|M128
+step: Ferroalloys|High-carbon ferromanganese and silicomanganese are smelted in furnaces.|P384
+step: Products|Steel, and dry-cell batteries, feed and fertiliser.|M128 P384
+@ Molybdenum|Mo|42|Metal
+what: A metal with a very high melting point, added to steel for strength.|M134
+form: Traded as concentrate, oxide, ferromolybdenum and metal.|M134
+by: Mined alone or as a by-product of copper.|M134
+step: Concentrate|Molybdenum sulphide.|M134
+step: Molybdic oxide|Made in roasting plants.|M134
+step: Ferromolybdenum, powder, chemicals|Intermediate products made from the oxide.|M134
+step: Products|Steel, cast iron and superalloys.|M134
+@ Natural graphite|C|6|Mineral
+what: A soft form of carbon that conducts electricity. Natural graphite is mined. Synthetic (artificial) graphite is made from other carbon materials and is a different supply chain.|P331
+form: Three natural types: amorphous, flake, and lump or chip. Flake is the type used for battery anodes.|P331
+step: Ore|Flake is mined from metamorphic rock and lump from veins.|P331
+step: Concentrate|Crushed ore is washed, screened and floated, and sometimes leached.|P337
+step: Battery anode material|Purified, shaped into round particles and coated.|-
+step: Products|Batteries, refractory bricks, steelmaking, brake linings and lubricants.|M96
+@ Nickel|Ni|28|Metal
+what: A metal used mostly in stainless steel, and in battery cathodes.|M136
+form: Traded as ore, matte and other intermediates, refined metal, ferronickel and sulphate.|-
+step: Ore|54% of resources are laterites and 35% are magmatic sulphides.|M136
+step: Intermediate|Concentrate is smelted. Laterite takes other routes.|M136
+step: Refined nickel|Metal, ferronickel or sulphate.|-
+step: Products|Stainless and alloy steel, nickel alloys, plating and catalysts.|M136
+@ Niobium|Nb|41|Metal
+what: A metal used mostly to make steel stronger.|M138
+form: Traded as concentrate, oxide and ferroniobium.|M138 P432
+step: Ore|Mostly the mineral pyrochlore, in carbonatite rock.|M138
+step: Concentrate|Flotation and magnetic separation give 55% to 60% niobium oxide.|P432
+step: Ferroniobium|An iron alloy with 60% to 70% niobium.|P412
+step: Products|Steel, and superalloys for aircraft.|M138
+@ Phosphates|P|15|Mineral
+what: Rock rich in phosphorus. The EU also lists phosphorus, the element, apart from phosphate rock.|M146
+form: Traded as rock, phosphoric acid, fertiliser and phosphorus.|M146
+step: Phosphate rock|Mined, mostly from sedimentary deposits, and upgraded.|M146
+step: Phosphoric acid|Made by the wet process.|M146
+step: Products|Fertiliser and animal feed.|M146
+@ Platinum-group metals|Pt Pd Rh Ir Ru|44,45,46,76,77,78|Group of metals
+what: Six metals found together: platinum, palladium, rhodium, iridium, ruthenium and osmium. Some lists name them one by one.|M148
+form: Traded as metal, powder, compounds and scrap.|-
+step: Concentrate|Made from ore, mostly in the Bushveld Complex of South Africa.|M148 P485
+step: Matte|Concentrate is smelted at over 1,500 °C and a metal-rich matte is separated.|P485
+step: Refined metals|Each metal is separated.|-
+step: Products|Catalytic converters, chemical catalysts and electronics.|M148
+@ Potash|K|19|Mineral
+what: Salts that contain potassium.|M150
+form: Traded as potassium chloride, potassium sulphate and mixed fertiliser.|M150
+step: Ore or brine|Sylvinite and langbeinite, mined or dissolved underground.|M150
+step: Potash|Flotation, crystallisation or solar evaporation.|M150
+step: Products|Fertiliser. Nothing replaces potassium in plants.|M150
+@ Rare-earth elements|La–Lu, Y, Sc|21,39,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71|Group of metals
+what: Seventeen metals with similar chemistry. They are fairly common in the ground but rarely concentrated. Light and heavy rare earths have different uses, and some lists count them apart.|M156 M158
+form: Traded as concentrate, mixed or separated compounds, metals and magnets.|M156
+step: Ore|Bastnaesite, monazite, or ion-adsorption clays, which carry more heavy rare earths.|P544 M158
+step: Separated oxides|The elements are separated from each other.|P545
+step: Metals and alloys|Oxides are reduced to metal.|-
+step: Magnets|Neodymium-iron-boron magnets are the strongest known.|P541
+step: Products|Magnets lead worldwide. Also catalysts, glass and polishing.|M156
+@ Rhenium|Re|75|Metal
+what: One of the rarest metals mined, used where heat is extreme.|M160 P575
+form: Traded as ammonium perrhenate, perrhenic acid and metal.|M160
+by: Recovered from flue dust when molybdenum concentrate from copper mines is roasted.|P575
+step: Source|Molybdenum concentrate.|P575
+step: Ammonium perrhenate|Recovered from the roaster dust.|P577 M160
+step: Products|Jet-engine superalloys (about 80%) and refinery catalysts (about 15%).|M160
+@ Rubidium|Rb|37|Metal
+what: A soft metal close to caesium. No mineral has it as a main component.|M162
+form: Used as compounds.|M162
+by: By-product of caesium and lithium minerals.|M162
+step: Source|Pollucite and lepidolite.|M162
+step: Compounds|Rubidium carbonate and others.|M162
+step: Products|Specialty glass, research and electronics.|M162
+@ Selenium|Se|34|Non-metal
+what: An element recovered from copper refining.|M172
+form: Traded as selenium and selenium dioxide.|M172
+by: More than 80% comes from the residue of electrolytic copper refining.|M172 P640
+step: Source|Anode slimes, the mud left in copper refining tanks.|M172 P627
+step: Refined selenium|Metal and dioxide.|M172
+step: Products|Fertiliser additive, glass, metallurgy and thin-film solar cells.|M172
+@ Silicon|Si|14|Metalloid
+what: Made from quartz. Lists usually mean silicon metal, not sand.|M174
+form: Traded as ferrosilicon, silicon metal and polysilicon.|M174
+step: Quartzite|A natural form of silica.|M174
+step: Ferrosilicon or silicon metal|Made in furnaces from silica.|M174
+step: Polysilicon|Ultra-pure, for chips and solar cells.|M174
+step: Products|Steel, aluminium alloys, silicones, chips and solar cells.|M174
+@ Silver|Ag|47|Metal
+what: A precious metal that conducts electricity well.|M176
+form: Traded as ore, unwrought and semi-finished metal, powder and compounds.|-
+by: Mostly a by-product of lead-zinc, copper and gold mines.|M176
+step: Ore|Mostly mined with other metals.|M176
+step: Refined silver|From ore, concentrate and scrap.|M176
+step: Products|Electronics, solar panels, bars, coins and jewellery.|M176
+@ Strontium|Sr|38|Metal
+what: Used as a mineral (celestite) and as strontium carbonate.|M184
+form: Traded as celestite and strontium carbonate.|M184
+step: Celestite|The mineral strontium sulphate.|M184
+step: Strontium carbonate|The main compound.|M184
+step: Products|Drilling fluids, ferrite magnets and fireworks.|M184
+@ Tantalum|Ta|73|Metal
+what: A metal that lets electronics store charge in very small capacitors.|M190
+form: Traded as concentrate, powder, metal and scrap.|M190
+by: Partly recovered from tin slag.|P432
+step: Concentrate|From mines, including small-scale mines, and tin slag.|P432
+step: Powder, metal, carbide|Made from ore, concentrate and scrap.|M190
+step: Products|Capacitors, alloys and cutting tools.|M190
+@ Tellurium|Te|52|Metalloid
+what: An element recovered from copper refining and used in thin-film solar cells.|M192
+form: Traded inside a customs code shared with boron.|M192
+by: More than 90% comes from the residue of electrolytic copper refining.|M192
+step: Source|Copper anode slimes.|M192 P697
+step: Refined tellurium|Often by way of copper telluride.|M192
+step: Products|Cadmium telluride solar cells and thermoelectric devices.|M192
+@ Thallium|Tl|81|Metal
+what: A toxic metal used in very small amounts.|M194
+form: Traded as metal.|-
+by: Recovered from traces in sulphide ores of copper, lead and zinc.|M194
+step: Source|Residues of copper, lead and zinc processing.|M194
+step: Products|Medical imaging, radiation detectors and infrared optics.|M194
+@ Tin|Sn|50|Metal
+what: A soft metal used in solder, which joins electronic parts, and to coat steel cans.|M198
+form: Traded as concentrate, refined metal and alloys.|-
+step: Ore|Cassiterite, tin oxide, often from river deposits.|P715 P716
+step: Refined tin|Smelted.|M198
+step: Products|Chemicals, tinplate, solder and alloys.|M198
+@ Titanium|Ti|22|Metal
+what: Two industries share one ore: white pigment (titanium dioxide) and titanium metal. Lists usually mean the metal.|P772 M202
+form: Traded as ilmenite and rutile concentrate, pigment, sponge and metal.|M200 M202
+step: Ilmenite and rutile|Often mined from mineral sands.|M202
+step: Slag or synthetic rutile|Ilmenite is upgraded.|P771
+step: Pigment|By the sulphate or the chloride process.|P772
+step: Sponge metal|A porous first form of the metal, used mostly in aircraft after melting.|M200
+@ Tungsten|W|74|Metal
+what: A very dense metal, used for hardness.|M204
+form: Traded as concentrate, ammonium paratungstate, powder, carbide and scrap.|M204
+step: Concentrate|Found on every continent except Antarctica.|M204
+step: Ammonium paratungstate|The main intermediate chemical.|M204
+step: Powder and carbide|Tungsten carbide powder.|M204
+step: Products|Cutting and drilling tools, special steels and electrodes.|M204
+@ Uranium|U|92|Metal
+what: The fuel of nuclear power stations. Some lists leave it out because it has its own rules.|W
+form: Traded as oxide concentrate, natural or enriched uranium.|W
+step: Ore|Mined, or dissolved underground (in situ leaching).|W
+step: Oxide concentrate|Crushed, leached and precipitated. Also called yellowcake.|W
+step: Conversion and enrichment|Turned into a gas and enriched in uranium-235.|W
+step: Fuel|Pellets sealed in metal tubes.|W
+@ Vanadium|V|23|Metal
+what: A metal added to steel for strength.|M206
+form: Traded as vanadium pentoxide and ferrovanadium.|P798
+by: Most supply comes from iron-titanium ore and the steel slag made from it.|P814
+step: Ore or slag|Vanadium-bearing magnetite, or slag from steelmaking.|P814
+step: Vanadium pentoxide|The main oxide.|P798
+step: Ferrovanadium|An iron alloy.|P798
+step: Products|Steel takes more than 90% of US use.|M206
+@ Zinc|Zn|30|Metal
+what: The metal that protects steel from rust.|M216
+form: Traded as concentrate, refined metal, alloys and oxide.|M216
+step: Concentrate|Mined, often with lead.|M216 M118
+step: Refined zinc|Smelted. Gallium, germanium and indium can be recovered here.|M216 M86 M92
+step: Products|Galvanised steel, brass and castings.|M216
+@ Zirconium|Zr|40|Metal
+what: Used mostly as the mineral zircon, and as metal in nuclear reactors.|M218 P836
+form: Traded as zircon, zirconia, chemicals and metal.|M218 P836
+by: Mined with titanium minerals in heavy-mineral sands.|M218
+step: Zircon|Zirconium silicate.|M218
+step: Zirconia|Zircon is reacted with caustic soda, chlorinated and calcined.|P836
+step: Metal|The Kroll process uses magnesium.|P836
+step: Products|Ceramics are the leading use. Also foundry sand and refractories.|M218

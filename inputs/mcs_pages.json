@@ -1,0 +1,141 @@
+{
+"Aluminium": [
+44,
+54
+],
+"Antimony": [
+46
+],
+"Arsenic": [
+48
+],
+"Barytes": [
+52
+],
+"Beryllium": [
+56
+],
+"Bismuth": [
+58
+],
+"Borates": [
+60
+],
+"Caesium": [
+68
+],
+"Chromium": [
+70
+],
+"Cobalt": [
+74
+],
+"Copper": [
+76
+],
+"Feldspar": [
+82
+],
+"Fluorspar": [
+84
+],
+"Gallium": [
+86
+],
+"Germanium": [
+92
+],
+"Hafnium": [
+218
+],
+"Helium": [
+100
+],
+"Indium": [
+102
+],
+"Lead": [
+118
+],
+"Lithium": [
+122
+],
+"Magnesium": [
+124,
+126
+],
+"Manganese": [
+128
+],
+"Molybdenum": [
+134
+],
+"Natural graphite": [
+96
+],
+"Nickel": [
+136
+],
+"Niobium": [
+138
+],
+"Phosphates": [
+146
+],
+"Platinum-group metals": [
+148
+],
+"Potash": [
+150
+],
+"Rare-earth elements": [
+156,
+158
+],
+"Rhenium": [
+160
+],
+"Rubidium": [
+162
+],
+"Selenium": [
+172
+],
+"Silicon": [
+174
+],
+"Silver": [
+176
+],
+"Strontium": [
+184
+],
+"Tantalum": [
+190
+],
+"Tellurium": [
+192
+],
+"Thallium": [
+194
+],
+"Tin": [
+198
+],
+"Titanium": [
+200,
+202
+],
+"Tungsten": [
+204
+],
+"Vanadium": [
+206
+],
+"Zinc": [
+216
+],
+"Zirconium": [
+218
+]
+}

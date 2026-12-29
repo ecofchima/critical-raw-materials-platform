@@ -1,0 +1,22 @@
+step,material,hs2007,content_factor,unit,usgs_elasticity_row,supply_elasticity,demand_elasticity,supply_base,sum_of_rows,printed_world_total,share_of_trade_value_without_tonnes,note
+Copper ore,Copper,260300,value/price,t copper,"Copper, mined",0.08,-0.07,"USGS MCS 2026, page 77, mine output 2024",22981000.0,23000000.0,0.0,Ore and concentrate are traded in gross weight. Copper content is the trade value divided by the yearly copper price (World Bank Pink Sheet)
+Refined copper,Copper,740311;740312;740313;740319,1;1;1;1,t copper,"Copper, refined",0.11,-0.07,"USGS MCS 2026, page 77, refinery output 2024",27600000.0,27600000.0,0.0003,
+Bauxite,Aluminium,260600,1,t bauxite,Bauxite,0.71,-0.23,"USGS MCS 2026, page 55, mine output 2024",428160000.0,428000000.0,0.0005,"Output is in dry tonnes and trade in traded weight, which includes some water"
+Alumina,Aluminium,281820,1,t alumina,Alumina,0.66,-0.12,"USGS MCS 2026, page 55, refinery output 2024",141846000.0,142000000.0,0.004,
+Unwrought aluminium,Aluminium,760110;760120,1;1,t aluminium,Aluminum,0.14,-0.17,"USGS MCS 2026, page 45, refinery output 2024",72828000.0,72800000.0,0.0019,Trade includes alloys made from scrap. Output is primary metal only
+Barytes,Barytes,251110,1,t barite,Barite,0.55,-0.38,"USGS MCS 2026, page 53, mine output 2024",7969000.0,8000000.0,0.0033,The United States is not in the output table because its figure is withheld
+Bismuth metal,Bismuth,810600,1,t bismuth,Bismuth,0.15,-0.14,"USGS MCS 2026, page 59, refinery output 2024",16270.0,16300.0,0.0086,The trade code also holds scrap and articles
+Chromium ore,Chromium,261000,1,t chromite ore,"Chromite; chromium chemicals, ferroalloys and metal",0.24,-0.4,"USGS MCS 2026, page 71, mine output 2024",49610000.0,49600000.0,0.0001,
+Feldspar and nepheline syenite,Feldspar,252910;252930,1;1,t,Feldspar,0.63,-0.31,"USGS MCS 2026, page 83, mine output 2024",31074000.0,31100000.0,0.0119,"The OECD list places 252930 under fluorspar. The output table joins both minerals, so both codes are used here"
+Fluorspar,Fluorspar,252921;252922,1;1,t fluorspar,Fluorspar,0.49,-0.3,"USGS MCS 2026, page 85, mine output 2024",10310000.0,10300000.0,0.0046,The United States figure is not published
+Natural graphite,Natural graphite,250410;250490,1;1,t graphite,"Graphite, natural",0.31,-0.38,"USGS MCS 2026, page 97, mine output 2024",1550686.0,1550000.0,0.002,
+Magnesium metal,Magnesium,810411;810419,1;1,t magnesium,Magnesium metal,0.38,-0.23,"USGS MCS 2026, page 127, refinery output 2024",1084000.0,1080000.0,0.003,
+Phosphate rock,Phosphates,251010;251020,1;1,t phosphate rock,Phosphates,0.07,-0.13,"USGS MCS 2026, page 147, mine output 2024",239218000.0,239000000.0,0.0055,
+Potassium chloride,Potash,310420,0.6,t K2O,Potash,0.11,-0.35,"USGS MCS 2026, page 151, mine output 2024",46734000.0,46700000.0,0.0024,"0.60 t K2O per tonne of potassium chloride, the usual minimum of the standard grade. Output also holds potassium sulphate"
+Rare earth compounds,Rare-earth elements,284610;284690,1;1,t,REEs—Neodymium,0.18,-0.07,"USGS MCS 2026, page 157, mine output 2024",384000.0,380000.0,0.0233,"Trade is in weight of compounds and output in oxide equivalent, so the two are close but not the same. Neodymium stands for the group"
+Selenium,Selenium,280490,1,t selenium,Selenium,0.04,-0.06,"USGS MCS 2026, page 173, refinery output 2024",3671.0,3670.0,0.0024,
+Silicon metal,Silicon,280461;280469,1;1,t silicon,Silicon metal,0.28,-0.18,"USGS MCS 2026, page 175, refinery output 2024",5487000.0,5500000.0,0.0009,
+Silver,Silver,710610;710691,1;1,t silver,Silver,0.36,-0.4,"USGS MCS 2026, page 177, mine output 2024",25342.0,25300.0,0.0014,Trade holds recycled silver and re-exports. Output is mine output only
+Palladium,Platinum-group metals,711021,1,t palladium,Palladium,0.28,-0.25,"USGS MCS 2026, page 149, mine output 2024",216.87,217.0,0.006,Trade holds recycled metal and re-exports through trading centres. Output is mine output only
+Platinum,Platinum-group metals,711011,1,t platinum,Platinum,0.29,-0.47,"USGS MCS 2026, page 149, mine output 2024",178.97000000000003,179.0,0.0039,Trade holds recycled metal and re-exports through trading centres. Output is mine output only
+Titanium sponge and powder,Titanium,810820,1,t titanium,"Titanium ferroalloys, metal and sponge",0.27,-0.6,"USGS MCS 2026, page 201, refinery output 2024",379300.0,380000.0,0.0137,The trade code also holds other unwrought titanium. The United States figure is withheld for 2024

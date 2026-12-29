@@ -1,0 +1,22 @@
+step,material,hs2007,contents,production_material,production_detail,production_measure,production_to_tonnes,elasticity_row,unit,note
+Copper ore,Copper,260300,value/price,Copper,copper content,mine,1000,"Copper, mined",t copper,"Ore and concentrate are traded in gross weight. Copper content is the trade value divided by the yearly copper price (World Bank Pink Sheet)"
+Refined copper,Copper,740311;740312;740313;740319,1;1;1;1,Copper,copper content,refinery,1000,"Copper, refined",t copper,
+Bauxite,Aluminium,260600,1,Aluminium,bauxite,mine,1000,Bauxite,t bauxite,"Output is in dry tonnes and trade in traded weight, which includes some water"
+Alumina,Aluminium,281820,1,Aluminium,alumina,refinery,1000,Alumina,t alumina,
+Unwrought aluminium,Aluminium,760110;760120,1;1,Aluminium,primary aluminium smelting,refinery,1000,Aluminum,t aluminium,"Trade includes alloys made from scrap. Output is primary metal only"
+Barytes,Barytes,251110,1,Barytes,barite,mine,1000,Barite,t barite,"The United States is not in the output table because its figure is withheld"
+Bismuth metal,Bismuth,810600,1,Bismuth,bismuth metal,refinery,1,Bismuth,t bismuth,The trade code also holds scrap and articles
+Chromium ore,Chromium,261000,1,Chromium,"mine: marketable chromite ore, gross weight; reserves: ore and Cr2O3 content",mine,1000,"Chromite; chromium chemicals, ferroalloys and metal",t chromite ore,
+Feldspar and nepheline syenite,Feldspar,252910;252930,1;1,Feldspar,feldspar and nepheline syenite,mine,1000,Feldspar,t,"The OECD list places 252930 under fluorspar. The output table joins both minerals, so both codes are used here"
+Fluorspar,Fluorspar,252921;252922,1;1,Fluorspar,mine: gross weight; reserves: 100% calcium fluoride,mine,1000,Fluorspar,t fluorspar,The United States figure is not published
+Natural graphite,Natural graphite,250410;250490,1;1,Natural graphite,natural graphite,mine,1,"Graphite, natural",t graphite,
+Magnesium metal,Magnesium,810411;810419,1;1,Magnesium,primary magnesium metal,refinery,1000,Magnesium metal,t magnesium,
+Phosphate rock,Phosphates,251010;251020,1;1,Phosphates,marketable phosphate rock,mine,1000,Phosphates,t phosphate rock,
+Potassium chloride,Potash,310420,0.6,Potash,K2O equivalent,mine,1000,Potash,t K2O,"0.60 t K2O per tonne of potassium chloride, the usual minimum of the standard grade. Output also holds potassium sulphate"
+Rare earth compounds,Rare-earth elements,284610;284690,1;1,Rare-earth elements,rare-earth-oxide equivalent,mine,1,REEs—Neodymium,t,"Trade is in weight of compounds and output in oxide equivalent, so the two are close but not the same. Neodymium stands for the group"
+Selenium,Selenium,280490,1,Selenium,selenium content,refinery,1,Selenium,t selenium,
+Silicon metal,Silicon,280461;280469,1;1,Silicon,silicon metal,refinery,1000,Silicon metal,t silicon,
+Silver,Silver,710610;710691,1;1,Silver,silver content,mine,1,Silver,t silver,"Trade holds recycled silver and re-exports. Output is mine output only"
+Palladium,Platinum-group metals,711021,1,Platinum-group metals,palladium,mine,0.001,Palladium,t palladium,"Trade holds recycled metal and re-exports through trading centres. Output is mine output only"
+Platinum,Platinum-group metals,711011,1,Platinum-group metals,platinum,mine,0.001,Platinum,t platinum,"Trade holds recycled metal and re-exports through trading centres. Output is mine output only"
+Titanium sponge and powder,Titanium,810820,1,Titanium,titanium sponge,refinery,1,"Titanium ferroalloys, metal and sponge",t titanium,"The trade code also holds other unwrought titanium. The United States figure is withheld for 2024"

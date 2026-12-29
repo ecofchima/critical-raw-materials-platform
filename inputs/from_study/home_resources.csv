@@ -1,0 +1,500 @@
+material,economy,mine_output,reserves,refinery_output,raw_material_at_home
+Aluminium,ARE,not published,not published,yes,no published resource
+Aluminium,AUS,yes,yes,yes,yes
+Aluminium,BHR,not published,not published,yes,no published resource
+Aluminium,BRA,yes,yes,yes,yes
+Aluminium,CAN,not published,not published,yes,no published resource
+Aluminium,CHN,yes,yes,yes,yes
+Aluminium,DEU,not published,not published,yes,no published resource
+Aluminium,ESP,not published,not published,yes,no published resource
+Aluminium,EU,yes,not published,yes,yes
+Aluminium,GIN,yes,yes,yes,yes
+Aluminium,GRC,yes,not published,yes,yes
+Aluminium,IDN,yes,yes,yes,yes
+Aluminium,IND,yes,yes,yes,yes
+Aluminium,IRL,not published,not published,yes,no published resource
+Aluminium,ISL,not published,not published,yes,no published resource
+Aluminium,JAM,yes,yes,yes,yes
+Aluminium,KAZ,yes,yes,yes,yes
+Aluminium,MYS,not published,not published,yes,no published resource
+Aluminium,NOR,not published,not published,yes,no published resource
+Aluminium,RUS,yes,yes,yes,yes
+Aluminium,SAU,yes,yes,yes,yes
+Aluminium,TUR,yes,yes,yes,yes
+Aluminium,USA,yes,yes,yes,yes
+Aluminium,VNM,yes,yes,yes,yes
+Antimony,AUS,yes,yes,not published,yes
+Antimony,BOL,yes,yes,not published,yes
+Antimony,CAN,not published,yes,not published,yes
+Antimony,CHN,yes,yes,not published,yes
+Antimony,GTM,yes,not published,not published,yes
+Antimony,IRN,yes,not published,not published,yes
+Antimony,KAZ,yes,not published,not published,yes
+Antimony,KGZ,yes,yes,not published,yes
+Antimony,LAO,yes,not published,not published,yes
+Antimony,MEX,yes,yes,not published,yes
+Antimony,MMR,yes,yes,not published,yes
+Antimony,PAK,yes,yes,not published,yes
+Antimony,RUS,yes,yes,not published,yes
+Antimony,TJK,yes,yes,not published,yes
+Antimony,TUR,yes,yes,not published,yes
+Antimony,USA,yes,yes,not published,yes
+Antimony,VNM,yes,yes,not published,yes
+Arsenic,BEL,not published,not published,yes,no published resource
+Arsenic,CHN,not published,not published,yes,no published resource
+Arsenic,EU,not published,not published,yes,no published resource
+Arsenic,JPN,not published,not published,yes,no published resource
+Arsenic,MAR,not published,not published,yes,no published resource
+Arsenic,PER,not published,not published,yes,no published resource
+Arsenic,RUS,not published,not published,yes,no published resource
+Arsenic,USA,not published,not published,not published,no published resource
+Barytes,CHN,yes,yes,not published,yes
+Barytes,IND,yes,yes,not published,yes
+Barytes,IRN,yes,yes,not published,yes
+Barytes,KAZ,yes,yes,not published,yes
+Barytes,LAO,yes,not published,not published,yes
+Barytes,MAR,yes,not published,not published,yes
+Barytes,MEX,yes,not published,not published,yes
+Barytes,PAK,yes,not published,not published,yes
+Barytes,RUS,yes,yes,not published,yes
+Barytes,TUR,yes,yes,not published,yes
+Barytes,USA,yes,not published,not published,yes
+Beryllium,BRA,yes,not published,not published,yes
+Beryllium,CHN,yes,not published,not published,yes
+Beryllium,MDG,yes,not published,not published,yes
+Beryllium,MOZ,yes,not published,not published,yes
+Beryllium,NGA,yes,not published,not published,yes
+Beryllium,RWA,yes,not published,not published,yes
+Beryllium,USA,yes,yes,not published,yes
+Bismuth,BGR,not published,not published,yes,no published resource
+Bismuth,BOL,not published,not published,yes,no published resource
+Bismuth,CHN,not published,not published,yes,no published resource
+Bismuth,EU,not published,not published,yes,no published resource
+Bismuth,JPN,not published,not published,yes,no published resource
+Bismuth,KAZ,not published,not published,yes,no published resource
+Bismuth,KOR,not published,not published,yes,no published resource
+Bismuth,LAO,not published,not published,yes,no published resource
+Bismuth,USA,not published,not published,not published,no published resource
+Borates,ARG,yes,not published,not published,yes
+Borates,BOL,yes,not published,not published,yes
+Borates,CHL,yes,yes,not published,yes
+Borates,CHN,yes,yes,not published,yes
+Borates,DEU,yes,not published,not published,yes
+Borates,EU,yes,not published,not published,yes
+Borates,PER,yes,yes,not published,yes
+Borates,RUS,yes,yes,not published,yes
+Borates,TUR,yes,yes,not published,yes
+Borates,USA,yes,yes,not published,yes
+Chromium,BRA,yes,yes,not published,yes
+Chromium,EU,yes,yes,not published,yes
+Chromium,FIN,yes,yes,not published,yes
+Chromium,IND,yes,yes,not published,yes
+Chromium,KAZ,yes,yes,not published,yes
+Chromium,TUR,yes,yes,not published,yes
+Chromium,USA,not published,yes,not published,yes
+Chromium,ZAF,yes,yes,not published,yes
+Chromium,ZWE,yes,yes,not published,yes
+Cobalt,AUS,yes,yes,not published,yes
+Cobalt,CAN,yes,yes,not published,yes
+Cobalt,CHN,yes,yes,not published,yes
+Cobalt,COD,yes,yes,not published,yes
+Cobalt,CUB,yes,yes,not published,yes
+Cobalt,IDN,yes,yes,not published,yes
+Cobalt,MDG,yes,yes,not published,yes
+Cobalt,PHL,yes,yes,not published,yes
+Cobalt,PNG,yes,yes,not published,yes
+Cobalt,RUS,yes,yes,not published,yes
+Cobalt,TUR,yes,yes,not published,yes
+Cobalt,USA,yes,yes,not published,yes
+Copper,AUS,yes,yes,yes,yes
+Copper,CAN,yes,yes,yes,yes
+Copper,CHL,yes,yes,yes,yes
+Copper,CHN,yes,yes,yes,yes
+Copper,COD,yes,yes,yes,yes
+Copper,DEU,not published,not published,yes,no published resource
+Copper,EU,yes,yes,yes,yes
+Copper,IDN,yes,yes,yes,yes
+Copper,IND,yes,yes,yes,yes
+Copper,JPN,not published,not published,yes,no published resource
+Copper,KAZ,yes,yes,yes,yes
+Copper,KOR,not published,not published,yes,no published resource
+Copper,MEX,yes,yes,yes,yes
+Copper,PER,yes,yes,yes,yes
+Copper,POL,yes,yes,yes,yes
+Copper,RUS,yes,yes,yes,yes
+Copper,USA,yes,yes,yes,yes
+Copper,ZMB,yes,yes,yes,yes
+Feldspar,BRA,yes,yes,not published,yes
+Feldspar,CHN,yes,yes,not published,yes
+Feldspar,ESP,yes,not published,not published,yes
+Feldspar,EU,yes,not published,not published,yes
+Feldspar,IND,yes,yes,not published,yes
+Feldspar,IRN,yes,yes,not published,yes
+Feldspar,ITA,yes,not published,not published,yes
+Feldspar,KOR,yes,yes,not published,yes
+Feldspar,MAR,yes,not published,not published,yes
+Feldspar,RUS,yes,not published,not published,yes
+Feldspar,SAU,yes,not published,not published,yes
+Feldspar,THA,yes,yes,not published,yes
+Feldspar,TUR,yes,yes,not published,yes
+Feldspar,USA,yes,not published,not published,yes
+Fluorspar,BRA,yes,yes,not published,yes
+Fluorspar,CHN,yes,yes,not published,yes
+Fluorspar,DEU,yes,not published,not published,yes
+Fluorspar,ESP,yes,yes,not published,yes
+Fluorspar,EU,yes,yes,not published,yes
+Fluorspar,IRN,yes,yes,not published,yes
+Fluorspar,MEX,yes,yes,not published,yes
+Fluorspar,MNG,yes,yes,not published,yes
+Fluorspar,PAK,yes,not published,not published,yes
+Fluorspar,THA,yes,yes,not published,yes
+Fluorspar,TJK,yes,not published,not published,yes
+Fluorspar,USA,not published,not published,not published,no published resource
+Fluorspar,VNM,yes,yes,not published,yes
+Fluorspar,ZAF,yes,yes,not published,yes
+Gallium,CHN,not published,not published,yes,no published resource
+Gallium,JPN,not published,not published,yes,no published resource
+Gallium,RUS,not published,not published,yes,no published resource
+Gallium,USA,not published,not published,not published,no published resource
+Helium,CAN,yes,not published,not published,yes
+Helium,CHN,yes,not published,not published,yes
+Helium,DZA,yes,yes,not published,yes
+Helium,EU,yes,yes,not published,yes
+Helium,POL,yes,yes,not published,yes
+Helium,QAT,yes,yes,not published,yes
+Helium,RUS,yes,yes,not published,yes
+Helium,USA,yes,yes,not published,yes
+Helium,ZAF,not published,yes,not published,yes
+Indium,BEL,not published,not published,yes,no published resource
+Indium,CAN,not published,not published,yes,no published resource
+Indium,CHN,not published,not published,yes,no published resource
+Indium,EU,not published,not published,yes,no published resource
+Indium,FRA,not published,not published,yes,no published resource
+Indium,JPN,not published,not published,yes,no published resource
+Indium,KOR,not published,not published,yes,no published resource
+Indium,RUS,not published,not published,yes,no published resource
+Indium,USA,not published,not published,not published,no published resource
+Indium,UZB,not published,not published,yes,no published resource
+Lead,AUS,yes,yes,not published,yes
+Lead,BOL,yes,yes,not published,yes
+Lead,CHN,yes,yes,not published,yes
+Lead,EU,yes,yes,not published,yes
+Lead,IND,yes,yes,not published,yes
+Lead,IRN,yes,yes,not published,yes
+Lead,MEX,yes,yes,not published,yes
+Lead,PER,yes,yes,not published,yes
+Lead,RUS,yes,yes,not published,yes
+Lead,SWE,yes,yes,not published,yes
+Lead,TJK,yes,not published,not published,yes
+Lead,TUR,yes,yes,not published,yes
+Lead,USA,yes,yes,not published,yes
+Lithium,ARG,yes,yes,not published,yes
+Lithium,AUS,yes,yes,not published,yes
+Lithium,BRA,yes,yes,not published,yes
+Lithium,CAN,yes,yes,not published,yes
+Lithium,CHL,yes,yes,not published,yes
+Lithium,CHN,yes,yes,not published,yes
+Lithium,EU,yes,yes,not published,yes
+Lithium,MLI,yes,yes,not published,yes
+Lithium,PRT,yes,yes,not published,yes
+Lithium,USA,yes,yes,not published,yes
+Lithium,ZWE,yes,yes,not published,yes
+Magnesium,AUS,yes,yes,not published,yes
+Magnesium,AUT,yes,yes,not published,yes
+Magnesium,BRA,yes,yes,yes,yes
+Magnesium,CAN,yes,not published,not published,yes
+Magnesium,CHN,yes,yes,yes,yes
+Magnesium,ESP,yes,yes,not published,yes
+Magnesium,EU,yes,yes,not published,yes
+Magnesium,GRC,yes,yes,not published,yes
+Magnesium,IND,yes,yes,not published,yes
+Magnesium,IRN,yes,yes,yes,yes
+Magnesium,ISR,not published,not published,yes,no published resource
+Magnesium,KAZ,not published,not published,yes,no published resource
+Magnesium,RUS,yes,yes,yes,yes
+Magnesium,SVK,yes,yes,not published,yes
+Magnesium,TUR,yes,yes,yes,yes
+Magnesium,USA,yes,yes,not published,yes
+Manganese,AUS,yes,yes,not published,yes
+Manganese,BRA,yes,yes,not published,yes
+Manganese,CHN,yes,yes,not published,yes
+Manganese,CIV,yes,not published,not published,yes
+Manganese,GAB,yes,yes,not published,yes
+Manganese,GHA,yes,yes,not published,yes
+Manganese,IND,yes,yes,not published,yes
+Manganese,USA,not published,not published,not published,no published resource
+Manganese,ZAF,yes,yes,not published,yes
+Molybdenum,ARM,yes,yes,not published,yes
+Molybdenum,AUS,yes,yes,not published,yes
+Molybdenum,CAN,yes,yes,not published,yes
+Molybdenum,CHL,yes,yes,not published,yes
+Molybdenum,CHN,yes,yes,not published,yes
+Molybdenum,IRN,yes,yes,not published,yes
+Molybdenum,KAZ,yes,yes,not published,yes
+Molybdenum,KOR,yes,yes,not published,yes
+Molybdenum,MEX,yes,yes,not published,yes
+Molybdenum,MNG,yes,yes,not published,yes
+Molybdenum,PER,yes,yes,not published,yes
+Molybdenum,PRK,yes,yes,not published,yes
+Molybdenum,RUS,yes,yes,not published,yes
+Molybdenum,USA,yes,yes,not published,yes
+Molybdenum,UZB,yes,yes,not published,yes
+Natural graphite,AUT,yes,yes,not published,yes
+Natural graphite,BRA,yes,yes,not published,yes
+Natural graphite,CAN,yes,yes,not published,yes
+Natural graphite,CHN,yes,yes,not published,yes
+Natural graphite,DEU,yes,yes,not published,yes
+Natural graphite,EU,yes,yes,not published,yes
+Natural graphite,IND,yes,yes,not published,yes
+Natural graphite,KOR,yes,yes,not published,yes
+Natural graphite,LKA,yes,yes,not published,yes
+Natural graphite,MDG,yes,yes,not published,yes
+Natural graphite,MEX,yes,yes,not published,yes
+Natural graphite,MOZ,yes,yes,not published,yes
+Natural graphite,NOR,yes,yes,not published,yes
+Natural graphite,PRK,yes,yes,not published,yes
+Natural graphite,RUS,yes,yes,not published,yes
+Natural graphite,TUR,yes,yes,not published,yes
+Natural graphite,TZA,yes,yes,not published,yes
+Natural graphite,UKR,yes,yes,not published,yes
+Natural graphite,USA,not published,yes,not published,yes
+Natural graphite,VNM,yes,yes,not published,yes
+Nickel,AUS,yes,yes,not published,yes
+Nickel,BRA,yes,yes,not published,yes
+Nickel,CAN,yes,yes,not published,yes
+Nickel,CHN,yes,yes,not published,yes
+Nickel,IDN,yes,yes,not published,yes
+Nickel,NCL,yes,yes,not published,yes
+Nickel,PHL,yes,yes,not published,yes
+Nickel,RUS,yes,yes,not published,yes
+Nickel,USA,yes,yes,not published,yes
+Niobium,BRA,yes,yes,not published,yes
+Niobium,CAN,yes,yes,not published,yes
+Niobium,CHN,yes,yes,not published,yes
+Niobium,COD,yes,not published,not published,yes
+Niobium,RUS,yes,yes,not published,yes
+Niobium,RWA,yes,not published,not published,yes
+Niobium,USA,not published,yes,not published,yes
+Phosphates,AUS,yes,yes,not published,yes
+Phosphates,BRA,yes,yes,not published,yes
+Phosphates,CHN,yes,yes,not published,yes
+Phosphates,DZA,yes,yes,not published,yes
+Phosphates,EGY,yes,yes,not published,yes
+Phosphates,EU,yes,yes,not published,yes
+Phosphates,FIN,yes,yes,not published,yes
+Phosphates,IND,yes,yes,not published,yes
+Phosphates,ISR,yes,yes,not published,yes
+Phosphates,JOR,yes,yes,not published,yes
+Phosphates,KAZ,yes,yes,not published,yes
+Phosphates,MAR,yes,yes,not published,yes
+Phosphates,MEX,yes,yes,not published,yes
+Phosphates,PER,yes,yes,not published,yes
+Phosphates,RUS,yes,yes,not published,yes
+Phosphates,SAU,yes,yes,not published,yes
+Phosphates,SEN,yes,yes,not published,yes
+Phosphates,SYR,yes,yes,not published,yes
+Phosphates,TGO,yes,yes,not published,yes
+Phosphates,TUN,yes,yes,not published,yes
+Phosphates,TUR,yes,yes,not published,yes
+Phosphates,USA,yes,yes,not published,yes
+Phosphates,UZB,yes,yes,not published,yes
+Phosphates,VNM,yes,yes,not published,yes
+Phosphates,ZAF,yes,yes,not published,yes
+Platinum-group metals,CAN,yes,yes,not published,yes
+Platinum-group metals,RUS,yes,yes,not published,yes
+Platinum-group metals,USA,yes,yes,not published,yes
+Platinum-group metals,ZAF,yes,yes,not published,yes
+Platinum-group metals,ZWE,yes,yes,not published,yes
+Potash,BLR,yes,yes,not published,yes
+Potash,BRA,yes,yes,not published,yes
+Potash,CAN,yes,yes,not published,yes
+Potash,CHL,yes,yes,not published,yes
+Potash,CHN,yes,yes,not published,yes
+Potash,DEU,yes,yes,not published,yes
+Potash,ESP,yes,yes,not published,yes
+Potash,EU,yes,yes,not published,yes
+Potash,ISR,yes,yes,not published,yes
+Potash,JOR,yes,yes,not published,yes
+Potash,LAO,yes,yes,not published,yes
+Potash,RUS,yes,yes,not published,yes
+Potash,USA,yes,yes,not published,yes
+Rare-earth elements,AUS,yes,yes,not published,yes
+Rare-earth elements,BRA,yes,yes,not published,yes
+Rare-earth elements,CAN,not published,yes,not published,yes
+Rare-earth elements,CHN,yes,yes,not published,yes
+Rare-earth elements,GRL,not published,yes,not published,yes
+Rare-earth elements,IND,yes,not published,not published,yes
+Rare-earth elements,MDG,yes,not published,not published,yes
+Rare-earth elements,MMR,yes,not published,not published,yes
+Rare-earth elements,MYS,yes,yes,not published,yes
+Rare-earth elements,NGA,yes,not published,not published,yes
+Rare-earth elements,RUS,yes,yes,not published,yes
+Rare-earth elements,THA,yes,not published,not published,yes
+Rare-earth elements,TZA,not published,yes,not published,yes
+Rare-earth elements,USA,yes,yes,not published,yes
+Rare-earth elements,VNM,yes,yes,not published,yes
+Rare-earth elements,ZAF,not published,yes,not published,yes
+Rhenium,ARM,yes,yes,not published,yes
+Rhenium,CHL,yes,yes,not published,yes
+Rhenium,CHN,yes,yes,not published,yes
+Rhenium,EU,yes,not published,not published,yes
+Rhenium,KAZ,yes,yes,not published,yes
+Rhenium,KOR,yes,not published,not published,yes
+Rhenium,POL,yes,not published,not published,yes
+Rhenium,RUS,not published,yes,not published,yes
+Rhenium,USA,yes,yes,not published,yes
+Rhenium,UZB,yes,not published,not published,yes
+Selenium,BEL,not published,not published,yes,no published resource
+Selenium,CAN,not published,not published,yes,no published resource
+Selenium,CHN,not published,not published,yes,no published resource
+Selenium,DEU,not published,not published,yes,no published resource
+Selenium,EU,not published,not published,yes,no published resource
+Selenium,FIN,not published,not published,yes,no published resource
+Selenium,IND,not published,not published,yes,no published resource
+Selenium,JPN,not published,not published,yes,no published resource
+Selenium,KAZ,not published,not published,yes,no published resource
+Selenium,MEX,not published,not published,yes,no published resource
+Selenium,PER,not published,not published,yes,no published resource
+Selenium,POL,not published,not published,yes,no published resource
+Selenium,RUS,not published,not published,yes,no published resource
+Selenium,SRB,not published,not published,yes,no published resource
+Selenium,TUR,not published,not published,yes,no published resource
+Selenium,USA,not published,not published,yes,no published resource
+Selenium,UZB,not published,not published,yes,no published resource
+Selenium,ZAF,not published,not published,yes,no published resource
+Silicon,AUS,not published,not published,yes,no published resource
+Silicon,BRA,not published,not published,yes,no published resource
+Silicon,BTN,not published,not published,yes,no published resource
+Silicon,CAN,not published,not published,yes,no published resource
+Silicon,CHN,not published,not published,yes,no published resource
+Silicon,DEU,not published,not published,yes,no published resource
+Silicon,ESP,not published,not published,yes,no published resource
+Silicon,EU,not published,not published,yes,no published resource
+Silicon,FRA,not published,not published,yes,no published resource
+Silicon,IND,not published,not published,yes,no published resource
+Silicon,ISL,not published,not published,yes,no published resource
+Silicon,KAZ,not published,not published,yes,no published resource
+Silicon,MYS,not published,not published,yes,no published resource
+Silicon,NOR,not published,not published,yes,no published resource
+Silicon,RUS,not published,not published,yes,no published resource
+Silicon,USA,not published,not published,yes,no published resource
+Silicon,ZAF,not published,not published,yes,no published resource
+Silver,ARG,yes,yes,not published,yes
+Silver,AUS,yes,yes,not published,yes
+Silver,BOL,yes,yes,not published,yes
+Silver,CAN,yes,yes,not published,yes
+Silver,CHL,yes,yes,not published,yes
+Silver,CHN,yes,yes,not published,yes
+Silver,EU,yes,yes,not published,yes
+Silver,IND,yes,yes,not published,yes
+Silver,KAZ,yes,not published,not published,yes
+Silver,MEX,yes,yes,not published,yes
+Silver,PER,yes,yes,not published,yes
+Silver,POL,yes,yes,not published,yes
+Silver,RUS,yes,yes,not published,yes
+Silver,SWE,yes,not published,not published,yes
+Silver,USA,yes,yes,not published,yes
+Strontium,ARG,yes,not published,not published,yes
+Strontium,CHN,yes,yes,not published,yes
+Strontium,ESP,yes,not published,not published,yes
+Strontium,EU,yes,not published,not published,yes
+Strontium,IRN,yes,yes,not published,yes
+Strontium,MEX,yes,not published,not published,yes
+Strontium,USA,not published,not published,not published,no published resource
+Tantalum,AUS,yes,yes,not published,yes
+Tantalum,BDI,yes,not published,not published,yes
+Tantalum,BOL,yes,not published,not published,yes
+Tantalum,BRA,yes,yes,not published,yes
+Tantalum,CHN,yes,yes,not published,yes
+Tantalum,COD,yes,not published,not published,yes
+Tantalum,ETH,yes,not published,not published,yes
+Tantalum,MOZ,yes,not published,not published,yes
+Tantalum,NGA,yes,not published,not published,yes
+Tantalum,RUS,yes,yes,not published,yes
+Tantalum,RWA,yes,not published,not published,yes
+Tantalum,USA,not published,not published,not published,no published resource
+Tellurium,BGR,not published,not published,yes,no published resource
+Tellurium,CAN,not published,not published,yes,no published resource
+Tellurium,CHN,not published,not published,yes,no published resource
+Tellurium,EU,not published,not published,yes,no published resource
+Tellurium,JPN,not published,not published,yes,no published resource
+Tellurium,RUS,not published,not published,yes,no published resource
+Tellurium,SWE,not published,not published,yes,no published resource
+Tellurium,USA,not published,not published,yes,no published resource
+Tellurium,UZB,not published,not published,yes,no published resource
+Tellurium,ZAF,not published,not published,yes,no published resource
+Tin,AUS,yes,yes,not published,yes
+Tin,BOL,yes,yes,not published,yes
+Tin,BRA,yes,yes,not published,yes
+Tin,CHN,yes,yes,not published,yes
+Tin,COD,yes,yes,not published,yes
+Tin,IDN,yes,yes,not published,yes
+Tin,LAO,yes,not published,not published,yes
+Tin,MMR,yes,yes,not published,yes
+Tin,MYS,yes,not published,not published,yes
+Tin,NGA,yes,not published,not published,yes
+Tin,PER,yes,yes,not published,yes
+Tin,RUS,yes,yes,not published,yes
+Tin,RWA,yes,not published,not published,yes
+Tin,USA,not published,not published,not published,no published resource
+Tin,VNM,yes,yes,not published,yes
+Titanium,AUS,yes,yes,not published,yes
+Titanium,CAN,yes,yes,not published,yes
+Titanium,CHN,yes,yes,yes,yes
+Titanium,DEU,not published,not published,not published,no published resource
+Titanium,EU,not published,not published,not published,no published resource
+Titanium,GBR,not published,not published,not published,no published resource
+Titanium,IND,yes,yes,yes,yes
+Titanium,JPN,not published,not published,yes,no published resource
+Titanium,KAZ,not published,not published,yes,no published resource
+Titanium,KEN,yes,not published,not published,yes
+Titanium,MDG,yes,yes,not published,yes
+Titanium,MEX,not published,not published,not published,no published resource
+Titanium,MOZ,yes,yes,not published,yes
+Titanium,NOR,yes,yes,not published,yes
+Titanium,RUS,not published,not published,yes,no published resource
+Titanium,SAU,not published,not published,yes,no published resource
+Titanium,SEN,yes,not published,not published,yes
+Titanium,SLE,yes,yes,not published,yes
+Titanium,UKR,yes,yes,not published,yes
+Titanium,USA,yes,yes,yes,yes
+Titanium,ZAF,yes,yes,not published,yes
+Tungsten,AUS,yes,yes,not published,yes
+Tungsten,AUT,yes,yes,not published,yes
+Tungsten,BOL,yes,not published,not published,yes
+Tungsten,CHN,yes,yes,not published,yes
+Tungsten,ESP,yes,yes,not published,yes
+Tungsten,EU,yes,yes,not published,yes
+Tungsten,KAZ,yes,not published,not published,yes
+Tungsten,PRK,yes,yes,not published,yes
+Tungsten,PRT,yes,yes,not published,yes
+Tungsten,RUS,yes,yes,not published,yes
+Tungsten,RWA,yes,not published,not published,yes
+Tungsten,USA,not published,not published,not published,no published resource
+Tungsten,VNM,yes,yes,not published,yes
+Vanadium,AUS,not published,yes,not published,yes
+Vanadium,BRA,yes,yes,not published,yes
+Vanadium,CHN,yes,yes,not published,yes
+Vanadium,RUS,yes,yes,not published,yes
+Vanadium,USA,not published,yes,not published,yes
+Vanadium,ZAF,yes,yes,not published,yes
+Zinc,AUS,yes,yes,not published,yes
+Zinc,BOL,yes,not published,not published,yes
+Zinc,CHN,yes,yes,not published,yes
+Zinc,EU,yes,yes,not published,yes
+Zinc,IND,yes,yes,not published,yes
+Zinc,KAZ,yes,yes,not published,yes
+Zinc,MEX,yes,yes,not published,yes
+Zinc,PER,yes,yes,not published,yes
+Zinc,RUS,yes,yes,not published,yes
+Zinc,SWE,yes,yes,not published,yes
+Zinc,USA,yes,yes,not published,yes
+Zirconium,AUS,yes,yes,not published,yes
+Zirconium,CHN,yes,yes,not published,yes
+Zirconium,IDN,yes,yes,not published,yes
+Zirconium,MDG,yes,yes,not published,yes
+Zirconium,MOZ,yes,yes,not published,yes
+Zirconium,SEN,yes,yes,not published,yes
+Zirconium,SLE,yes,yes,not published,yes
+Zirconium,USA,yes,yes,not published,yes
+Zirconium,ZAF,yes,yes,not published,yes
