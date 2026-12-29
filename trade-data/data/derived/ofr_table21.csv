@@ -1,0 +1,719 @@
+commodity,side,code
+Alumina,import,281820
+Alumina,import,281830
+Aluminum,import,760110
+Aluminum,import,760120
+Aluminum,import,760310
+Aluminum,import,760320
+Antimony,import,282580
+Antimony,import,811010
+Antimony,import,811020
+Antimony,import,811090
+Arsenic,import,2804800000
+Arsenic,export,28048000
+Arsenic,import,2811191000
+Arsenic,export,28539090
+Arsenic,import,2811291000
+Arsenic,export,2853903000
+Arsenic,import,2853909010
+Arsenic,export,3818001030
+Arsenic,import,3818000010
+Arsenic,export,3818001070
+Barite,import,2511105000
+Barite,export,25111000
+Barite,import,2511101000
+Bauxite,import,260600
+Beryllium,import,2825901000
+Beryllium,export,81121200
+Beryllium,import,7405006030
+Beryllium,export,81121300
+Beryllium,import,7409901030
+Beryllium,export,81121900
+Beryllium,import,7409905030
+Beryllium,import,7409909030
+Beryllium,import,8112120000
+Beryllium,import,8112130000
+Beryllium,import,8112190000
+Bismuth,import,28259021
+Bismuth,export,28342905
+Bismuth,import,2834290500
+Bismuth,export,28369920
+Bismuth,import,2836992000
+Bismuth,export,81061000
+Bismuth,import,3824993100
+Bismuth,export,81069000
+Bismuth,import,8106100000
+Bismuth,import,8106900000
+Cadmium,import,2825907500
+Cadmium,export,28309020
+Cadmium,import,8112610000
+Cadmium,export,81126100
+Cadmium,import,8112691000
+Cadmium,export,81126910
+Cadmium,import,8112699000
+Cadmium,export,81126990
+Chromite,import,2610000020
+Chromite,export,26100000
+Chromite,import,2610000040
+Chromite,import,2610000060
+Chromium chemicals,import,2841501000
+Chromium chemicals,export,28332940
+Chromium chemicals,import,2841300000
+Chromium chemicals,export,28415010
+Chromium chemicals,import,2841509100
+Chromium chemicals,export,28415091
+Chromium chemicals,import,2819900000
+Chromium chemicals,export,28419045
+Chromium chemicals,import,2819100000
+Chromium chemicals,import,2833294000
+Chromium ferroalloys,import,7202410000
+Chromium ferroalloys,export,72024100
+Chromium ferroalloys,import,7202491000
+Chromium ferroalloys,export,72024900
+Chromium ferroalloys,import,7202495010
+Chromium ferroalloys,export,72025000
+Chromium ferroalloys,import,7202495090
+Chromium ferroalloys,import,7202500000
+Chromium metal,import,8112210000
+Chromium metal,export,81122100
+Chromium metal,import,8112220000
+Chromium metal,export,81122200
+Chromium metal,import,8112290000
+Chromium metal,export,81122900
+Cobalt chemicals,import,28429030
+Cobalt chemicals,export,284290
+Cobalt chemicals,import,28429060
+Cobalt chemicals,export,284290
+Cobalt chemicals,import,28539030
+Cobalt chemicals,export,285390
+Cobalt chemicals,import,28539050
+Cobalt chemicals,export,28220000
+Cobalt chemicals,import,2822000000
+Cobalt chemicals,export,28273960
+Cobalt chemicals,import,2827396000
+Cobalt chemicals,export,28419090
+Cobalt chemicals,import,2833291000
+Cobalt chemicals,export,28419090
+Cobalt chemicals,import,2836991000
+Cobalt chemicals,export,28419090
+Cobalt chemicals,import,2841909010
+Cobalt chemicals,export,29152930
+Cobalt chemicals,import,2841909020
+Cobalt chemicals,import,2841909040
+Cobalt chemicals,import,2915293000
+Cobalt metal,import,8105203000
+Cobalt metal,export,81052000
+Cobalt metal,import,8105206000
+Cobalt metal,export,81053000
+Cobalt metal,import,8105209000
+Cobalt metal,export,81059000
+Cobalt metal,import,8105300000
+Cobalt metal,export,85051100
+Cobalt metal,import,8105900000
+Cobalt metal,import,8505110050
+Cobalt metal,import,8505110070
+"Copper, mined",import,2603000010
+"Copper, mined",export,26030000
+"Copper, refined",import,740311
+"Copper, refined",import,740312
+"Copper, refined",import,740313
+"Copper, refined",import,740319
+Feldspar,import,2529100000
+Feldspar,export,25291000
+"Fluorspar, acidspar",import,2529220000
+"Fluorspar, acidspar",export,25292200
+"Fluorspar, acidspar",import,2530901000
+"Fluorspar, acidspar",export,25309010
+"Fluorspar, acidspar",import,2811110000
+"Fluorspar, acidspar",export,28111100
+"Fluorspar, acidspar",import,2826120000
+"Fluorspar, acidspar",export,28261200
+"Fluorspar, acidspar",import,2826300000
+"Fluorspar, acidspar",export,28263000
+"Fluorspar, metspar",import,2529210000
+"Fluorspar, metspar",export,25292100
+Gallium,import,2853909010
+Gallium,import,3818000010
+Gallium,export,28539090
+Gallium,import,8112921000
+Gallium,export,2853903000
+Gallium,export,3818001030
+Gallium,export,3818001070
+Germanium,import,2825600000
+Germanium,export,28256000
+Germanium,import,2827399000
+Germanium,export,81129261
+Germanium,import,8112926000
+Germanium,export,81129910
+Germanium,import,8112926100
+Germanium,import,8112926500
+Germanium,import,8112991000
+Gold,import,2603000050
+Gold,export,26030000
+Gold,import,2608000050
+Gold,export,26080000
+Gold,import,2616100080
+Gold,export,26161000
+Gold,import,2616900040
+Gold,export,26169000
+Gold,import,7108110000
+Gold,export,71081100
+Gold,import,7108121010
+Gold,export,71081210
+Gold,import,7108121013
+Gold,export,71081210
+Gold,import,7108121017
+Gold,export,71081210
+Gold,import,7108121020
+Gold,export,71081210
+Gold,import,7108125000
+Gold,export,71081250
+Gold,import,7108125010
+Gold,export,71081250
+Gold,import,7108125050
+Gold,export,71081250
+Gold,import,7108135000
+Gold,export,71081350
+Gold,import,7108135500
+Gold,export,71081355
+Gold,import,7108137000
+Gold,export,71081370
+"Graphite, natural",import,250410
+"Graphite, natural",import,250490
+"Graphite, synthetic",import,380110
+"Graphite, synthetic",import,380120
+"Graphite, synthetic",import,380190
+Hafnium,import,8112310000
+Hafnium,export,81123100
+Hafnium,import,8112390000
+Hafnium,export,81123900
+Helium,import,2804290010
+Helium,export,28042900
+Indium,import,8112923000
+Indium,export,81129230
+Indium,export,81129250
+Indium,export,3818001060
+Iridium,import,7110410010
+Iridium,export,71104100
+Iridium,import,7110410050
+Iridium,export,71104900
+Iridium,import,7110490010
+Iron ore,import,260111
+Iron ore,import,260112
+Iron ore,import,260120
+Lead,import,7801100000
+Lead,export,78011000
+Lead,import,7801999030
+Lead,export,78019930
+Lead,import,7801999050
+Lead,export,78019990
+Lead,import,7802000030
+Lead,export,78019990
+Lead,import,7802000060
+Lead,export,78020000
+Lead,export,78020000
+Lithium,import,28429030
+Lithium,export,284290
+Lithium,import,28429060
+Lithium,export,284290
+Lithium,import,2825200000
+Lithium,export,28252000
+Lithium,import,2836910010
+Lithium,export,28369100
+Lithium,import,2836910050
+Lithium,export,28369100
+Lithium,import,2841909010
+Lithium,export,28419090
+Lithium,import,2841909020
+Lithium,export,28419090
+Lithium,import,2841909040
+Lithium,export,28419090
+Magnesium compounds,import,2519100000
+Magnesium compounds,export,25191000
+Magnesium compounds,import,2519901000
+Magnesium compounds,export,25199010
+Magnesium compounds,import,2519902000
+Magnesium compounds,export,25199020
+Magnesium compounds,import,2519905000
+Magnesium compounds,export,25199050
+Magnesium compounds,import,2530201000
+Magnesium compounds,export,25302000
+Magnesium compounds,import,2530202000
+Magnesium compounds,export,28161000
+Magnesium compounds,import,2816100000
+Magnesium compounds,export,28273100
+Magnesium compounds,import,2827310000
+Magnesium compounds,export,28332100
+Magnesium compounds,import,2833210000
+Magnesium metal,import,8104110000
+Magnesium metal,export,81041100
+Magnesium metal,import,8104190000
+Magnesium metal,export,81041900
+Magnesium metal,import,8104200000
+Magnesium metal,export,81042000
+Magnesium metal,import,8104300000
+Magnesium metal,export,81043000
+Magnesium metal,import,8104900000
+Magnesium metal,export,81049000
+Manganese alloys,import,7202111000
+Manganese alloys,export,72021100
+Manganese alloys,import,7202115000
+Manganese alloys,export,72021900
+Manganese alloys,import,7202191000
+Manganese alloys,export,72023000
+Manganese alloys,import,7202195000
+Manganese alloys,import,7202300000
+Manganese dioxide,import,2820100000
+Manganese dioxide,export,28201000
+Manganese metal,import,8111003000
+Manganese metal,export,81110000
+Manganese metal,import,8111004700
+Manganese metal,import,8111004910
+Manganese metal,import,8111004990
+Manganese metal,import,8111006000
+Manganese ore,import,2602000040
+Manganese ore,export,26020000
+Manganese ore,import,2602000060
+Manganese sulfate (high purity),import,28429030
+Manganese sulfate (high purity),export,284290
+Manganese sulfate (high purity),import,28539030
+Manganese sulfate (high purity),export,285390
+Manganese sulfate (high purity),import,2841909020
+Manganese sulfate (high purity),export,28419090
+Manganese sulfate (high purity),import,2841909040
+Manganese sulfate (high purity),export,28419090
+Mica,import,2525100050
+Mica,export,25252000
+Mica,import,2525200000
+Mica,export,25253000
+Mica,import,2525300000
+Molybdenum,import,2613100000
+Molybdenum,export,26131000
+Molybdenum,import,2613900000
+Molybdenum,export,26139000
+Molybdenum,import,2825700000
+Molybdenum,export,28257000
+Molybdenum,import,2841701000
+Molybdenum,export,28417000
+Molybdenum,import,2841705000
+Molybdenum,export,72027000
+Molybdenum,import,3206200020
+Molybdenum,export,81021000
+Molybdenum,import,3824993400
+Molybdenum,export,81029400
+Molybdenum,import,7202700000
+Molybdenum,export,81029500
+Molybdenum,import,8102100000
+Molybdenum,export,81029600
+Molybdenum,import,8102940000
+Molybdenum,export,81029700
+Molybdenum,import,8102953000
+Molybdenum,export,81029900
+Molybdenum,import,8102956000
+Molybdenum,import,8102960000
+Molybdenum,import,8102970000
+Molybdenum,import,8102990000
+"Nickel, mined",import,2604000040
+"Nickel, mined",export,26040000
+"Nickel, primary refined",import,28429030
+"Nickel, primary refined",export,284290
+"Nickel, primary refined",import,28429060
+"Nickel, primary refined",export,284290
+"Nickel, primary refined",import,28539030
+"Nickel, primary refined",export,285390
+"Nickel, primary refined",import,28539050
+"Nickel, primary refined",export,26040000
+"Nickel, primary refined",import,2604000040
+"Nickel, primary refined",export,28332400
+"Nickel, primary refined",import,2833240000
+"Nickel, primary refined",export,28419090
+"Nickel, primary refined",import,2841909020
+"Nickel, primary refined",export,28419090
+"Nickel, primary refined",import,2841909030
+"Nickel, primary refined",export,28419090
+"Nickel, primary refined",import,2841909040
+"Nickel, primary refined",export,72026000
+"Nickel, primary refined",import,7202600000
+"Nickel, primary refined",export,75011000
+"Nickel, primary refined",import,7501100000
+"Nickel, primary refined",export,75012000
+"Nickel, primary refined",import,7501200000
+"Nickel, primary refined",export,75021000
+"Nickel, primary refined",import,7502100000
+"Nickel, primary refined",export,75022000
+"Nickel, primary refined",import,7502200000
+"Nickel, primary refined",export,75030000
+"Nickel, primary refined",import,7503000000
+Niobium,import,2615903000
+Niobium,export,26159030
+Niobium,import,2615906030
+Niobium,export,26159060
+Niobium,import,2615906060
+Niobium,export,26159060
+Niobium,import,2825901500
+Niobium,export,72029300
+Niobium,import,7202934000
+Niobium,import,7202938000
+Niobium,import,8112924000
+Palladium,import,711021
+Palladium,import,711029
+Phosphates,import,2510100000
+Phosphates,export,25101000
+Phosphates,import,2510200000
+Phosphates,export,25102000
+Phosphates,import,2835250000
+Phosphates,export,28352500
+Phosphates,import,2835260000
+Phosphates,export,28352600
+Phosphates,import,3103110000
+Phosphates,export,31031100
+Phosphates,import,3103190000
+Phosphates,export,31031900
+Phosphates,import,3105300000
+Phosphates,export,31053000
+Phosphates,import,3105400010
+Phosphates,export,31054000
+Phosphates,import,3105400050
+Platinum,import,711011
+Platinum,import,711019
+Platinum,import,711292
+Potash,import,2834210000
+Potash,export,28342100
+Potash,import,3104200010
+Potash,export,31042000
+Potash,import,3104200050
+Potash,export,31043000
+Potash,import,3104300000
+Potash,export,31049001
+Potash,import,3104900100
+Rhenium,import,2841902000
+Rhenium,export,81124100
+Rhenium,import,8112415000
+Rhenium,export,81124900
+Rhenium,import,8112490000
+Rhodium,import,711031
+Rhodium,import,711039
+Ruthenium,import,7110410030
+Ruthenium,export,71104100
+Ruthenium,import,7110410050
+Ruthenium,export,71104900
+Ruthenium,import,7110490050
+Selenium,import,2804900000
+Selenium,export,28049000
+Selenium,import,2811292000
+Silicon ferroalloys,import,7202211000
+Silicon ferroalloys,export,72022100
+Silicon ferroalloys,import,7202215000
+Silicon ferroalloys,export,72022900
+Silicon ferroalloys,import,7202219000
+Silicon ferroalloys,import,7202290010
+Silicon ferroalloys,import,7202290050
+Silicon metal,import,2804610000
+Silicon metal,export,28046100
+Silicon metal,import,2804691000
+Silicon metal,export,28046910
+Silicon metal,import,2804695000
+Silicon metal,export,28046950
+Silver,import,2603000040
+Silver,export,26161000
+Silver,import,2607000040
+Silver,export,28432100
+Silver,import,2608000040
+Silver,export,28432901
+Silver,import,2616100040
+Silver,export,71061000
+Silver,import,2620300040
+Silver,export,71069110
+Silver,import,2843210000
+Silver,export,71069110
+Silver,import,2843290100
+Silver,export,71069150
+Silver,import,7106100000
+Silver,export,71069200
+Silver,import,7106911010
+Silver,export,71129901
+Silver,import,7106911020
+Silver,import,7106915000
+Silver,import,7106921000
+Silver,import,7106925000
+Silver,import,7112990100
+Strontium,import,2530908010
+Strontium,export,28164010
+Strontium,import,2805191000
+Strontium,export,28369200
+Strontium,import,2816401000
+Strontium,export,85051100
+Strontium,import,2834292000
+Strontium,import,2836920000
+Strontium,import,8505110030
+Tantalum,import,2615903000
+Tantalum,export,26159030
+Tantalum,import,2615906030
+Tantalum,export,26159060
+Tantalum,import,2615906060
+Tantalum,export,26159060
+Tantalum,import,8103200030
+Tantalum,export,81032000
+Tantalum,import,8103200090
+Tantalum,export,81032000
+Tantalum,import,8103300000
+Tantalum,export,81033000
+Tantalum,import,8103910000
+Tantalum,export,81039100
+Tantalum,import,8103990000
+Tantalum,export,81039900
+Tellurium,import,2804500020
+Tellurium,export,28045000
+Tin,import,8001100000
+Tin,export,80011000
+Tin,import,8001200010
+Tin,export,80012000
+Tin,import,8001200050
+Tin,export,80020000
+Tin,import,8001200090
+Tin,import,8002000000
+Titanium ferroalloys,import,7202910000
+Titanium ferroalloys,export,72029100
+Titanium metal,import,8108200015
+Titanium metal,export,81082000
+Titanium metal,import,8108200030
+Titanium metal,export,81082000
+Titanium metal,import,8108200095
+Titanium metal,export,81089060
+Titanium metal,import,8108903030
+Titanium metal,export,81089060
+Titanium metal,import,8108903060
+Titanium metal,export,81089080
+Titanium metal,import,8108906020
+Titanium metal,import,8108906031
+Titanium metal,import,8108906045
+Titanium metal,import,8108906060
+Titanium metal,import,8108906075
+Titanium mineral concentrates,import,2614003000
+Titanium mineral concentrates,export,26140000
+Titanium mineral concentrates,import,2614006020
+Titanium mineral concentrates,import,2614006040
+Titanium mineral concentrates,import,2620995000
+Titanium pigment,import,2823000000
+Titanium pigment,export,28230000
+Titanium pigment,import,3206110000
+Titanium pigment,export,32061100
+Titanium pigment,import,3206190000
+Titanium pigment,export,32061900
+Titanium sponge,import,8108200010
+Titanium sponge,export,81082000
+Titanium sponge,import,8108300000
+Titanium sponge,export,81083000
+Tungsten,import,2611003000
+Tungsten,export,26110000
+Tungsten,import,2611006000
+Tungsten,export,28418000
+Tungsten,import,2620992000
+Tungsten,export,28418000
+Tungsten,import,2825903000
+Tungsten,export,28499030
+Tungsten,import,2827394000
+Tungsten,export,72028000
+Tungsten,import,2841800010
+Tungsten,import,2841800050
+Tungsten,import,2849903000
+Tungsten,import,3824993500
+Tungsten,import,7202800000
+Tungsten,import,810110
+Tungsten,import,810194
+Tungsten,import,810196
+Tungsten,import,810197
+Tungsten,import,810199
+Vanadium,import,2615906090
+Vanadium,export,26159060
+Vanadium,import,2620400030
+Vanadium,export,26209910
+Vanadium,import,2825300010
+Vanadium,export,28253000
+Vanadium,import,2825300050
+Vanadium,export,28253000
+Vanadium,import,2827391000
+Vanadium,export,72029200
+Vanadium,import,2827491000
+Vanadium,export,76012090
+Vanadium,import,2833293000
+Vanadium,export,81129270
+Vanadium,import,2841901000
+Vanadium,export,81129920
+Vanadium,import,2850002000
+Vanadium,import,7202920000
+Vanadium,import,7601209030
+Vanadium,import,8112927000
+Vanadium,import,8112992000
+"Zinc, mined",import,2607000030
+"Zinc, mined",export,26080000
+"Zinc, mined",import,2608000030
+"Zinc, smelted",import,2817000000
+"Zinc, smelted",export,28170000
+"Zinc, smelted",import,2833294500
+"Zinc, smelted",export,28332945
+"Zinc, smelted",import,7901110000
+"Zinc, smelted",export,79011100
+"Zinc, smelted",import,7901121000
+"Zinc, smelted",export,79011200
+"Zinc, smelted",import,7901125000
+"Zinc, smelted",export,79012000
+"Zinc, smelted",import,7901200000
+"Zinc, smelted",export,79020000
+"Zinc, smelted",import,7902000000
+Zirconium,import,2615100000
+Zirconium,export,26151000
+Zirconium,import,2825600000
+Zirconium,export,28256000
+Zirconium,import,7202991000
+Zirconium,export,72029910
+Zirconium,import,8109210000
+Zirconium,export,81092100
+Zirconium,import,8109290000
+Zirconium,export,81092900
+Zirconium,import,8109310000
+Zirconium,export,81093100
+Zirconium,import,8109390000
+Zirconium,export,81093900
+Zirconium,import,8109910000
+Zirconium,export,81099100
+Zirconium,import,8109990000
+Zirconium,export,81099900
+Cerium,both,2805300000
+Cerium,both,2805300010
+Cerium,both,2846100000
+Cerium,both,2846100010
+Cerium,both,2846100050
+Cerium,both,2846908090
+Cerium,both,3606900000
+Cerium,both,3606903000
+Cerium,both,8505110070
+Dysprosium,both,2805300000
+Dysprosium,both,2805300050
+Dysprosium,both,2805300090
+Dysprosium,both,2846902040
+Dysprosium,both,2846902060
+Dysprosium,both,2846902084
+Dysprosium,both,2846908075
+Dysprosium,both,2846908090
+Dysprosium,both,8505110070
+Erbium,both,2805300000
+Erbium,both,2805300050
+Erbium,both,2805300090
+Erbium,both,2846902040
+Erbium,both,2846902060
+Erbium,both,2846902084
+Erbium,both,2846908075
+Erbium,both,2846908090
+Europium,both,2805300000
+Europium,both,2805300050
+Europium,both,2805300090
+Europium,both,2846902040
+Europium,both,2846902060
+Europium,both,2846902084
+Europium,both,2846908075
+Europium,both,2846908090
+Gadolinium,both,2805300000
+Gadolinium,both,2805300050
+Gadolinium,both,2805300090
+Gadolinium,both,2846902040
+Gadolinium,both,2846902060
+Gadolinium,both,2846902084
+Gadolinium,both,2846908075
+Gadolinium,both,2846908090
+Gadolinium,both,8505110050
+Gadolinium,both,8505110070
+Holmium,both,2805300000
+Holmium,both,2805300050
+Holmium,both,2805300090
+Holmium,both,2846902040
+Holmium,both,2846902060
+Holmium,both,2846902084
+Holmium,both,2846908075
+Holmium,both,2846908090
+Lanthanum,both,2805300000
+Lanthanum,both,2805300005
+Lanthanum,both,2846902005
+Lanthanum,both,2846902040
+Lanthanum,both,2846902060
+Lanthanum,both,2846902084
+Lanthanum,both,2846908070
+Lanthanum,both,2846908090
+Lanthanum,both,3606900000
+Lanthanum,both,3606903000
+Lanthanum,both,8505110070
+Lutetium,both,2805300000
+Lutetium,both,2805300050
+Lutetium,both,2805300090
+Lutetium,both,2846902040
+Lutetium,both,2846902060
+Lutetium,both,2846902084
+Lutetium,both,2846908075
+Lutetium,both,2846908090
+Neodymium,both,2805300000
+Neodymium,both,2805300020
+Neodymium,both,2846902040
+Neodymium,both,2846902060
+Neodymium,both,2846902084
+Neodymium,both,2846908075
+Neodymium,both,2846908090
+Neodymium,both,3606900000
+Neodymium,both,3606903000
+Neodymium,both,8505110070
+Praseodymium,both,2805300000
+Praseodymium,both,2805300015
+Praseodymium,both,2846902040
+Praseodymium,both,2846902060
+Praseodymium,both,2846902084
+Praseodymium,both,2846908075
+Praseodymium,both,2846908090
+Praseodymium,both,3606900000
+Praseodymium,both,3606903000
+Praseodymium,both,8505110070
+Samarium,both,2805300000
+Samarium,both,2805300050
+Samarium,both,2805300090
+Samarium,both,2846902040
+Samarium,both,2846902060
+Samarium,both,2846902084
+Samarium,both,2846908075
+Samarium,both,2846908090
+Samarium,both,3606900000
+Samarium,both,3606903000
+Samarium,both,8505110050
+Terbium,both,2805300000
+Terbium,both,2805300050
+Terbium,both,2805300090
+Terbium,both,2846902040
+Terbium,both,2846902060
+Terbium,both,2846902084
+Terbium,both,2846908075
+Terbium,both,2846908090
+Terbium,both,8505110070
+Thulium,both,2805300000
+Thulium,both,2805300050
+Thulium,both,2805300090
+Thulium,both,2846902040
+Thulium,both,2846902060
+Thulium,both,2846902084
+Thulium,both,2846908075
+Thulium,both,2846908090
+Ytterbium,both,2805300000
+Ytterbium,both,2805300050
+Ytterbium,both,2805300090
+Ytterbium,both,2846902040
+Ytterbium,both,2846902060
+Ytterbium,both,2846902084
+Ytterbium,both,2846908075
+Ytterbium,both,2846908090
+Yttrium,both,2805300000
+Yttrium,both,2805300050
+Yttrium,both,2805300090
+Yttrium,both,2846902015
+Yttrium,both,2846902040
+Yttrium,both,2846902060
+Yttrium,both,2846902082
+Yttrium,both,2846902084
+Yttrium,both,2846904000
+Yttrium,both,2846908075
+Yttrium,both,2846908090

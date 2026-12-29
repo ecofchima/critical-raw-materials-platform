@@ -1,0 +1,294 @@
+hs2007,description,oecd_groups,materials_oecd,materials_all,network_oecd,network_all
+250410,"Graphite: natural, in powder or in flakes",Natural graphite,Natural graphite,Natural graphite,Natural graphite,Natural graphite
+250490,"Graphite: natural, in other forms, excluding powder or flakes",Natural graphite,Natural graphite,Natural graphite,Natural graphite,Natural graphite
+251010,"Natural calcium phosphates, natural aluminium calcium phosphates and phosphatic chalk: unground",Phosphates,Phosphates,Phosphates,Phosphates,Phosphates
+251020,"Natural calcium phosphates, natural aluminium calcium phosphates and phosphatic chalk: ground",Phosphates,Phosphates,Phosphates,Phosphates,Phosphates
+251110,Barium sulphate (barytes): natural,Barytes,Barytes,Barytes,Barytes,Barytes
+251910,Magnesium carbonate (magnesite): natural,Magnesite,,Magnesium,,Magnesium
+251990,"Magnesia, fused or dead-burned (sintered): whether or not containing small quantities of other oxides added before sintering, other magnesium oxide, whether or not pure, (not natural magnesium carbonate)",Magnesite,,Magnesium,,Magnesium
+252810,"Sodium borates: natural, whether or not calcined",Borates,Borates,Borates,Borates,Borates
+252890,"Borates: natural, and concentrates thereof, n.e.c. in heading no. 2528, excluding borates separated from natural brine: natural boric acid containing not more than 85% of H3Bo3 calculated on the dry weight",Borates,Borates,Borates,Borates,Borates
+252910,Feldspar,Feldspar,Feldspar,Feldspar,Feldspar,Feldspar
+252921,Fluorspar: containing by weight 97% or less of calcium fluoride,Fluorspar,Fluorspar,Fluorspar,Fluorspar,Fluorspar
+252922,Fluorspar: containing by weight more than 97% of calcium fluoride,Fluorspar,Fluorspar,Fluorspar,Fluorspar,Fluorspar
+252930,Leucite: nepheline and nepheline syenite,Fluorspar,Fluorspar,Fluorspar,Fluorspar,Fluorspar
+253020,"Kieserite, epsomite (natural magnesium sulphates)",,,Magnesium,,Magnesium
+260200,"Manganese ores and concentrates, including ferruginous manganese ores and concentrates with a manganese content of 20% or more, calculated on the dry weight",Manganese,Manganese,Manganese,Manganese,Manganese
+260300,Copper ores and concentrates,Copper,Copper,Copper,Copper,Copper
+260400,Nickel ores and concentrates,Nickel,Nickel,Nickel,Nickel,Nickel
+260500,Cobalt ores and concentrates,Cobalt,Cobalt,Cobalt,Cobalt,Cobalt
+260600,Aluminium ores and concentrates,Aluminium,Aluminium,Aluminium,Aluminium,Aluminium
+260700,Lead ores and concentrates,Lead,Lead,Lead,Lead,Lead
+260800,Zinc ores and concentrates,Zinc,Zinc,Zinc,Zinc,Zinc
+260900,Tin ores and concentrates,Tin,Tin,Tin,Tin,Tin
+261000,Chromium ores and concentrates,Chromium,Chromium,Chromium,Chromium,Chromium
+261100,Tungsten ores and concentrates,Tungsten,Tungsten,Tungsten,Tungsten,Tungsten
+261210,Uranium ores and concentrates,,,Uranium,,Uranium
+261310,Molybdenum ores and concentrates: roasted,Molybdenum,Molybdenum,Molybdenum,Molybdenum,Molybdenum
+261390,Molybdenum ores and concentrates: other than roasted,Molybdenum,Molybdenum,Molybdenum,Molybdenum,Molybdenum
+261400,Titanium ores and concentrates,Titanium,Titanium,Titanium,Titanium,Titanium
+261510,Zirconium ores and concentrates,Zirconium,Zirconium,Zirconium,Zirconium,Zirconium
+261590,"Niobium, tantalum, vanadium ores and concentrates",Niobium; Tantalum; Vanadium,Niobium; Tantalum; Vanadium,Niobium; Tantalum; Vanadium,Shared code 261590,Shared code 261590
+261610,Silver ores and concentrates,Silver,Silver,Silver,Silver,Silver
+261690,Precious metal ores and concentrates: (excluding silver),Gold; PMG (Platinum Metal Group),Platinum-group metals,Platinum-group metals,Platinum-group metals,Platinum-group metals
+261710,Antimony ores and concentrates,Antimony,Antimony,Antimony,Antimony,Antimony
+262011,"Slag, ash and residues: (not from the manufacture of iron or steel), containing mainly zinc, hard zinc spelter",Metal waste and scrap; Zinc,Zinc,Zinc,Zinc,Zinc
+262019,"Slag, ash and residues: (not from the manufacture of iron or steel), containing mainly zinc, other than hard zinc spelter",Metal waste and scrap; Zinc,Zinc,Zinc,Zinc,Zinc
+262021,"Slag, ash and residues: (not from the manufacture of iron or steel), containing mainly lead: leaded gasoline sludges and leaded anti-knock compound sludges",Lead; Metal waste and scrap,Lead,Lead,Lead,Lead
+262029,"Slag, ash and residues: (not from the manufacture of iron or steel), containing mainly lead: excluding leaded gasoline sludges and leaded anti-knock compound sludges",Lead; Metal waste and scrap,Lead,Lead,Lead,Lead
+262030,"Slag, ash and residues: (not from the manufacture of iron or steel), containing mainly copper",Copper; Metal waste and scrap,Copper,Copper,Copper,Copper
+262040,"Slag, ash and residues: (not from the manufacture of iron or steel), containing mainly aluminium",Aluminium; Metal waste and scrap,Aluminium,Aluminium,Aluminium,Aluminium
+262060,"Slag, ash and residues: (not from the manufacture of iron or steel), containing arsenic, mercury, thallium or their mixtures, of a kind used for the extraction of arsenic or those metals or for the manufacture of their chemical compounds",Arsenic; Mercury; Metal waste and scrap,Arsenic,Arsenic,Arsenic,Arsenic
+262091,"Slag, ash and residues: (not from the manufacture of iron or steel), containing antimony, beryllium, cadmium, chromium or their mixtures",Antimony; Beryllium; Cadmium; Chromium; Metal waste and scrap,Antimony; Beryllium; Chromium,Antimony; Beryllium; Chromium,Shared code 262091,Shared code 262091
+270112,"Coal: bituminous, whether or not pulverised, but not agglomerated",Coking coal,Coking coal,Coking coal,Coking coal,Coking coal
+280450,Boron: tellurium,Borates; Tellurium,Borates; Tellurium,Borates; Tellurium,Shared code 280450,Shared code 280450
+280461,Silicon: containing by weight not less than 99.99% of silicon,Silicon,Silicon,Silicon,Silicon,Silicon
+280469,Silicon: containing by weight less than 99.99% of silicon,Silicon,Silicon,Silicon,Silicon,Silicon
+280470,Phosphorus,Phosphates,Phosphates,Phosphates,Phosphates,Phosphates
+280480,Arsenic,Arsenic,Arsenic,Arsenic,Arsenic,Arsenic
+280490,Selenium,Selenium,Selenium,Selenium,Selenium,Selenium
+280519,Alkali or alkali-earth metals: other than sodium and calcium,Beryllium; Magnesium; Strontium,Beryllium; Magnesium; Strontium,Beryllium; Magnesium; Strontium,Shared code 280519,Shared code 280519
+280530,"Earth-metals, rare: scandium and yttrium, whether or not intermixed or interalloyed",Rare-earth elements,Rare-earth elements,Rare-earth elements,Rare-earth elements,Rare-earth elements
+280920,Phosphoric acid and polyphosphoric acids,Phosphates,Phosphates,Phosphates,Phosphates,Phosphates
+281000,Oxides of boron: boric acids,Borates,Borates,Borates,Borates,Borates
+281111,Hydrogen fluoride (hydrofluoric acid),,,Fluorspar,,Fluorspar
+281122,Silicon dioxide,Silicon,Silicon,Silicon,Silicon,Silicon
+281610,Hydroxide and peroxide of magnesium,Magnesium,Magnesium,Magnesium,Magnesium,Magnesium
+281640,"Oxides, hydroxides and peroxides, of strontium or barium",Strontium,Strontium,Barytes; Strontium,Strontium,Shared code 281640
+281700,Zinc: oxide and peroxide,Zinc,Zinc,Zinc,Zinc,Zinc
+281810,Aluminium oxide: artificial corundum,Aluminium,Aluminium,Aluminium,Aluminium,Aluminium
+281820,Aluminium oxide: other than artificial corundum,Aluminium,Aluminium,Aluminium,Aluminium,Aluminium
+281830,Aluminium hydroxide,Aluminium,Aluminium,Aluminium,Aluminium,Aluminium
+281910,Chromium trioxide,Chromium,Chromium,Chromium,Chromium,Chromium
+281990,Chromium oxides and hydroxides: excluding chromium trioxide,Chromium,Chromium,Chromium,Chromium,Chromium
+282010,Manganese dioxide,Manganese,Manganese,Manganese,Manganese,Manganese
+282090,Manganese oxides: excluding manganese dioxide,Manganese,Manganese,Manganese,Manganese,Manganese
+282200,Cobalt oxides and hydroxides: commercial cobalt oxides,Cobalt,Cobalt,Cobalt,Cobalt,Cobalt
+282300,Titanium oxides,Titanium,Titanium,Titanium,Titanium,Titanium
+282410,"Lead: lead monoxide (litharge, massicot)",Lead,Lead,Lead,Lead,Lead
+282490,Lead oxides: n.e.c. in heading no. 2824,Lead,Lead,Lead,Lead,Lead
+282520,Lithium oxide and hydroxide,Lithium,Lithium,Lithium,Lithium,Lithium
+282530,Vanadium oxides and hydroxides,Vanadium,Vanadium,Vanadium,Vanadium,Vanadium
+282540,Nickel oxides and hydroxides,Nickel,Nickel,Nickel,Nickel,Nickel
+282550,Copper oxides and hydroxides,Copper,Copper,Copper,Copper,Copper
+282560,Germanium oxides and zirconium dioxide,Germanium; Zirconium,Germanium; Zirconium,Germanium; Zirconium,Shared code 282560,Shared code 282560
+282570,Molybdenum oxides and hydroxides,Molybdenum,Molybdenum,Molybdenum,Molybdenum,Molybdenum
+282580,Antimony oxides,Antimony,Antimony,Antimony,Antimony,Antimony
+282612,Fluorides: of aluminium,Aluminium,Aluminium,Aluminium; Fluorspar,Aluminium,Shared code 282612
+282630,Sodium hexafluoroaluminate (synthetic cryolite),,,Fluorspar,,Fluorspar
+282731,Chlorides: of magnesium,Magnesium,Magnesium,Magnesium,Magnesium,Magnesium
+282732,Chlorides: of aluminium,Aluminium,Aluminium,Aluminium,Aluminium,Aluminium
+282735,Chlorides: of nickel,Nickel,Nickel,Nickel,Nickel,Nickel
+282741,Chloride oxides and chloride hydroxides: of copper,Copper,Copper,Copper,Copper,Copper
+283321,Sulphates: of magnesium,Magnesium,Magnesium,Magnesium,Magnesium,Magnesium
+283322,Sulphates: of aluminium,Aluminium,Aluminium,Aluminium,Aluminium,Aluminium
+283324,Sulphates: of nickel,Nickel,Nickel,Nickel,Nickel,Nickel
+283325,Sulphates: of copper,Copper,Copper,Copper,Copper,Copper
+283327,Sulphates: of barium,,,Barytes,,Barytes
+283330,Alums,Aluminium,Aluminium,Aluminium,Aluminium,Aluminium
+283421,Nitrates: of potassium,,,Potash,,Potash
+283522,Phosphates: of mono- or disodium,Phosphates,Phosphates,Phosphates,Phosphates,Phosphates
+283524,Phosphates: of potassium,Phosphates,Phosphates,Phosphates,Phosphates,Phosphates
+283525,Phosphates: calcium hydrogenorthophosphate (dicalcium phosphate),Phosphates,Phosphates,Phosphates,Phosphates,Phosphates
+283526,Phosphates: of calcium n.e.c. in item no. 2835.25,Phosphates,Phosphates,Phosphates,Phosphates,Phosphates
+283529,"Phosphates: (other than of mono- or disodium, other than of potassium or of calcium hydrogenorthophosphate (dicalcium phosphate) and excluding other phosphates of calcium)",Phosphates,Phosphates,Phosphates,Phosphates,Phosphates
+283531,Polyphosphates: sodium triphosphate (sodium tripolyphosphate),Phosphates,Phosphates,Phosphates,Phosphates,Phosphates
+283539,Polyphosphates: other than sodium triphosphate (sodium tripolyphosphate),Phosphates,Phosphates,Phosphates,Phosphates,Phosphates
+283660,Carbonates: barium carbonate,,,Barytes,,Barytes
+283691,Carbonates: lithium carbonate,Lithium,Lithium,Lithium,Lithium,Lithium
+283692,Carbonates: strontium carbonate,Strontium,Strontium,Strontium,Strontium,Strontium
+283911,Silicates: sodium metasilicates,Silicon,Silicon,Silicon,Silicon,Silicon
+283919,Silicates: of sodium (excluding sodium metasilicates),Silicon,Silicon,Silicon,Silicon,Silicon
+283990,"Silicates: commercial alkali metal silicates, other than of sodium",Silicon,Silicon,Silicon,Silicon,Silicon
+284011,"Borates: disodium tetraborate (refined borax), anhydrous",Borates,Borates,Borates,Borates,Borates
+284019,"Borates: disodium tetraborate (refined borax), other than anhydrous",Borates,Borates,Borates,Borates,Borates
+284020,Borates: n.e.c. in heading no. 2840,Borates,Borates,Borates,Borates,Borates
+284030,Peroxoborates (perborates),Borates,Borates,Borates,Borates,Borates
+284130,Salts: sodium dichromate,,,Chromium,,Chromium
+284150,"Salts: chromates, dichromates, peroxochromates: n.e.c. in heading no. 2841",,,Chromium,,Chromium
+284161,"Salts: of oxometallic or peroxometallic acids, manganites, manganates and permanganates, potassium permanganate",Manganese,Manganese,Manganese,Manganese,Manganese
+284169,"Salts: of oxometallic or peroxometallic acids, manganites, manganates and permanganates, other than potassium permanganate",Manganese,Manganese,Manganese,Manganese,Manganese
+284170,Salts: molybdates,Molybdenum,Molybdenum,Molybdenum,Molybdenum,Molybdenum
+284180,Salts: tungstates (wolframates),Tungsten,Tungsten,Tungsten,Tungsten,Tungsten
+284210,"Salts: double or complex silicates, including aluminosilicates, whether or not chemically defined",Silicon,Silicon,Silicon,Silicon,Silicon
+284310,Colloidal precious metals: whether or not chemically defined,Gold; PMG (Platinum Metal Group); Silver,Platinum-group metals; Silver,Platinum-group metals; Silver,Shared code 284310,Shared code 284310
+284321,Silver compounds: silver nitrates,Silver,Silver,Silver,Silver,Silver
+284329,Silver compounds: excluding silver nitrates,Silver,Silver,Silver,Silver,Silver
+284390,"Inorganic or organic compounds: of precious metals (excluding gold and silver), whether or not chemically defined, amalgams of precious metals",PMG (Platinum Metal Group),Platinum-group metals,Platinum-group metals,Platinum-group metals,Platinum-group metals
+284410,"Uranium: natural uranium and its compounds, alloys, dispersions (including cermets), ceramic products and mixtures containing natural uranium or natural uranium compounds",,,Uranium,,Uranium
+284420,"Uranium: enriched in U235, plutonium, their compounds, alloys dispersions (including cermets), ceramic products and mixtures containing uranium enriched in U235, plutonium or compounds of these products",,,Uranium,,Uranium
+284430,"Uranium: depleted in U235, thorium, their compounds, alloys, dispersions (including cermets), ceramic products and mixtures containing uranium depleted in U235, thorium: compounds of these products",,,Uranium,,"Uranium, kept apart"
+284610,Cerium compounds,Rare-earth elements,Rare-earth elements,Rare-earth elements,Rare-earth elements,Rare-earth elements
+284690,"Compounds, inorganic or organic (excluding cerium), of rare-earth metals, of yttrium, scandium or of mixtures of these metals",Rare-earth elements,Rare-earth elements,Rare-earth elements,Rare-earth elements,Rare-earth elements
+284920,"Carbides: of silicon, whether or not chemically defined",Silicon,Silicon,Silicon,Silicon,Silicon
+310310,"Fertilizers, mineral or chemical: phosphatic, superphosphates",,,Phosphates,,"Phosphates, kept apart"
+310420,"Fertilizers, mineral or chemical: potassic, potassium chloride",Potash,Potash,Potash,Potash,Potash
+310430,"Fertilizers, mineral or chemical: potassic, potassium sulphate",Potash,Potash,Potash,Potash,Potash
+310490,"Fertilizers, mineral or chemical: potassic, n.e.c. in heading no. 3104",Potash,Potash,Potash,Potash,Potash
+310530,"Fertilizers, mineral or chemical: diammonium hydrogenorthophosphate (diammonium phosphate)",,,Phosphates,,"Phosphates, kept apart"
+310540,"Fertilizers, mineral or chemical: ammonium dihydrogenorthophosphate (monoammonium phosphate) and mixtures thereof with diammonium hydrogenorthophosphate (diammonium phosphate)",,,Phosphates,,"Phosphates, kept apart"
+320611,"Colouring matter: pigments and preparations based on titanium dioxide, containing 80% or more by weight of titanium dioxide calculated on the dry matter",,,Titanium,,"Titanium, kept apart"
+320619,"Colouring matter: pigments and preparations based on titanium dioxide, containing less than 80% by weight of titanium dioxide calculated on the dry weight",,,Titanium,,"Titanium, kept apart"
+380110,Graphite: artificial,,,Natural graphite,,"Natural graphite, kept apart"
+380120,Graphite: colloidal or semi-colloidal,,,Natural graphite,,"Natural graphite, kept apart"
+380190,"Graphite or other carbon based preparations: in the form of pastes, blocks, plates or other semi-manufactures",,,Natural graphite,,"Natural graphite, kept apart"
+710610,Metals: silver powder,Silver,Silver,Silver,Silver,Silver
+710691,"Metals: silver, unwrought, (but not powder)",Silver,Silver,Silver,Silver,Silver
+710692,"Metals: silver, semi-manufactured",Silver,Silver,Silver,Silver,Silver
+710700,Base metals clad with silver: not further worked than semi-manufactured,Silver,Silver,Silver,Silver,Silver
+711011,"Metals: platinum, unwrought or in powder form",PMG (Platinum Metal Group),Platinum-group metals,Platinum-group metals,Platinum-group metals,Platinum-group metals
+711019,"Metals: platinum, semi-manufactured",PMG (Platinum Metal Group),Platinum-group metals,Platinum-group metals,Platinum-group metals,Platinum-group metals
+711021,"Metals: palladium, unwrought or in powder form",PMG (Platinum Metal Group),Platinum-group metals,Platinum-group metals,Platinum-group metals,Platinum-group metals
+711029,"Metals: palladium, semi-manufactured",PMG (Platinum Metal Group),Platinum-group metals,Platinum-group metals,Platinum-group metals,Platinum-group metals
+711031,"Metals: rhodium, unwrought or in powder form",PMG (Platinum Metal Group),Platinum-group metals,Platinum-group metals,Platinum-group metals,Platinum-group metals
+711039,"Metals: rhodium, semi-manufactured",PMG (Platinum Metal Group),Platinum-group metals,Platinum-group metals,Platinum-group metals,Platinum-group metals
+711041,"Metals: iridium, osmium, ruthenium, unwrought or in powder form",PMG (Platinum Metal Group),Platinum-group metals,Platinum-group metals,Platinum-group metals,Platinum-group metals
+711049,"Metals: iridium, osmium, ruthenium, semi-manufactured",PMG (Platinum Metal Group),Platinum-group metals,Platinum-group metals,Platinum-group metals,Platinum-group metals
+711100,"Base metals, silver or gold, clad with platinum: not further worked than semi-manufactured",PMG (Platinum Metal Group),Platinum-group metals,Platinum-group metals,Platinum-group metals,Platinum-group metals
+711230,Waste and scrap of precious metal or of metal clad with precious metal: ash containing precious metal or precious metal compounds,Gold; Metal waste and scrap; PMG (Platinum Metal Group); Silver,Platinum-group metals; Silver,Platinum-group metals; Silver,Shared code 711230,Shared code 711230
+711292,"Waste and scrap of precious metals: of platinum, including metal clad with platinum but excluding sweepings containing other precious metals",Metal waste and scrap; PMG (Platinum Metal Group),Platinum-group metals,Platinum-group metals,Platinum-group metals,Platinum-group metals
+711299,"Waste and scrap of precious metals: waste and scrap of precious metals including metal clad with precious metals, other than that of gold and platinum and excluding ash which contains precious metal or precious metal compounds",Metal waste and scrap; PMG (Platinum Metal Group); Silver,Platinum-group metals; Silver,Platinum-group metals; Silver,Shared code 711299,Shared code 711299
+720211,"Ferro-alloys: ferro-manganese, containing by weight more than 2% of carbon",Iron and steel,,Manganese,,Manganese
+720219,"Ferro-alloys: ferro-manganese, containing by weight 2% or less of carbon",Iron and steel,,Manganese,,Manganese
+720221,"Ferro-alloys: ferro-silicon, containing by weight more than 55% of silicon",Iron and steel,,Silicon,,Silicon
+720229,"Ferro-alloys: ferro-silicon, containing by weight 55% or less of silicon",Iron and steel,,Silicon,,Silicon
+720230,Ferro-alloys: ferro-silico-manganese,Iron and steel,,Manganese,,Manganese
+720241,"Ferro-alloys: ferro-chromium, containing by weight more than 4% of carbon",Iron and steel,,Chromium,,Chromium
+720249,"Ferro-alloys: ferro-chromium, containing by weight 4% or less of carbon",Iron and steel,,Chromium,,Chromium
+720250,Ferro-alloys: ferro-silico-chromium,Iron and steel,,Chromium,,Chromium
+720260,Ferro-alloys: ferro-nickel,Iron and steel,,Nickel,,Nickel
+720270,Ferro-alloys: ferro-molybdenum,Iron and steel,,Molybdenum,,Molybdenum
+720280,Ferro-alloys: ferro-tungsten and ferro-silico-tungsten,Iron and steel,,Tungsten,,Tungsten
+720291,Ferro-alloys: ferro-titanium and ferro-silico-titanium,Iron and steel,,Titanium,,Titanium
+720292,Ferro-alloys: ferro-vanadium,Iron and steel,,Vanadium,,Vanadium
+720293,Ferro-alloys: ferro-niobium,Iron and steel,,Niobium,,Niobium
+740100,Copper mattes: cement copper (precipitated copper),Copper,Copper,Copper,Copper,Copper
+740200,"Copper: unrefined, copper anodes for electrolytic refining",Copper,Copper,Copper,Copper,Copper
+740311,"Copper: refined, unwrought, cathodes and sections of cathodes",Copper,Copper,Copper,Copper,Copper
+740312,"Copper: refined, unwrought, wire-bars",Copper,Copper,Copper,Copper,Copper
+740313,"Copper: refined, unwrought, billets",Copper,Copper,Copper,Copper,Copper
+740319,"Copper: refined, unwrought, n.e.c. in item no. 7403.1",Copper,Copper,Copper,Copper,Copper
+740321,Copper: copper-zinc base alloys (brass) unwrought,Copper,Copper,Copper,Copper,Copper
+740322,Copper: copper-tin base alloys (bronze) unwrought,Copper,Copper,Copper,Copper,Copper
+740329,Copper: copper alloys n.e.c. in heading no. 7403 (other than master alloys of heading no. 7405),Copper,Copper,Copper,Copper,Copper
+740400,Copper: waste and scrap,Copper; Metal waste and scrap,Copper,Copper,Copper,Copper
+740500,Copper: master alloys of copper,Copper,Copper,Copper,Copper,Copper
+740610,Copper: powders of non-lamellar structure,Copper,Copper,Copper,Copper,Copper
+740620,"Copper: powders of lamellar structure, flakes",Copper,Copper,Copper,Copper,Copper
+740710,"Copper: bars, rods and profiles, of refined copper",Copper,Copper,Copper,Copper,Copper
+740721,"Copper: bars, rods and profiles, of copper-zinc base alloys (brass)",Copper,Copper,Copper,Copper,Copper
+740729,"Copper: bars, rods and profiles, of copper alloys (other than copper-zinc base alloys)",Copper,Copper,Copper,Copper,Copper
+740811,"Copper: wire, of refined copper, of which the maximum cross-sectional dimension exceeds 6mm",Copper,Copper,Copper,Copper,Copper
+740819,"Copper: wire, of refined copper, of which the maximum cross-sectional dimension is 6mm or less",Copper,Copper,Copper,Copper,Copper
+740821,"Copper: wire, of copper-zinc base alloys (brass)",Copper,Copper,Copper,Copper,Copper
+740822,"Copper: wire, of copper-nickel base alloys (cupro-nickel) or copper-nickel-zinc base alloys (nickel silver)",Copper,Copper,Copper,Copper,Copper
+740829,"Copper: wire, of copper alloys (other than copper-zinc base alloys, copper-nickel base alloys or copper-nickel-zinc base alloys)",Copper,Copper,Copper,Copper,Copper
+740911,"Copper: strip, of a thickness exceeding 0.15mm, of refined copper, in coils",Copper,Copper,Copper,Copper,Copper
+740919,"Copper: plates and sheets, of a thickness exceeding 0.15mm, of refined copper, not in coils",Copper,Copper,Copper,Copper,Copper
+740921,"Copper: strip, of a thickness exceeding 0.15mm, of copper-zinc base alloys (brass), in coils",Copper,Copper,Copper,Copper,Copper
+740929,"Copper: plates and sheets, of a thickness exceeding 0.15mm, of copper-zinc base alloys (brass), not in coils",Copper,Copper,Copper,Copper,Copper
+740931,"Copper: strip, of a thickness exceeding 0.15mm, of copper-tin base alloys (bronze), in coils",Copper,Copper,Copper,Copper,Copper
+740939,"Copper: plates and sheets, of a thickness exceeding 0.15mm, of copper-tin base alloys, not in coils",Copper,Copper,Copper,Copper,Copper
+740940,"Copper: plates, sheets and strip, of a thickness exceeding 0.15mm, of copper-nickel base alloys (cupro-nickel) or copper-nickel-zinc base alloys (nickel silver)",Copper,Copper,Copper,Copper,Copper
+740990,"Copper: plates, sheets and strip, of a thickness exceeding 0.15mm, of copper alloys (other than copper-zinc base alloys, copper-tin base alloys, copper-nickel base alloys or copper-nickel-zinc base alloys)",Copper,Copper,Copper,Copper,Copper
+741011,"Copper: foil, not backed, of a thickness not exceeding 0.15mm, of refined copper",Copper,Copper,Copper,Copper,Copper
+741012,"Copper: foil, not backed, of a thickness not exceeding 0.15mm, of copper alloys",Copper,Copper,Copper,Copper,Copper
+741021,"Copper: foil, backed with paper, paperboard, plastics or similar backing material, of a thickness (excluding any backing) not exceeding 0.15mm, of refined copper",Copper,Copper,Copper,Copper,Copper
+741022,"Copper: foil, backed with paper, paperboard, plastics or similar backing material, of a thickness (excluding any backing) not exceeding 0.15mm, of copper alloys",Copper,Copper,Copper,Copper,Copper
+750110,Nickel: nickel mattes,Nickel,Nickel,Nickel,Nickel,Nickel
+750120,Nickel: oxide sinters and other intermediate products of nickel metallurgy,Nickel,Nickel,Nickel,Nickel,Nickel
+750210,"Nickel: unwrought, not alloyed",Nickel,Nickel,Nickel,Nickel,Nickel
+750220,"Nickel: unwrought, alloys",Nickel,Nickel,Nickel,Nickel,Nickel
+750300,Nickel: waste and scrap,Metal waste and scrap; Nickel,Nickel,Nickel,Nickel,Nickel
+750400,Nickel: powders and flakes,Nickel,Nickel,Nickel,Nickel,Nickel
+750511,"Nickel: bars, rods and profiles, not alloyed",Nickel,Nickel,Nickel,Nickel,Nickel
+750512,"Nickel: bars, rods and profiles, of nickel alloys",Nickel,Nickel,Nickel,Nickel,Nickel
+750521,"Nickel: wire, not alloyed",Nickel,Nickel,Nickel,Nickel,Nickel
+750522,"Nickel: wire, of nickel alloys",Nickel,Nickel,Nickel,Nickel,Nickel
+750610,"Nickel: plates, sheets, strip and foil, not alloyed",Nickel,Nickel,Nickel,Nickel,Nickel
+750620,"Nickel: plates, sheets, strip and foil, of nickel alloys",Nickel,Nickel,Nickel,Nickel,Nickel
+760110,"Aluminium: unwrought, (not alloyed)",Aluminium,Aluminium,Aluminium,Aluminium,Aluminium
+760120,"Aluminium: unwrought, alloys",Aluminium,Aluminium,Aluminium,Aluminium,Aluminium
+760200,Aluminium: waste and scrap,Aluminium; Metal waste and scrap,Aluminium,Aluminium,Aluminium,Aluminium
+760310,Aluminium: powders of non-lamellar structure,Aluminium,Aluminium,Aluminium,Aluminium,Aluminium
+760320,"Aluminium: powders of lamellar structure, flakes",Aluminium,Aluminium,Aluminium,Aluminium,Aluminium
+760410,"Aluminium: (not alloyed), bars, rods and profiles",Aluminium,Aluminium,Aluminium,Aluminium,Aluminium
+760421,"Aluminium: alloys, hollow profiles",Aluminium,Aluminium,Aluminium,Aluminium,Aluminium
+760429,"Aluminium: alloys, bars, rods and profiles, other than hollow",Aluminium,Aluminium,Aluminium,Aluminium,Aluminium
+760511,"Aluminium: (not alloyed), wire, maximum cross-sectional dimension exceeds 7mm",Aluminium,Aluminium,Aluminium,Aluminium,Aluminium
+760519,"Aluminium: (not alloyed), wire, maximum cross-sectional dimension is 7mm or less",Aluminium,Aluminium,Aluminium,Aluminium,Aluminium
+760521,"Aluminium: alloys, wire, maximum cross-sectional dimension exceeding 7mm",Aluminium,Aluminium,Aluminium,Aluminium,Aluminium
+760529,"Aluminium: alloys, wire, maximum cross-sectional dimension is 7mm or less",Aluminium,Aluminium,Aluminium,Aluminium,Aluminium
+760611,"Aluminium: plates, sheets and strip, thickness exceeding 0.2mm, (not alloyed), rectangular (including square)",Aluminium,Aluminium,Aluminium,Aluminium,Aluminium
+760612,"Aluminium: plates, sheets and strip, thickness exceeding 0.2mm, alloys, rectangular (including square)",Aluminium,Aluminium,Aluminium,Aluminium,Aluminium
+760691,"Aluminium: plates, sheets and strip, thickness exceeding 0.2mm, not alloyed, (not rectangular or square)",Aluminium,Aluminium,Aluminium,Aluminium,Aluminium
+760692,"Aluminium: plates, sheets and strip, thickness exceeding 0.2mm, alloys, (not rectangular or square)",Aluminium,Aluminium,Aluminium,Aluminium,Aluminium
+760711,"Aluminium: foil, (not backed), rolled (but not further worked), of a thickness not exceeding 0.2mm",Aluminium,Aluminium,Aluminium,Aluminium,Aluminium
+760719,"Aluminium: foil, (not backed), of a thickness not exceeding 0.2mm, not rolled",Aluminium,Aluminium,Aluminium,Aluminium,Aluminium
+760720,"Aluminium: foil, backed with paper, paperboard, plastics or similar backing materials, of a thickness (excluding any backing) not exceeding 0.2mm",Aluminium,Aluminium,Aluminium,Aluminium,Aluminium
+780110,"Lead: unwrought, refined",Lead,Lead,Lead,Lead,Lead
+780191,"Lead: unwrought, unrefined, containing by weight antimony as the principal other element",Lead,Lead,Lead,Lead,Lead
+780199,"Lead: unwrought, unrefined, not containing by weight antimony as the principal other element",Lead,Lead,Lead,Lead,Lead
+780200,Lead: waste and scrap,Lead; Metal waste and scrap,Lead,Lead,Lead,Lead
+780411,"Lead: sheets, strip and foil, of a thickness (excluding any backing) not exceeding 0.2mm",Lead,Lead,Lead,Lead,Lead
+780419,"Lead: plates, sheets, strip and foil, of a thickness (excluding any backing) exceeding 0.2mm",Lead,Lead,Lead,Lead,Lead
+780420,Lead: powders and flakes,Lead,Lead,Lead,Lead,Lead
+780600,Lead: articles n.e.c. in chapter 78,Lead,Lead,Lead,Lead,Lead
+790111,"Zinc: unwrought, (not alloyed), containing by weight 99.99% or more of zinc",Zinc,Zinc,Zinc,Zinc,Zinc
+790112,"Zinc: unwrought, (not alloyed), containing by weight less than 99.99% of zinc",Zinc,Zinc,Zinc,Zinc,Zinc
+790120,"Zinc: unwrought, alloys",Zinc,Zinc,Zinc,Zinc,Zinc
+790200,Zinc: waste and scrap,Metal waste and scrap; Zinc,Zinc,Zinc,Zinc,Zinc
+790310,Zinc dust,Zinc,Zinc,Zinc,Zinc,Zinc
+790390,Zinc: powders and flakes,Zinc,Zinc,Zinc,Zinc,Zinc
+790400,"Zinc: bars, rods, profiles and wire",Zinc,Zinc,Zinc,Zinc,Zinc
+790500,"Zinc: plates, sheets, strip and foil",Zinc,Zinc,Zinc,Zinc,Zinc
+790700,Zinc: articles n.e.c. in chapter 79,Zinc,Zinc,Zinc,Zinc,Zinc
+800110,"Tin: unwrought, not alloyed",Tin,Tin,Tin,Tin,Tin
+800120,"Tin: unwrought, alloys",Tin,Tin,Tin,Tin,Tin
+800200,Tin: waste and scrap,Metal waste and scrap; Tin,Tin,Tin,Tin,Tin
+800300,"Tin: bars, rods, profiles and wire",Tin,Tin,Tin,Tin,Tin
+800700,Tin: articles n.e.c. in chapter 80,Tin,Tin,Tin,Tin,Tin
+810110,"Tungsten (wolfram): articles thereof, including waste and scrap, powders",Tungsten,Tungsten,Tungsten,Tungsten,Tungsten
+810194,"Tungsten (wolfram): unwrought, including bars and rods obtained simply by sintering",Tungsten,Tungsten,Tungsten,Tungsten,Tungsten
+810196,Tungsten (wolfram): wire,Tungsten,Tungsten,Tungsten,Tungsten,Tungsten
+810197,Tungsten (wolfram): waste and scrap,Metal waste and scrap; Tungsten,Tungsten,Tungsten,Tungsten,Tungsten
+810199,Tungsten (wolfram): articles n.e.c. in heading no. 8101,Tungsten,Tungsten,Tungsten,Tungsten,Tungsten
+810210,"Molybdenum: articles thereof, including waste and scrap, powders",Molybdenum,Molybdenum,Molybdenum,Molybdenum,Molybdenum
+810294,"Molybdenum: unwrought, including bars and rods obtained simply by sintering",Molybdenum,Molybdenum,Molybdenum,Molybdenum,Molybdenum
+810295,"Molybdenum: bars and rods, other than those obtained simply by sintering, profiles, plates, sheets, strip and foil",Molybdenum,Molybdenum,Molybdenum,Molybdenum,Molybdenum
+810296,Molybdenum: wire,Molybdenum,Molybdenum,Molybdenum,Molybdenum,Molybdenum
+810297,Molybdenum: waste and scrap,Metal waste and scrap; Molybdenum,Molybdenum,Molybdenum,Molybdenum,Molybdenum
+810299,Molybdenum: articles n.e.c. in heading no. 8102,Molybdenum,Molybdenum,Molybdenum,Molybdenum,Molybdenum
+810320,"Tantalum: unwrought, including bars and rods obtained simply by sintering, powders",Tantalum,Tantalum,Tantalum,Tantalum,Tantalum
+810330,Tantalum: waste and scrap,Metal waste and scrap; Tantalum,Tantalum,Tantalum,Tantalum,Tantalum
+810390,Tantalum: articles n.e.c. in heading no. 8103,Tantalum,Tantalum,Tantalum,Tantalum,Tantalum
+810411,"Magnesium: unwrought, containing at least 99.8% by weight of magnesium",Magnesium,Magnesium,Magnesium,Magnesium,Magnesium
+810419,"Magnesium: unwrought, containing less than 99.8% by weight of magnesium",Magnesium,Magnesium,Magnesium,Magnesium,Magnesium
+810420,Magnesium: waste and scrap,Magnesium; Metal waste and scrap,Magnesium,Magnesium,Magnesium,Magnesium
+810430,"Magnesium: raspings, turnings and granules, graded according to size, powders",Magnesium,Magnesium,Magnesium,Magnesium,Magnesium
+810490,Magnesium: articles n.e.c. in heading no. 8104,Magnesium,Magnesium,Magnesium,Magnesium,Magnesium
+810520,"Cobalt: mattes and other intermediate products of cobalt metallurgy, unwrought cobalt, powders",Cobalt,Cobalt,Cobalt,Cobalt,Cobalt
+810530,Cobalt: waste and scrap,Cobalt; Metal waste and scrap,Cobalt,Cobalt,Cobalt,Cobalt
+810590,Cobalt: articles n.e.c. in heading no. 8105,Cobalt,Cobalt,Cobalt,Cobalt,Cobalt
+810600,"Bismuth: articles thereof, including waste and scrap",Bismuth,Bismuth,Bismuth,Bismuth,Bismuth
+810820,"Titanium: unwrought, powders",Titanium,Titanium,Titanium,Titanium,Titanium
+810830,Titanium: waste and scrap,Metal waste and scrap; Titanium,Titanium,Titanium,Titanium,Titanium
+810890,"Titanium: other than unwrought, n.e.c. in heading no. 8108",Titanium,Titanium,Titanium,Titanium,Titanium
+810920,"Zirconium: unwrought, powders",Zirconium,Zirconium,Zirconium,Zirconium,Zirconium
+810930,Zirconium: waste and scrap,Metal waste and scrap; Zirconium,Zirconium,Zirconium,Zirconium,Zirconium
+810990,"Zirconium: other than unwrought, n.e.c. in heading no. 8109",Zirconium,Zirconium,Zirconium,Zirconium,Zirconium
+811010,"Antimony and articles thereof: unwrought antimony, powders",Antimony,Antimony,Antimony,Antimony,Antimony
+811020,Antimony: waste and scrap,Antimony; Metal waste and scrap,Antimony,Antimony,Antimony,Antimony
+811090,"Antimony and articles thereof: wrought, other than waste and scrap",Antimony,Antimony,Antimony,Antimony,Antimony
+811100,"Manganese: articles thereof, including waste and scrap",Manganese; Metal waste and scrap,Manganese,Manganese,Manganese,Manganese
+811212,"Beryllium and articles thereof: unwrought beryllium, powders",Beryllium,Beryllium,Beryllium,Beryllium,Beryllium
+811213,Beryllium: waste and scrap,Beryllium; Metal waste and scrap,Beryllium,Beryllium,Beryllium,Beryllium
+811219,Beryllium and articles thereof: wrought other than waste and scrap,Beryllium,Beryllium,Beryllium,Beryllium,Beryllium
+811221,"Chromium and articles thereof: unwrought chromium, powders",Chromium,Chromium,Chromium,Chromium,Chromium
+811222,Chromium: waste and scrap,Chromium; Metal waste and scrap,Chromium,Chromium,Chromium,Chromium
+811229,Chromium and articles thereof: wrought other than waste and scrap,Chromium,Chromium,Chromium,Chromium,Chromium
+811251,"Thallium and articles thereof: unwrought thallium, powders",,,Thallium,,Thallium
+811252,Thallium: waste and scrap,,,Thallium,,Thallium
+811259,"Thallium and articles thereof: other than unwrought thallium, powders or waste and scrap",,,Thallium,,Thallium
+811292,"Gallium, germanium, hafnium, indium, niobium (columbium), rhenium and vanadium: articles thereof, unwrought, including waste and scrap, powders",Gallium; Germanium; Indium; Metal waste and scrap; Niobium; Rhenium; Vanadium,Gallium; Germanium; Indium; Niobium; Rhenium; Vanadium,Gallium; Germanium; Hafnium; Indium; Niobium; Rhenium; Vanadium,Shared code 811292,Shared code 811292
+811299,"Gallium, germanium, hafnium, indium, niobium (columbium), rhenium and vanadium: articles thereof, other than unwrought including waste and scrap and powders",Gallium; Germanium; Indium; Niobium; Rhenium; Vanadium,Gallium; Germanium; Indium; Niobium; Rhenium; Vanadium,Gallium; Germanium; Hafnium; Indium; Niobium; Rhenium; Vanadium,Shared code 811299,Shared code 811299

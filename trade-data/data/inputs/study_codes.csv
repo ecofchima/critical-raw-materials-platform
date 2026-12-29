@@ -1,0 +1,4 @@
+hs2007,description,assigned_to,stage,layer,reason,caution
+380110,Artificial graphite,Graphite,Processed,Added by this study,"Artificial graphite replaces natural graphite in battery anodes, so natural graphite alone would miss part of the supply.",Does not separate battery material from other artificial graphite. Also in the main dataset through USGS and kept apart from main results there.
+850511,Permanent magnets of metal,Rare earths,Component,Added by this study,Rare earth magnets are inside this code. It is the closest 6-digit code to that stage.,"Mixes rare earth, alnico and other metal magnets. Use 2007 to 2023 for main results."
+853400,Printed circuits,Copper,Component,Added by this study,Printed circuits are made with copper foil and are the step before electronics.,Names no critical material. Use 2007 to 2023 for main results.

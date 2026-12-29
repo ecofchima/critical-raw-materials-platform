@@ -1,0 +1,48 @@
+material,usgs_2025,eu_2024,japan_2026,korea_38,korea_51,cmi_2025,previous_r_usgs,previous_r_eu
+Aluminium,x,x,,x,x,x,x,x
+Antimony,x,x,x,x,x,x,x,x
+Arsenic,x,x,,,,,x,x
+Barytes,x,x,x,,,,x,x
+Beryllium,x,x,x,,,x,x,x
+Bismuth,x,x,x,x,x,x,x,x
+Borates,x,x,x,,,,,x
+Caesium,x,,x,,,,,
+Chromium,x,,x,x,x,,x,
+Cobalt,x,x,x,x,x,x,x,x
+Coking coal,x,x,,,,,,x
+Copper,x,x,,x,x,x,x,x
+Feldspar,,x,,,,,,x
+Fluorspar,x,x,x,,x,,x,x
+Gallium,x,x,x,x,x,x,x,x
+Germanium,x,x,x,,x,x,x,x
+Hafnium,x,x,x,,,,,
+Helium,,x,,,,,,
+Indium,x,,x,x,x,x,x,
+Lead,x,,,x,x,,x,
+Lithium,x,x,x,x,x,x,x,x
+Magnesium,x,x,x,x,x,x,x,x
+Manganese,x,x,x,x,x,x,x,x
+Molybdenum,,,x,x,x,,,
+Natural graphite,x,x,x,x,x,x,x,x
+Nickel,x,x,x,x,x,x,x,x
+Niobium,x,x,x,x,x,x,x,x
+Phosphates,x,x,x,,x,,x,
+Platinum-group metals,x,x,x,x,x,x,x,x
+Potash,x,,,,,,x,
+Rare-earth elements,x,x,x,x,x,x,x,x
+Rhenium,x,,x,,,,x,
+Rubidium,x,,x,,,,,
+Selenium,,,x,x,x,,,
+Silicon,x,x,x,x,x,x,x,x
+Silver,x,,,,,,x,
+Strontium,,x,x,x,x,,,x
+Tantalum,x,x,x,x,x,x,x,x
+Tellurium,x,,x,,,,x,x
+Thallium,,,x,,,,,
+Tin,x,,,x,x,,x,
+Titanium,x,x,x,x,x,x,x,x
+Tungsten,x,x,x,x,x,x,x,x
+Uranium,x,,x,,,x,,
+Vanadium,x,x,x,x,x,x,x,x
+Zinc,x,,,x,x,,x,
+Zirconium,x,,x,x,x,,x,

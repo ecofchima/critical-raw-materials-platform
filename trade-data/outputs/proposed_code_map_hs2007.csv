@@ -1,0 +1,406 @@
+material,hs2007,description,status,in_oecd,in_usgs_mcs2026,in_usgs_ofr2025_1047,n_materials_sharing,shared_with,usgs_2025,eu_2024,japan_2026,korea_38,korea_51,cmi_2025
+Aluminium,260600,Aluminium ores and concentrates,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,,x,x,x
+Aluminium,262040,"Slag, ash and residues: (not from the manufacture of iron or steel), containing mainly aluminium",Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Aluminium,281810,Aluminium oxide: artificial corundum,Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Aluminium,281820,Aluminium oxide: other than artificial corundum,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,,x,x,x
+Aluminium,281830,Aluminium hydroxide,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,,x,x,x
+Aluminium,282612,Fluorides: of aluminium,Keep (OECD only),OECD Annex 2,,,2,Fluorspar,x,x,,x,x,x
+Aluminium,282732,Chlorides: of aluminium,Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Aluminium,283322,Sulphates: of aluminium,Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Aluminium,283330,Alums,Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Aluminium,760110,"Aluminium: unwrought, (not alloyed)",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,,x,x,x
+Aluminium,760120,"Aluminium: unwrought, alloys",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,,x,x,x
+Aluminium,760200,Aluminium: waste and scrap,Confirmed,OECD Annex 2,USGS MCS 2026,,1,,x,x,,x,x,x
+Aluminium,760310,Aluminium: powders of non-lamellar structure,Confirmed,OECD Annex 2,,USGS OFR 2025-1047,1,,x,x,,x,x,x
+Aluminium,760320,"Aluminium: powders of lamellar structure, flakes",Confirmed,OECD Annex 2,,USGS OFR 2025-1047,1,,x,x,,x,x,x
+Aluminium,760410,"Aluminium: (not alloyed), bars, rods and profiles",Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Aluminium,760421,"Aluminium: alloys, hollow profiles",Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Aluminium,760429,"Aluminium: alloys, bars, rods and profiles, other than hollow",Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Aluminium,760511,"Aluminium: (not alloyed), wire, maximum cross-sectional dimension exceeds 7mm",Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Aluminium,760519,"Aluminium: (not alloyed), wire, maximum cross-sectional dimension is 7mm or less",Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Aluminium,760521,"Aluminium: alloys, wire, maximum cross-sectional dimension exceeding 7mm",Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Aluminium,760529,"Aluminium: alloys, wire, maximum cross-sectional dimension is 7mm or less",Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Aluminium,760611,"Aluminium: plates, sheets and strip, thickness exceeding 0.2mm, (not alloyed), rectangular (including square)",Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Aluminium,760612,"Aluminium: plates, sheets and strip, thickness exceeding 0.2mm, alloys, rectangular (including square)",Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Aluminium,760691,"Aluminium: plates, sheets and strip, thickness exceeding 0.2mm, not alloyed, (not rectangular or square)",Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Aluminium,760692,"Aluminium: plates, sheets and strip, thickness exceeding 0.2mm, alloys, (not rectangular or square)",Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Aluminium,760711,"Aluminium: foil, (not backed), rolled (but not further worked), of a thickness not exceeding 0.2mm",Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Aluminium,760719,"Aluminium: foil, (not backed), of a thickness not exceeding 0.2mm, not rolled",Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Aluminium,760720,"Aluminium: foil, backed with paper, paperboard, plastics or similar backing materials, of a thickness (excluding any backing) not exceeding 0.2mm",Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Antimony,261710,Antimony ores and concentrates,Confirmed,OECD Annex 2,USGS MCS 2026,,1,,x,x,x,x,x,x
+Antimony,262091,"Slag, ash and residues: (not from the manufacture of iron or steel), containing antimony, beryllium, cadmium, chromium or their mixtures",Keep (OECD only),OECD Annex 2,,,3,Beryllium; Chromium,x,x,x,x,x,x
+Antimony,282580,Antimony oxides,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Antimony,811010,"Antimony and articles thereof: unwrought antimony, powders",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Antimony,811020,Antimony: waste and scrap,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Antimony,811090,"Antimony and articles thereof: wrought, other than waste and scrap",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Arsenic,262060,"Slag, ash and residues: (not from the manufacture of iron or steel), containing arsenic, mercury, thallium or their mixtures, of a kind used for the extraction of arsenic or those metals or for the manufacture of their chemical compounds",Keep (OECD only),OECD Annex 2,,,1,,x,x,,,,
+Arsenic,280480,Arsenic,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,,,,
+Arsenic,281119,Inorganic acids: other than hydrogen fluoride,"Residual, do not use",,USGS MCS 2026,USGS OFR 2025-1047,0,,x,x,,,,
+Arsenic,281129,"Inorganic oxygen compounds: of non-metals, n.e.c. in item no. 2811.2","Residual, do not use",,USGS MCS 2026,USGS OFR 2025-1047,0,,x,x,,,,
+Arsenic,281210,Chlorides and chloride oxides,"Residual, do not use",,USGS MCS 2026,,0,,x,x,,,,
+Arsenic,281390,"Sulphides of non-metals, (excluding carbon): commercial phosphorus trisulphide","Residual, do not use",,USGS MCS 2026,,0,,x,x,,,,
+Arsenic,285300,"Inorganic compounds n.e.c. (including distilled or conductivity water and water of similar purity): liquid air (rare gases removed or not): compressed air: amalgams, other than precious metal amalgams","Residual, do not use",,,USGS OFR 2025-1047,0,,x,x,,,,
+Arsenic,381800,"Chemical elements: doped for use in electronics, in the form of discs, wafers or similar forms: chemical compounds doped for use in electronics","Residual, do not use",,,USGS OFR 2025-1047,0,,x,x,,,,
+Barytes,251110,Barium sulphate (barytes): natural,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,,,
+Barytes,281640,"Oxides, hydroxides and peroxides, of strontium or barium",Add,,USGS MCS 2026,,2,Strontium,x,x,x,,,
+Barytes,282739,"Chlorides: other than of ammonium, calcium, magnesium, aluminium and nickel","Residual, do not use",,USGS MCS 2026,,0,,x,x,x,,,
+Barytes,283327,Sulphates: of barium,Add,,USGS MCS 2026,,1,,x,x,x,,,
+Barytes,283660,Carbonates: barium carbonate,Add,,USGS MCS 2026,,1,,x,x,x,,,
+Beryllium,261790,Ores and concentrates n.e.c. in chapter 26: other than antimony,"Residual, do not use",,USGS MCS 2026,,0,,x,x,x,,,x
+Beryllium,262091,"Slag, ash and residues: (not from the manufacture of iron or steel), containing antimony, beryllium, cadmium, chromium or their mixtures",Keep (OECD only),OECD Annex 2,,,3,Antimony; Chromium,x,x,x,,,x
+Beryllium,280519,Alkali or alkali-earth metals: other than sodium and calcium,"Keep, with a note",OECD Annex 2,,,3,Magnesium; Strontium,x,x,x,,,x
+Beryllium,282590,"Inorganic bases, metal oxides, hydroxides and peroxides: n.e.c. in heading no. 2825","Residual, do not use",,USGS MCS 2026,USGS OFR 2025-1047,0,,x,x,x,,,x
+Beryllium,740500,Copper: master alloys of copper,"Residual, do not use",,USGS MCS 2026,USGS OFR 2025-1047,0,,x,x,x,,,x
+Beryllium,740990,"Copper: plates, sheets and strip, of a thickness exceeding 0.15mm, of copper alloys (other than copper-zinc base alloys, copper-tin base alloys, copper-nickel base alloys or copper-nickel-zinc base alloys)","Residual, do not use",,USGS MCS 2026,USGS OFR 2025-1047,0,,x,x,x,,,x
+Beryllium,811212,"Beryllium and articles thereof: unwrought beryllium, powders",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,,,x
+Beryllium,811213,Beryllium: waste and scrap,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,,,x
+Beryllium,811219,Beryllium and articles thereof: wrought other than waste and scrap,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,,,x
+Bismuth,282590,"Inorganic bases, metal oxides, hydroxides and peroxides: n.e.c. in heading no. 2825","Residual, do not use",,,USGS OFR 2025-1047,0,,x,x,x,x,x,x
+Bismuth,283429,Nitrates: of other than potassium,"Residual, do not use",,,USGS OFR 2025-1047,0,,x,x,x,x,x,x
+Bismuth,283699,Carbonates: n.e.c. in heading no. 2836 and other than lithium or strontium,"Residual, do not use",,,USGS OFR 2025-1047,0,,x,x,x,x,x,x
+Bismuth,382490,"Chemical products, preparations and residual products of the chemical or allied industries, n.e.c. or included in heading no. 3824","Residual, do not use",,,USGS OFR 2025-1047,0,,x,x,x,x,x,x
+Bismuth,810600,"Bismuth: articles thereof, including waste and scrap",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Borates,252810,"Sodium borates: natural, whether or not calcined",Keep (OECD only),OECD Annex 2,,,1,,x,x,x,,,
+Borates,252890,"Borates: natural, and concentrates thereof, n.e.c. in heading no. 2528, excluding borates separated from natural brine: natural boric acid containing not more than 85% of H3Bo3 calculated on the dry weight",Confirmed,OECD Annex 2,USGS MCS 2026,,1,,x,x,x,,,
+Borates,280450,Boron: tellurium,Keep (OECD only),OECD Annex 2,,,2,Tellurium,x,x,x,,,
+Borates,281000,Oxides of boron: boric acids,Confirmed,OECD Annex 2,USGS MCS 2026,,1,,x,x,x,,,
+Borates,284011,"Borates: disodium tetraborate (refined borax), anhydrous",Confirmed,OECD Annex 2,USGS MCS 2026,,1,,x,x,x,,,
+Borates,284019,"Borates: disodium tetraborate (refined borax), other than anhydrous",Confirmed,OECD Annex 2,USGS MCS 2026,,1,,x,x,x,,,
+Borates,284020,Borates: n.e.c. in heading no. 2840,Keep (OECD only),OECD Annex 2,,,1,,x,x,x,,,
+Borates,284030,Peroxoborates (perborates),Keep (OECD only),OECD Annex 2,,,1,,x,x,x,,,
+Caesium,280519,Alkali or alkali-earth metals: other than sodium and calcium,"Residual, do not use",,USGS MCS 2026,,0,,x,,x,,,
+Caesium,282739,"Chlorides: other than of ammonium, calcium, magnesium, aluminium and nickel","Residual, do not use",,USGS MCS 2026,,0,,x,,x,,,
+Caesium,282759,Bromides and bromide oxides: other than item no. 2827.51,"Residual, do not use",,USGS MCS 2026,,0,,x,,x,,,
+Caesium,282760,Iodides and iodide oxides,"Residual, do not use",,USGS MCS 2026,,0,,x,,x,,,
+Caesium,283329,Sulphates: n.e.c. in item no. 2833.2,"Residual, do not use",,USGS MCS 2026,,0,,x,,x,,,
+Caesium,283429,Nitrates: of other than potassium,"Residual, do not use",,USGS MCS 2026,,0,,x,,x,,,
+Caesium,283699,Carbonates: n.e.c. in heading no. 2836 and other than lithium or strontium,"Residual, do not use",,USGS MCS 2026,,0,,x,,x,,,
+Chromium,261000,Chromium ores and concentrates,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,,x,x,x,
+Chromium,262091,"Slag, ash and residues: (not from the manufacture of iron or steel), containing antimony, beryllium, cadmium, chromium or their mixtures",Keep (OECD only),OECD Annex 2,,,3,Antimony; Beryllium,x,,x,x,x,
+Chromium,281910,Chromium trioxide,Confirmed,OECD Annex 2,,USGS OFR 2025-1047,1,,x,,x,x,x,
+Chromium,281990,Chromium oxides and hydroxides: excluding chromium trioxide,Confirmed,OECD Annex 2,,USGS OFR 2025-1047,1,,x,,x,x,x,
+Chromium,283329,Sulphates: n.e.c. in item no. 2833.2,"Residual, do not use",,,USGS OFR 2025-1047,0,,x,,x,x,x,
+Chromium,284130,Salts: sodium dichromate,Add,,,USGS OFR 2025-1047,1,,x,,x,x,x,
+Chromium,284150,"Salts: chromates, dichromates, peroxochromates: n.e.c. in heading no. 2841",Add,,,USGS OFR 2025-1047,1,,x,,x,x,x,
+Chromium,720241,"Ferro-alloys: ferro-chromium, containing by weight more than 4% of carbon",Add,,USGS MCS 2026,USGS OFR 2025-1047,1,,x,,x,x,x,
+Chromium,720249,"Ferro-alloys: ferro-chromium, containing by weight 4% or less of carbon",Add,,USGS MCS 2026,USGS OFR 2025-1047,1,,x,,x,x,x,
+Chromium,720250,Ferro-alloys: ferro-silico-chromium,Add,,USGS MCS 2026,USGS OFR 2025-1047,1,,x,,x,x,x,
+Chromium,720421,Ferrous waste and scrap: of stainless steel,"Residual, do not use",,USGS MCS 2026,,0,,x,,x,x,x,
+Chromium,811221,"Chromium and articles thereof: unwrought chromium, powders",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,,x,x,x,
+Chromium,811222,Chromium: waste and scrap,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,,x,x,x,
+Chromium,811229,Chromium and articles thereof: wrought other than waste and scrap,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,,x,x,x,
+Cobalt,260500,Cobalt ores and concentrates,Confirmed,OECD Annex 2,USGS MCS 2026,,1,,x,x,x,x,x,x
+Cobalt,282200,Cobalt oxides and hydroxides: commercial cobalt oxides,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Cobalt,282739,"Chlorides: other than of ammonium, calcium, magnesium, aluminium and nickel","Residual, do not use",,,USGS OFR 2025-1047,0,,x,x,x,x,x,x
+Cobalt,283329,Sulphates: n.e.c. in item no. 2833.2,"Residual, do not use",,USGS MCS 2026,USGS OFR 2025-1047,0,,x,x,x,x,x,x
+Cobalt,283699,Carbonates: n.e.c. in heading no. 2836 and other than lithium or strontium,"Residual, do not use",,USGS MCS 2026,USGS OFR 2025-1047,0,,x,x,x,x,x,x
+Cobalt,284190,Salts of oxometallic or peroxometallic acids: n.e.c. in heading no. 2841,"Residual, do not use",,,USGS OFR 2025-1047,0,,x,x,x,x,x,x
+Cobalt,284290,"Salts: of inorganic acids or peroxoacids, excluding azides, whether or not chemically defined","Residual, do not use",,,USGS OFR 2025-1047,0,,x,x,x,x,x,x
+Cobalt,285300,"Inorganic compounds n.e.c. (including distilled or conductivity water and water of similar purity): liquid air (rare gases removed or not): compressed air: amalgams, other than precious metal amalgams","Residual, do not use",,,USGS OFR 2025-1047,0,,x,x,x,x,x,x
+Cobalt,291529,Acids: saturated acyclic monocarboxylic acids: acetic acid and its salts n.e.c. in item no. 2915.2,"Residual, do not use",,USGS MCS 2026,USGS OFR 2025-1047,0,,x,x,x,x,x,x
+Cobalt,810520,"Cobalt: mattes and other intermediate products of cobalt metallurgy, unwrought cobalt, powders",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Cobalt,810530,Cobalt: waste and scrap,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Cobalt,810590,Cobalt: articles n.e.c. in heading no. 8105,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Cobalt,850511,"Magnets: permanent magnets and articles intended to become permanent magnets after magnetisation, of metal","Residual, do not use",,,USGS OFR 2025-1047,0,,x,x,x,x,x,x
+Coking coal,270112,"Coal: bituminous, whether or not pulverised, but not agglomerated",Keep (OECD only),OECD Annex 2,,,1,,x,x,,,,
+Copper,260300,Copper ores and concentrates,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,,x,x,x
+Copper,262030,"Slag, ash and residues: (not from the manufacture of iron or steel), containing mainly copper",Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Copper,282550,Copper oxides and hydroxides,Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Copper,282741,Chloride oxides and chloride hydroxides: of copper,Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Copper,283325,Sulphates: of copper,Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Copper,740100,Copper mattes: cement copper (precipitated copper),Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Copper,740200,"Copper: unrefined, copper anodes for electrolytic refining",Confirmed,OECD Annex 2,USGS MCS 2026,,1,,x,x,,x,x,x
+Copper,740311,"Copper: refined, unwrought, cathodes and sections of cathodes",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,,x,x,x
+Copper,740312,"Copper: refined, unwrought, wire-bars",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,,x,x,x
+Copper,740313,"Copper: refined, unwrought, billets",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,,x,x,x
+Copper,740319,"Copper: refined, unwrought, n.e.c. in item no. 7403.1",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,,x,x,x
+Copper,740321,Copper: copper-zinc base alloys (brass) unwrought,Confirmed,OECD Annex 2,USGS MCS 2026,,1,,x,x,,x,x,x
+Copper,740322,Copper: copper-tin base alloys (bronze) unwrought,Confirmed,OECD Annex 2,USGS MCS 2026,,1,,x,x,,x,x,x
+Copper,740329,Copper: copper alloys n.e.c. in heading no. 7403 (other than master alloys of heading no. 7405),Confirmed,OECD Annex 2,USGS MCS 2026,,1,,x,x,,x,x,x
+Copper,740400,Copper: waste and scrap,Confirmed,OECD Annex 2,USGS MCS 2026,,1,,x,x,,x,x,x
+Copper,740500,Copper: master alloys of copper,Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Copper,740610,Copper: powders of non-lamellar structure,Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Copper,740620,"Copper: powders of lamellar structure, flakes",Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Copper,740710,"Copper: bars, rods and profiles, of refined copper",Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Copper,740721,"Copper: bars, rods and profiles, of copper-zinc base alloys (brass)",Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Copper,740729,"Copper: bars, rods and profiles, of copper alloys (other than copper-zinc base alloys)",Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Copper,740811,"Copper: wire, of refined copper, of which the maximum cross-sectional dimension exceeds 6mm",Confirmed,OECD Annex 2,USGS MCS 2026,,1,,x,x,,x,x,x
+Copper,740819,"Copper: wire, of refined copper, of which the maximum cross-sectional dimension is 6mm or less",Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Copper,740821,"Copper: wire, of copper-zinc base alloys (brass)",Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Copper,740822,"Copper: wire, of copper-nickel base alloys (cupro-nickel) or copper-nickel-zinc base alloys (nickel silver)",Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Copper,740829,"Copper: wire, of copper alloys (other than copper-zinc base alloys, copper-nickel base alloys or copper-nickel-zinc base alloys)",Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Copper,740911,"Copper: strip, of a thickness exceeding 0.15mm, of refined copper, in coils",Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Copper,740919,"Copper: plates and sheets, of a thickness exceeding 0.15mm, of refined copper, not in coils",Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Copper,740921,"Copper: strip, of a thickness exceeding 0.15mm, of copper-zinc base alloys (brass), in coils",Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Copper,740929,"Copper: plates and sheets, of a thickness exceeding 0.15mm, of copper-zinc base alloys (brass), not in coils",Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Copper,740931,"Copper: strip, of a thickness exceeding 0.15mm, of copper-tin base alloys (bronze), in coils",Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Copper,740939,"Copper: plates and sheets, of a thickness exceeding 0.15mm, of copper-tin base alloys, not in coils",Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Copper,740940,"Copper: plates, sheets and strip, of a thickness exceeding 0.15mm, of copper-nickel base alloys (cupro-nickel) or copper-nickel-zinc base alloys (nickel silver)",Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Copper,740990,"Copper: plates, sheets and strip, of a thickness exceeding 0.15mm, of copper alloys (other than copper-zinc base alloys, copper-tin base alloys, copper-nickel base alloys or copper-nickel-zinc base alloys)",Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Copper,741011,"Copper: foil, not backed, of a thickness not exceeding 0.15mm, of refined copper",Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Copper,741012,"Copper: foil, not backed, of a thickness not exceeding 0.15mm, of copper alloys",Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Copper,741021,"Copper: foil, backed with paper, paperboard, plastics or similar backing material, of a thickness (excluding any backing) not exceeding 0.15mm, of refined copper",Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Copper,741022,"Copper: foil, backed with paper, paperboard, plastics or similar backing material, of a thickness (excluding any backing) not exceeding 0.15mm, of copper alloys",Keep (OECD only),OECD Annex 2,,,1,,x,x,,x,x,x
+Feldspar,252910,Feldspar,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,,x,,,,
+Fluorspar,252921,Fluorspar: containing by weight 97% or less of calcium fluoride,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,,x,
+Fluorspar,252922,Fluorspar: containing by weight more than 97% of calcium fluoride,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,,x,
+Fluorspar,252930,Leucite: nepheline and nepheline syenite,"Keep, with a note",OECD Annex 2,,,1,,x,x,x,,x,
+Fluorspar,253090,Mineral substances: n.e.c. in chapter 25,"Residual, do not use",,USGS MCS 2026,USGS OFR 2025-1047,0,,x,x,x,,x,
+Fluorspar,281111,Hydrogen fluoride (hydrofluoric acid),Add,,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,,x,
+Fluorspar,282612,Fluorides: of aluminium,Add,,USGS MCS 2026,USGS OFR 2025-1047,2,Aluminium,x,x,x,,x,
+Fluorspar,282630,Sodium hexafluoroaluminate (synthetic cryolite),Add,,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,,x,
+Gallium,285300,"Inorganic compounds n.e.c. (including distilled or conductivity water and water of similar purity): liquid air (rare gases removed or not): compressed air: amalgams, other than precious metal amalgams","Residual, do not use",,USGS MCS 2026,USGS OFR 2025-1047,0,,x,x,x,x,x,x
+Gallium,381800,"Chemical elements: doped for use in electronics, in the form of discs, wafers or similar forms: chemical compounds doped for use in electronics","Residual, do not use",,USGS MCS 2026,USGS OFR 2025-1047,0,,x,x,x,x,x,x
+Gallium,811292,"Gallium, germanium, hafnium, indium, niobium (columbium), rhenium and vanadium: articles thereof, unwrought, including waste and scrap, powders",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,7,Germanium; Hafnium; Indium; Niobium; Rhenium; Vanadium,x,x,x,x,x,x
+Gallium,811299,"Gallium, germanium, hafnium, indium, niobium (columbium), rhenium and vanadium: articles thereof, other than unwrought including waste and scrap and powders",Keep (OECD only),OECD Annex 2,,,7,Germanium; Hafnium; Indium; Niobium; Rhenium; Vanadium,x,x,x,x,x,x
+Germanium,282560,Germanium oxides and zirconium dioxide,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,2,Zirconium,x,x,x,,x,x
+Germanium,282739,"Chlorides: other than of ammonium, calcium, magnesium, aluminium and nickel","Residual, do not use",,USGS MCS 2026,USGS OFR 2025-1047,0,,x,x,x,,x,x
+Germanium,811292,"Gallium, germanium, hafnium, indium, niobium (columbium), rhenium and vanadium: articles thereof, unwrought, including waste and scrap, powders",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,7,Gallium; Hafnium; Indium; Niobium; Rhenium; Vanadium,x,x,x,,x,x
+Germanium,811299,"Gallium, germanium, hafnium, indium, niobium (columbium), rhenium and vanadium: articles thereof, other than unwrought including waste and scrap and powders",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,7,Gallium; Hafnium; Indium; Niobium; Rhenium; Vanadium,x,x,x,,x,x
+Hafnium,811292,"Gallium, germanium, hafnium, indium, niobium (columbium), rhenium and vanadium: articles thereof, unwrought, including waste and scrap, powders",Add,,USGS MCS 2026,USGS OFR 2025-1047,7,Gallium; Germanium; Indium; Niobium; Rhenium; Vanadium,x,x,x,,,
+Hafnium,811299,"Gallium, germanium, hafnium, indium, niobium (columbium), rhenium and vanadium: articles thereof, other than unwrought including waste and scrap and powders",Add,,USGS MCS 2026,USGS OFR 2025-1047,7,Gallium; Germanium; Indium; Niobium; Rhenium; Vanadium,x,x,x,,,
+Helium,280429,"Gases, rare: other than argon","Residual, do not use",,USGS MCS 2026,USGS OFR 2025-1047,0,,,x,,,,
+Indium,811292,"Gallium, germanium, hafnium, indium, niobium (columbium), rhenium and vanadium: articles thereof, unwrought, including waste and scrap, powders",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,7,Gallium; Germanium; Hafnium; Niobium; Rhenium; Vanadium,x,,x,x,x,x
+Indium,811299,"Gallium, germanium, hafnium, indium, niobium (columbium), rhenium and vanadium: articles thereof, other than unwrought including waste and scrap and powders",Keep (OECD only),OECD Annex 2,,,7,Gallium; Germanium; Hafnium; Niobium; Rhenium; Vanadium,x,,x,x,x,x
+Lead,260700,Lead ores and concentrates,Confirmed,OECD Annex 2,USGS MCS 2026,,1,,x,,,x,x,
+Lead,262021,"Slag, ash and residues: (not from the manufacture of iron or steel), containing mainly lead: leaded gasoline sludges and leaded anti-knock compound sludges",Keep (OECD only),OECD Annex 2,,,1,,x,,,x,x,
+Lead,262029,"Slag, ash and residues: (not from the manufacture of iron or steel), containing mainly lead: excluding leaded gasoline sludges and leaded anti-knock compound sludges",Keep (OECD only),OECD Annex 2,,,1,,x,,,x,x,
+Lead,282410,"Lead: lead monoxide (litharge, massicot)",Keep (OECD only),OECD Annex 2,,,1,,x,,,x,x,
+Lead,282490,Lead oxides: n.e.c. in heading no. 2824,Keep (OECD only),OECD Annex 2,,,1,,x,,,x,x,
+Lead,780110,"Lead: unwrought, refined",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,,,x,x,
+Lead,780191,"Lead: unwrought, unrefined, containing by weight antimony as the principal other element",Confirmed,OECD Annex 2,USGS MCS 2026,,1,,x,,,x,x,
+Lead,780199,"Lead: unwrought, unrefined, not containing by weight antimony as the principal other element",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,,,x,x,
+Lead,780200,Lead: waste and scrap,Confirmed,OECD Annex 2,,USGS OFR 2025-1047,1,,x,,,x,x,
+Lead,780411,"Lead: sheets, strip and foil, of a thickness (excluding any backing) not exceeding 0.2mm",Keep (OECD only),OECD Annex 2,,,1,,x,,,x,x,
+Lead,780419,"Lead: plates, sheets, strip and foil, of a thickness (excluding any backing) exceeding 0.2mm",Keep (OECD only),OECD Annex 2,,,1,,x,,,x,x,
+Lead,780420,Lead: powders and flakes,Keep (OECD only),OECD Annex 2,,,1,,x,,,x,x,
+Lead,780600,Lead: articles n.e.c. in chapter 78,Keep (OECD only),OECD Annex 2,,,1,,x,,,x,x,
+Lithium,282520,Lithium oxide and hydroxide,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Lithium,283691,Carbonates: lithium carbonate,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Lithium,284190,Salts of oxometallic or peroxometallic acids: n.e.c. in heading no. 2841,"Residual, do not use",,,USGS OFR 2025-1047,0,,x,x,x,x,x,x
+Lithium,284290,"Salts: of inorganic acids or peroxoacids, excluding azides, whether or not chemically defined","Residual, do not use",,,USGS OFR 2025-1047,0,,x,x,x,x,x,x
+Magnesium,251910,Magnesium carbonate (magnesite): natural,Add,,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Magnesium,251990,"Magnesia, fused or dead-burned (sintered): whether or not containing small quantities of other oxides added before sintering, other magnesium oxide, whether or not pure, (not natural magnesium carbonate)",Add,,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Magnesium,253020,"Kieserite, epsomite (natural magnesium sulphates)",Add,,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Magnesium,280519,Alkali or alkali-earth metals: other than sodium and calcium,"Keep, with a note",OECD Annex 2,,,3,Beryllium; Strontium,x,x,x,x,x,x
+Magnesium,281610,Hydroxide and peroxide of magnesium,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Magnesium,282731,Chlorides: of magnesium,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Magnesium,283321,Sulphates: of magnesium,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Magnesium,810411,"Magnesium: unwrought, containing at least 99.8% by weight of magnesium",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Magnesium,810419,"Magnesium: unwrought, containing less than 99.8% by weight of magnesium",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Magnesium,810420,Magnesium: waste and scrap,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Magnesium,810430,"Magnesium: raspings, turnings and granules, graded according to size, powders",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Magnesium,810490,Magnesium: articles n.e.c. in heading no. 8104,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Manganese,260200,"Manganese ores and concentrates, including ferruginous manganese ores and concentrates with a manganese content of 20% or more, calculated on the dry weight",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Manganese,282010,Manganese dioxide,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Manganese,282090,Manganese oxides: excluding manganese dioxide,Keep (OECD only),OECD Annex 2,,,1,,x,x,x,x,x,x
+Manganese,284161,"Salts: of oxometallic or peroxometallic acids, manganites, manganates and permanganates, potassium permanganate",Keep (OECD only),OECD Annex 2,,,1,,x,x,x,x,x,x
+Manganese,284169,"Salts: of oxometallic or peroxometallic acids, manganites, manganates and permanganates, other than potassium permanganate",Keep (OECD only),OECD Annex 2,,,1,,x,x,x,x,x,x
+Manganese,284190,Salts of oxometallic or peroxometallic acids: n.e.c. in heading no. 2841,"Residual, do not use",,,USGS OFR 2025-1047,0,,x,x,x,x,x,x
+Manganese,284290,"Salts: of inorganic acids or peroxoacids, excluding azides, whether or not chemically defined","Residual, do not use",,,USGS OFR 2025-1047,0,,x,x,x,x,x,x
+Manganese,285300,"Inorganic compounds n.e.c. (including distilled or conductivity water and water of similar purity): liquid air (rare gases removed or not): compressed air: amalgams, other than precious metal amalgams","Residual, do not use",,,USGS OFR 2025-1047,0,,x,x,x,x,x,x
+Manganese,720211,"Ferro-alloys: ferro-manganese, containing by weight more than 2% of carbon",Add,,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Manganese,720219,"Ferro-alloys: ferro-manganese, containing by weight 2% or less of carbon",Add,,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Manganese,720230,Ferro-alloys: ferro-silico-manganese,Add,,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Manganese,811100,"Manganese: articles thereof, including waste and scrap",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Molybdenum,261310,Molybdenum ores and concentrates: roasted,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,,,x,x,x,
+Molybdenum,261390,Molybdenum ores and concentrates: other than roasted,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,,,x,x,x,
+Molybdenum,282570,Molybdenum oxides and hydroxides,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,,,x,x,x,
+Molybdenum,284170,Salts: molybdates,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,,,x,x,x,
+Molybdenum,320620,Colouring matter: pigments and preparations based on chromium compounds,"Residual, do not use",,USGS MCS 2026,USGS OFR 2025-1047,0,,,,x,x,x,
+Molybdenum,382490,"Chemical products, preparations and residual products of the chemical or allied industries, n.e.c. or included in heading no. 3824","Residual, do not use",,,USGS OFR 2025-1047,0,,,,x,x,x,
+Molybdenum,720270,Ferro-alloys: ferro-molybdenum,Add,,USGS MCS 2026,USGS OFR 2025-1047,1,,,,x,x,x,
+Molybdenum,810210,"Molybdenum: articles thereof, including waste and scrap, powders",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,,,x,x,x,
+Molybdenum,810294,"Molybdenum: unwrought, including bars and rods obtained simply by sintering",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,,,x,x,x,
+Molybdenum,810295,"Molybdenum: bars and rods, other than those obtained simply by sintering, profiles, plates, sheets, strip and foil",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,,,x,x,x,
+Molybdenum,810296,Molybdenum: wire,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,,,x,x,x,
+Molybdenum,810297,Molybdenum: waste and scrap,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,,,x,x,x,
+Molybdenum,810299,Molybdenum: articles n.e.c. in heading no. 8102,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,,,x,x,x,
+Natural graphite,250410,"Graphite: natural, in powder or in flakes",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Natural graphite,250490,"Graphite: natural, in other forms, excluding powder or flakes",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Natural graphite,380110,Graphite: artificial,Add,,,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Natural graphite,380120,Graphite: colloidal or semi-colloidal,Add,,,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Natural graphite,380190,"Graphite or other carbon based preparations: in the form of pastes, blocks, plates or other semi-manufactures",Add,,,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Nickel,260400,Nickel ores and concentrates,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Nickel,282540,Nickel oxides and hydroxides,Keep (OECD only),OECD Annex 2,,,1,,x,x,x,x,x,x
+Nickel,282735,Chlorides: of nickel,Keep (OECD only),OECD Annex 2,,,1,,x,x,x,x,x,x
+Nickel,283324,Sulphates: of nickel,Confirmed,OECD Annex 2,,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Nickel,284190,Salts of oxometallic or peroxometallic acids: n.e.c. in heading no. 2841,"Residual, do not use",,,USGS OFR 2025-1047,0,,x,x,x,x,x,x
+Nickel,284290,"Salts: of inorganic acids or peroxoacids, excluding azides, whether or not chemically defined","Residual, do not use",,,USGS OFR 2025-1047,0,,x,x,x,x,x,x
+Nickel,285300,"Inorganic compounds n.e.c. (including distilled or conductivity water and water of similar purity): liquid air (rare gases removed or not): compressed air: amalgams, other than precious metal amalgams","Residual, do not use",,,USGS OFR 2025-1047,0,,x,x,x,x,x,x
+Nickel,720260,Ferro-alloys: ferro-nickel,Add,,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Nickel,750110,Nickel: nickel mattes,Confirmed,OECD Annex 2,,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Nickel,750120,Nickel: oxide sinters and other intermediate products of nickel metallurgy,Confirmed,OECD Annex 2,,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Nickel,750210,"Nickel: unwrought, not alloyed",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Nickel,750220,"Nickel: unwrought, alloys",Confirmed,OECD Annex 2,,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Nickel,750300,Nickel: waste and scrap,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Nickel,750400,Nickel: powders and flakes,Keep (OECD only),OECD Annex 2,,,1,,x,x,x,x,x,x
+Nickel,750511,"Nickel: bars, rods and profiles, not alloyed",Keep (OECD only),OECD Annex 2,,,1,,x,x,x,x,x,x
+Nickel,750512,"Nickel: bars, rods and profiles, of nickel alloys",Keep (OECD only),OECD Annex 2,,,1,,x,x,x,x,x,x
+Nickel,750521,"Nickel: wire, not alloyed",Keep (OECD only),OECD Annex 2,,,1,,x,x,x,x,x,x
+Nickel,750522,"Nickel: wire, of nickel alloys",Keep (OECD only),OECD Annex 2,,,1,,x,x,x,x,x,x
+Nickel,750610,"Nickel: plates, sheets, strip and foil, not alloyed",Keep (OECD only),OECD Annex 2,,,1,,x,x,x,x,x,x
+Nickel,750620,"Nickel: plates, sheets, strip and foil, of nickel alloys",Keep (OECD only),OECD Annex 2,,,1,,x,x,x,x,x,x
+Niobium,261590,"Niobium, tantalum, vanadium ores and concentrates",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,3,Tantalum; Vanadium,x,x,x,x,x,x
+Niobium,282590,"Inorganic bases, metal oxides, hydroxides and peroxides: n.e.c. in heading no. 2825","Residual, do not use",,USGS MCS 2026,USGS OFR 2025-1047,0,,x,x,x,x,x,x
+Niobium,720293,Ferro-alloys: ferro-niobium,Add,,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Niobium,811292,"Gallium, germanium, hafnium, indium, niobium (columbium), rhenium and vanadium: articles thereof, unwrought, including waste and scrap, powders",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,7,Gallium; Germanium; Hafnium; Indium; Rhenium; Vanadium,x,x,x,x,x,x
+Niobium,811299,"Gallium, germanium, hafnium, indium, niobium (columbium), rhenium and vanadium: articles thereof, other than unwrought including waste and scrap and powders",Confirmed,OECD Annex 2,USGS MCS 2026,,7,Gallium; Germanium; Hafnium; Indium; Rhenium; Vanadium,x,x,x,x,x,x
+Phosphates,251010,"Natural calcium phosphates, natural aluminium calcium phosphates and phosphatic chalk: unground",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,,x,
+Phosphates,251020,"Natural calcium phosphates, natural aluminium calcium phosphates and phosphatic chalk: ground",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,,x,
+Phosphates,280470,Phosphorus,Keep (OECD only),OECD Annex 2,,,1,,x,x,x,,x,
+Phosphates,280920,Phosphoric acid and polyphosphoric acids,Keep (OECD only),OECD Annex 2,,,1,,x,x,x,,x,
+Phosphates,283522,Phosphates: of mono- or disodium,Keep (OECD only),OECD Annex 2,,,1,,x,x,x,,x,
+Phosphates,283524,Phosphates: of potassium,Keep (OECD only),OECD Annex 2,,,1,,x,x,x,,x,
+Phosphates,283525,Phosphates: calcium hydrogenorthophosphate (dicalcium phosphate),Confirmed,OECD Annex 2,,USGS OFR 2025-1047,1,,x,x,x,,x,
+Phosphates,283526,Phosphates: of calcium n.e.c. in item no. 2835.25,Confirmed,OECD Annex 2,,USGS OFR 2025-1047,1,,x,x,x,,x,
+Phosphates,283529,"Phosphates: (other than of mono- or disodium, other than of potassium or of calcium hydrogenorthophosphate (dicalcium phosphate) and excluding other phosphates of calcium)",Keep (OECD only),OECD Annex 2,,,1,,x,x,x,,x,
+Phosphates,283531,Polyphosphates: sodium triphosphate (sodium tripolyphosphate),Keep (OECD only),OECD Annex 2,,,1,,x,x,x,,x,
+Phosphates,283539,Polyphosphates: other than sodium triphosphate (sodium tripolyphosphate),Keep (OECD only),OECD Annex 2,,,1,,x,x,x,,x,
+Phosphates,310310,"Fertilizers, mineral or chemical: phosphatic, superphosphates",Add,,,USGS OFR 2025-1047,1,,x,x,x,,x,
+Phosphates,310530,"Fertilizers, mineral or chemical: diammonium hydrogenorthophosphate (diammonium phosphate)",Add,,,USGS OFR 2025-1047,1,,x,x,x,,x,
+Phosphates,310540,"Fertilizers, mineral or chemical: ammonium dihydrogenorthophosphate (monoammonium phosphate) and mixtures thereof with diammonium hydrogenorthophosphate (diammonium phosphate)",Add,,,USGS OFR 2025-1047,1,,x,x,x,,x,
+Platinum-group metals,261690,Precious metal ores and concentrates: (excluding silver),Keep (OECD only),OECD Annex 2,,,1,,x,x,x,x,x,x
+Platinum-group metals,284310,Colloidal precious metals: whether or not chemically defined,Keep (OECD only),OECD Annex 2,,,2,Silver,x,x,x,x,x,x
+Platinum-group metals,284390,"Inorganic or organic compounds: of precious metals (excluding gold and silver), whether or not chemically defined, amalgams of precious metals",Keep (OECD only),OECD Annex 2,,,1,,x,x,x,x,x,x
+Platinum-group metals,711011,"Metals: platinum, unwrought or in powder form",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Platinum-group metals,711019,"Metals: platinum, semi-manufactured",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Platinum-group metals,711021,"Metals: palladium, unwrought or in powder form",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Platinum-group metals,711029,"Metals: palladium, semi-manufactured",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Platinum-group metals,711031,"Metals: rhodium, unwrought or in powder form",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Platinum-group metals,711039,"Metals: rhodium, semi-manufactured",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Platinum-group metals,711041,"Metals: iridium, osmium, ruthenium, unwrought or in powder form",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Platinum-group metals,711049,"Metals: iridium, osmium, ruthenium, semi-manufactured",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Platinum-group metals,711100,"Base metals, silver or gold, clad with platinum: not further worked than semi-manufactured",Keep (OECD only),OECD Annex 2,,,1,,x,x,x,x,x,x
+Platinum-group metals,711230,Waste and scrap of precious metal or of metal clad with precious metal: ash containing precious metal or precious metal compounds,Keep (OECD only),OECD Annex 2,,,2,Silver,x,x,x,x,x,x
+Platinum-group metals,711292,"Waste and scrap of precious metals: of platinum, including metal clad with platinum but excluding sweepings containing other precious metals",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Platinum-group metals,711299,"Waste and scrap of precious metals: waste and scrap of precious metals including metal clad with precious metals, other than that of gold and platinum and excluding ash which contains precious metal or precious metal compounds",Keep (OECD only),OECD Annex 2,,,2,Silver,x,x,x,x,x,x
+Platinum-group metals,711890,Coin: other than coin of item no. 7118.10,"Residual, do not use",,USGS MCS 2026,,0,,x,x,x,x,x,x
+Potash,283421,Nitrates: of potassium,Add,,USGS MCS 2026,USGS OFR 2025-1047,1,,x,,,,,
+Potash,310420,"Fertilizers, mineral or chemical: potassic, potassium chloride",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,,,,,
+Potash,310430,"Fertilizers, mineral or chemical: potassic, potassium sulphate",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,,,,,
+Potash,310490,"Fertilizers, mineral or chemical: potassic, n.e.c. in heading no. 3104",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,,,,,
+Rare-earth elements,280530,"Earth-metals, rare: scandium and yttrium, whether or not intermixed or interalloyed",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Rare-earth elements,284610,Cerium compounds,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Rare-earth elements,284690,"Compounds, inorganic or organic (excluding cerium), of rare-earth metals, of yttrium, scandium or of mixtures of these metals",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Rare-earth elements,360690,Ferro-cerium and other pyrophoric alloys in all forms: articles of combustible materials n.e.c. in chapter 36,"Residual, do not use",,USGS MCS 2026,USGS OFR 2025-1047,0,,x,x,x,x,x,x
+Rare-earth elements,850511,"Magnets: permanent magnets and articles intended to become permanent magnets after magnetisation, of metal","Residual, do not use",,,USGS OFR 2025-1047,0,,x,x,x,x,x,x
+Rhenium,284190,Salts of oxometallic or peroxometallic acids: n.e.c. in heading no. 2841,"Residual, do not use",,USGS MCS 2026,USGS OFR 2025-1047,0,,x,,x,,,
+Rhenium,811292,"Gallium, germanium, hafnium, indium, niobium (columbium), rhenium and vanadium: articles thereof, unwrought, including waste and scrap, powders",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,7,Gallium; Germanium; Hafnium; Indium; Niobium; Vanadium,x,,x,,,
+Rhenium,811299,"Gallium, germanium, hafnium, indium, niobium (columbium), rhenium and vanadium: articles thereof, other than unwrought including waste and scrap and powders",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,7,Gallium; Germanium; Hafnium; Indium; Niobium; Vanadium,x,,x,,,
+Rubidium,280519,Alkali or alkali-earth metals: other than sodium and calcium,"Residual, do not use",,USGS MCS 2026,,0,,x,,x,,,
+Rubidium,282739,"Chlorides: other than of ammonium, calcium, magnesium, aluminium and nickel","Residual, do not use",,USGS MCS 2026,,0,,x,,x,,,
+Rubidium,282759,Bromides and bromide oxides: other than item no. 2827.51,"Residual, do not use",,USGS MCS 2026,,0,,x,,x,,,
+Rubidium,282760,Iodides and iodide oxides,"Residual, do not use",,USGS MCS 2026,,0,,x,,x,,,
+Rubidium,283329,Sulphates: n.e.c. in item no. 2833.2,"Residual, do not use",,USGS MCS 2026,,0,,x,,x,,,
+Rubidium,283429,Nitrates: of other than potassium,"Residual, do not use",,USGS MCS 2026,,0,,x,,x,,,
+Rubidium,283699,Carbonates: n.e.c. in heading no. 2836 and other than lithium or strontium,"Residual, do not use",,USGS MCS 2026,,0,,x,,x,,,
+Selenium,280490,Selenium,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,,,x,x,x,
+Selenium,281129,"Inorganic oxygen compounds: of non-metals, n.e.c. in item no. 2811.2","Residual, do not use",,USGS MCS 2026,USGS OFR 2025-1047,0,,,,x,x,x,
+Silicon,280461,Silicon: containing by weight not less than 99.99% of silicon,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Silicon,280469,Silicon: containing by weight less than 99.99% of silicon,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Silicon,281122,Silicon dioxide,Keep (OECD only),OECD Annex 2,,,1,,x,x,x,x,x,x
+Silicon,283911,Silicates: sodium metasilicates,Keep (OECD only),OECD Annex 2,,,1,,x,x,x,x,x,x
+Silicon,283919,Silicates: of sodium (excluding sodium metasilicates),Keep (OECD only),OECD Annex 2,,,1,,x,x,x,x,x,x
+Silicon,283990,"Silicates: commercial alkali metal silicates, other than of sodium",Keep (OECD only),OECD Annex 2,,,1,,x,x,x,x,x,x
+Silicon,284210,"Salts: double or complex silicates, including aluminosilicates, whether or not chemically defined",Keep (OECD only),OECD Annex 2,,,1,,x,x,x,x,x,x
+Silicon,284920,"Carbides: of silicon, whether or not chemically defined",Keep (OECD only),OECD Annex 2,,,1,,x,x,x,x,x,x
+Silicon,720221,"Ferro-alloys: ferro-silicon, containing by weight more than 55% of silicon",Add,,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Silicon,720229,"Ferro-alloys: ferro-silicon, containing by weight 55% or less of silicon",Add,,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Silver,260300,Copper ores and concentrates,"Residual, do not use",,,USGS OFR 2025-1047,0,,x,,,,,
+Silver,260700,Lead ores and concentrates,"Residual, do not use",,,USGS OFR 2025-1047,0,,x,,,,,
+Silver,260800,Zinc ores and concentrates,"Residual, do not use",,,USGS OFR 2025-1047,0,,x,,,,,
+Silver,261610,Silver ores and concentrates,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,,,,,
+Silver,262030,"Slag, ash and residues: (not from the manufacture of iron or steel), containing mainly copper","Residual, do not use",,,USGS OFR 2025-1047,0,,x,,,,,
+Silver,284310,Colloidal precious metals: whether or not chemically defined,Keep (OECD only),OECD Annex 2,,,2,Platinum-group metals,x,,,,,
+Silver,284321,Silver compounds: silver nitrates,Confirmed,OECD Annex 2,,USGS OFR 2025-1047,1,,x,,,,,
+Silver,284329,Silver compounds: excluding silver nitrates,Confirmed,OECD Annex 2,,USGS OFR 2025-1047,1,,x,,,,,
+Silver,710610,Metals: silver powder,Confirmed,OECD Annex 2,,USGS OFR 2025-1047,1,,x,,,,,
+Silver,710691,"Metals: silver, unwrought, (but not powder)",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,,,,,
+Silver,710692,"Metals: silver, semi-manufactured",Confirmed,OECD Annex 2,,USGS OFR 2025-1047,1,,x,,,,,
+Silver,710700,Base metals clad with silver: not further worked than semi-manufactured,Keep (OECD only),OECD Annex 2,,,1,,x,,,,,
+Silver,711230,Waste and scrap of precious metal or of metal clad with precious metal: ash containing precious metal or precious metal compounds,Keep (OECD only),OECD Annex 2,,,2,Platinum-group metals,x,,,,,
+Silver,711299,"Waste and scrap of precious metals: waste and scrap of precious metals including metal clad with precious metals, other than that of gold and platinum and excluding ash which contains precious metal or precious metal compounds",Confirmed,OECD Annex 2,,USGS OFR 2025-1047,2,Platinum-group metals,x,,,,,
+Strontium,253090,Mineral substances: n.e.c. in chapter 25,"Residual, do not use",,USGS MCS 2026,USGS OFR 2025-1047,0,,,x,x,x,x,
+Strontium,280519,Alkali or alkali-earth metals: other than sodium and calcium,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,3,Beryllium; Magnesium,,x,x,x,x,
+Strontium,281640,"Oxides, hydroxides and peroxides, of strontium or barium",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,2,Barytes,,x,x,x,x,
+Strontium,283429,Nitrates: of other than potassium,"Residual, do not use",,USGS MCS 2026,USGS OFR 2025-1047,0,,,x,x,x,x,
+Strontium,283692,Carbonates: strontium carbonate,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,,x,x,x,x,
+Strontium,850511,"Magnets: permanent magnets and articles intended to become permanent magnets after magnetisation, of metal","Residual, do not use",,,USGS OFR 2025-1047,0,,,x,x,x,x,
+Tantalum,261590,"Niobium, tantalum, vanadium ores and concentrates",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,3,Niobium; Vanadium,x,x,x,x,x,x
+Tantalum,282590,"Inorganic bases, metal oxides, hydroxides and peroxides: n.e.c. in heading no. 2825","Residual, do not use",,USGS MCS 2026,,0,,x,x,x,x,x,x
+Tantalum,282690,"Fluorides: fluorosilicates, fluoroaluminates and other complex fluorine salts, n.e.c. in heading no. 2826","Residual, do not use",,USGS MCS 2026,,0,,x,x,x,x,x,x
+Tantalum,810320,"Tantalum: unwrought, including bars and rods obtained simply by sintering, powders",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Tantalum,810330,Tantalum: waste and scrap,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Tantalum,810390,Tantalum: articles n.e.c. in heading no. 8103,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Tellurium,280450,Boron: tellurium,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,2,Borates,x,,x,,,
+Thallium,811251,"Thallium and articles thereof: unwrought thallium, powders",Add,,USGS MCS 2026,,1,,,,x,,,
+Thallium,811252,Thallium: waste and scrap,Add,,USGS MCS 2026,,1,,,,x,,,
+Thallium,811259,"Thallium and articles thereof: other than unwrought thallium, powders or waste and scrap",Add,,USGS MCS 2026,,1,,,,x,,,
+Tin,260900,Tin ores and concentrates,Keep (OECD only),OECD Annex 2,,,1,,x,,,x,x,
+Tin,800110,"Tin: unwrought, not alloyed",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,,,x,x,
+Tin,800120,"Tin: unwrought, alloys",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,,,x,x,
+Tin,800200,Tin: waste and scrap,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,,,x,x,
+Tin,800300,"Tin: bars, rods, profiles and wire",Keep (OECD only),OECD Annex 2,,,1,,x,,,x,x,
+Tin,800700,Tin: articles n.e.c. in chapter 80,Keep (OECD only),OECD Annex 2,,,1,,x,,,x,x,
+Titanium,261400,Titanium ores and concentrates,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Titanium,262099,"Slag, ash and residues: (not from the manufacture of iron or steel), containing mainly metals or their compounds, n.e.c. in heading no. 2620","Residual, do not use",,USGS MCS 2026,USGS OFR 2025-1047,0,,x,x,x,x,x,x
+Titanium,282300,Titanium oxides,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Titanium,320611,"Colouring matter: pigments and preparations based on titanium dioxide, containing 80% or more by weight of titanium dioxide calculated on the dry matter",Add,,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Titanium,320619,"Colouring matter: pigments and preparations based on titanium dioxide, containing less than 80% by weight of titanium dioxide calculated on the dry weight",Add,,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Titanium,720291,Ferro-alloys: ferro-titanium and ferro-silico-titanium,Add,,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Titanium,810820,"Titanium: unwrought, powders",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Titanium,810830,Titanium: waste and scrap,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Titanium,810890,"Titanium: other than unwrought, n.e.c. in heading no. 8108",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Tungsten,261100,Tungsten ores and concentrates,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Tungsten,262099,"Slag, ash and residues: (not from the manufacture of iron or steel), containing mainly metals or their compounds, n.e.c. in heading no. 2620","Residual, do not use",,,USGS OFR 2025-1047,0,,x,x,x,x,x,x
+Tungsten,282590,"Inorganic bases, metal oxides, hydroxides and peroxides: n.e.c. in heading no. 2825","Residual, do not use",,USGS MCS 2026,USGS OFR 2025-1047,0,,x,x,x,x,x,x
+Tungsten,282739,"Chlorides: other than of ammonium, calcium, magnesium, aluminium and nickel","Residual, do not use",,,USGS OFR 2025-1047,0,,x,x,x,x,x,x
+Tungsten,284180,Salts: tungstates (wolframates),Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Tungsten,284990,"Carbides: whether or not chemically defined, other than of calcium or silicon","Residual, do not use",,USGS MCS 2026,USGS OFR 2025-1047,0,,x,x,x,x,x,x
+Tungsten,382490,"Chemical products, preparations and residual products of the chemical or allied industries, n.e.c. or included in heading no. 3824","Residual, do not use",,,USGS OFR 2025-1047,0,,x,x,x,x,x,x
+Tungsten,720280,Ferro-alloys: ferro-tungsten and ferro-silico-tungsten,Add,,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Tungsten,810110,"Tungsten (wolfram): articles thereof, including waste and scrap, powders",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Tungsten,810194,"Tungsten (wolfram): unwrought, including bars and rods obtained simply by sintering",Confirmed,OECD Annex 2,,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Tungsten,810196,Tungsten (wolfram): wire,Confirmed,OECD Annex 2,,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Tungsten,810197,Tungsten (wolfram): waste and scrap,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Tungsten,810199,Tungsten (wolfram): articles n.e.c. in heading no. 8101,Confirmed,OECD Annex 2,,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Uranium,261210,Uranium ores and concentrates,Add,,,,1,,x,,x,,,x
+Uranium,284410,"Uranium: natural uranium and its compounds, alloys, dispersions (including cermets), ceramic products and mixtures containing natural uranium or natural uranium compounds",Add,,,,1,,x,,x,,,x
+Uranium,284420,"Uranium: enriched in U235, plutonium, their compounds, alloys dispersions (including cermets), ceramic products and mixtures containing uranium enriched in U235, plutonium or compounds of these products",Add,,,,1,,x,,x,,,x
+Uranium,284430,"Uranium: depleted in U235, thorium, their compounds, alloys, dispersions (including cermets), ceramic products and mixtures containing uranium depleted in U235, thorium: compounds of these products",Add,,,,1,,x,,x,,,x
+Vanadium,261590,"Niobium, tantalum, vanadium ores and concentrates",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,3,Niobium; Tantalum,x,x,x,x,x,x
+Vanadium,262040,"Slag, ash and residues: (not from the manufacture of iron or steel), containing mainly aluminium","Residual, do not use",,USGS MCS 2026,USGS OFR 2025-1047,0,,x,x,x,x,x,x
+Vanadium,262099,"Slag, ash and residues: (not from the manufacture of iron or steel), containing mainly metals or their compounds, n.e.c. in heading no. 2620","Residual, do not use",,USGS MCS 2026,,0,,x,x,x,x,x,x
+Vanadium,282530,Vanadium oxides and hydroxides,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Vanadium,282739,"Chlorides: other than of ammonium, calcium, magnesium, aluminium and nickel","Residual, do not use",,,USGS OFR 2025-1047,0,,x,x,x,x,x,x
+Vanadium,282749,Chloride oxides and chloride hydroxides: other than of copper,"Residual, do not use",,,USGS OFR 2025-1047,0,,x,x,x,x,x,x
+Vanadium,283329,Sulphates: n.e.c. in item no. 2833.2,"Residual, do not use",,,USGS OFR 2025-1047,0,,x,x,x,x,x,x
+Vanadium,284190,Salts of oxometallic or peroxometallic acids: n.e.c. in heading no. 2841,"Residual, do not use",,,USGS OFR 2025-1047,0,,x,x,x,x,x,x
+Vanadium,285000,"Hydrides, nitrides, azides, silicides and borides, whether or not chemically defined, other than compounds which are also carbides of heading no. 2849","Residual, do not use",,,USGS OFR 2025-1047,0,,x,x,x,x,x,x
+Vanadium,720292,Ferro-alloys: ferro-vanadium,Add,,USGS MCS 2026,USGS OFR 2025-1047,1,,x,x,x,x,x,x
+Vanadium,760120,"Aluminium: unwrought, alloys","Residual, do not use",,,USGS OFR 2025-1047,0,,x,x,x,x,x,x
+Vanadium,811292,"Gallium, germanium, hafnium, indium, niobium (columbium), rhenium and vanadium: articles thereof, unwrought, including waste and scrap, powders",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,7,Gallium; Germanium; Hafnium; Indium; Niobium; Rhenium,x,x,x,x,x,x
+Vanadium,811299,"Gallium, germanium, hafnium, indium, niobium (columbium), rhenium and vanadium: articles thereof, other than unwrought including waste and scrap and powders",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,7,Gallium; Germanium; Hafnium; Indium; Niobium; Rhenium,x,x,x,x,x,x
+Zinc,260700,Lead ores and concentrates,"Residual, do not use",,,USGS OFR 2025-1047,0,,x,,,x,x,
+Zinc,260800,Zinc ores and concentrates,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,,,x,x,
+Zinc,262011,"Slag, ash and residues: (not from the manufacture of iron or steel), containing mainly zinc, hard zinc spelter",Keep (OECD only),OECD Annex 2,,,1,,x,,,x,x,
+Zinc,262019,"Slag, ash and residues: (not from the manufacture of iron or steel), containing mainly zinc, other than hard zinc spelter",Keep (OECD only),OECD Annex 2,,,1,,x,,,x,x,
+Zinc,281700,Zinc: oxide and peroxide,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,,,x,x,
+Zinc,283329,Sulphates: n.e.c. in item no. 2833.2,"Residual, do not use",,USGS MCS 2026,USGS OFR 2025-1047,0,,x,,,x,x,
+Zinc,790111,"Zinc: unwrought, (not alloyed), containing by weight 99.99% or more of zinc",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,,,x,x,
+Zinc,790112,"Zinc: unwrought, (not alloyed), containing by weight less than 99.99% of zinc",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,,,x,x,
+Zinc,790120,"Zinc: unwrought, alloys",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,,,x,x,
+Zinc,790200,Zinc: waste and scrap,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,,,x,x,
+Zinc,790310,Zinc dust,Keep (OECD only),OECD Annex 2,,,1,,x,,,x,x,
+Zinc,790390,Zinc: powders and flakes,Keep (OECD only),OECD Annex 2,,,1,,x,,,x,x,
+Zinc,790400,"Zinc: bars, rods, profiles and wire",Keep (OECD only),OECD Annex 2,,,1,,x,,,x,x,
+Zinc,790500,"Zinc: plates, sheets, strip and foil",Keep (OECD only),OECD Annex 2,,,1,,x,,,x,x,
+Zinc,790700,Zinc: articles n.e.c. in chapter 79,Keep (OECD only),OECD Annex 2,,,1,,x,,,x,x,
+Zirconium,261510,Zirconium ores and concentrates,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,,x,x,x,
+Zirconium,282560,Germanium oxides and zirconium dioxide,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,2,Germanium,x,,x,x,x,
+Zirconium,283699,Carbonates: n.e.c. in heading no. 2836 and other than lithium or strontium,"Residual, do not use",,USGS MCS 2026,,0,,x,,x,x,x,
+Zirconium,720299,Ferro-alloys: n.e.c. in heading no. 7202,"Residual, do not use",,USGS MCS 2026,USGS OFR 2025-1047,0,,x,,x,x,x,
+Zirconium,810920,"Zirconium: unwrought, powders",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,,x,x,x,
+Zirconium,810930,Zirconium: waste and scrap,Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,,x,x,x,
+Zirconium,810990,"Zirconium: other than unwrought, n.e.c. in heading no. 8109",Confirmed,OECD Annex 2,USGS MCS 2026,USGS OFR 2025-1047,1,,x,,x,x,x,

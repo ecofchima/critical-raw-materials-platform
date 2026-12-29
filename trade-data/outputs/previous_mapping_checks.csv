@@ -1,0 +1,12 @@
+check,result
+groups in the earlier mapping,66
+material and code pairs,555
+distinct codes,489
+codes under more than one material,47
+codes not valid in HS2007,0
+codes that no longer exist in HS2022,15
+pairs in codes_2007_2022.csv,264
+groups there that differ from the appendix,0
+pairs in codes_2023_2024.csv,273
+codes there not valid in HS2022,0
+pairs not found in OECD Annex 2,0

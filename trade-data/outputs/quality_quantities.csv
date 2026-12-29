@@ -1,0 +1,1277 @@
+hs2007,year,exporter,importer,flag,value_musd,tonnes,price_usd_per_tonne,usual_price,share_of_tonnes
+250410,2012,USA,Canada,"unusual price, seen in other years",2.041,37621.0,54.26,1534.15,0.105
+250490,2010,Morocco,Spain,likely error,0.308,27248.0,11.29,380.89,0.123
+250490,2011,China,Canada,likely error,0.431,28448.0,15.14,1892.01,0.143
+250490,2012,United Arab Emirates,Qatar,likely error,2.049,188815.0,10.85,1946.01,0.559
+250490,2019,Rep. of Korea,Malaysia,likely error,1.608,16500.0,97.48,2260.03,0.204
+250490,2019,Indonesia,Malaysia,"unusual price, seen in other years",0.955,10299.0,92.75,2260.03,0.127
+250490,2019,Iran,China,likely error,0.914,13996.0,65.27,2260.03,0.173
+251110,2020,Türkiye,Guyana,likely error,1.637,699540.0,2.34,144.49,0.148
+251110,2024,USA,Canada,likely error,5.325,918773.0,5.8,151.52,0.13
+251910,2016,Finland,Russian Federation,likely error,0.821,52081.0,15.76,986.96,0.186
+251910,2017,Finland,Russian Federation,likely error,1.129,70201.0,16.09,403.04,0.136
+252810,2013,Türkiye,Egypt,likely error,0.143,350.0,408.98,13073.37,0.692
+252810,2013,Türkiye,Senegal,likely error,0.038,72.0,527.65,13073.37,0.142
+252810,2021,Trinidad and Tobago,Saint Vincent and the Grenadines,likely error,0.0,0.0,1000.0,45200.0,0.783
+260300,2011,USA,Spain,likely error,150.892,6.0,24691853.54,2696.14,0.0
+260300,2011,Papua New Guinea,Philippines,likely error,93.836,4285639.0,21.9,2696.14,0.178
+260300,2019,Papua New Guinea,Dem. People's Rep. of Korea,likely error,107.521,7834684.0,13.72,1423.46,0.13
+260300,2019,Papua New Guinea,Philippines,likely error,90.119,13978705.0,6.45,1423.46,0.231
+260300,2020,Papua New Guinea,Philippines,likely error,76.901,21277530.0,3.61,1661.05,0.266
+260300,2020,Papua New Guinea,Dem. People's Rep. of Korea,likely error,60.555,16950516.0,3.57,1661.05,0.212
+260300,2021,Papua New Guinea,Dem. People's Rep. of Korea,likely error,65.148,20785180.0,3.13,2296.89,0.344
+260300,2022,Mexico,Canada,likely error,200.958,3086.0,65128.18,2032.87,0.0
+260300,2022,Papua New Guinea,Dem. People's Rep. of Korea,likely error,80.586,14170100.0,5.69,2032.87,0.202
+260300,2022,Papua New Guinea,Philippines,likely error,41.21,13152000.0,3.13,2032.87,0.188
+260400,2007,Canada,Finland,"unusual price, seen in other years",362.031,56480.0,6409.86,232.89,0.003
+260400,2007,South Africa,Canada,"unusual price, seen in other years",154.871,19628.0,7890.09,232.89,0.001
+260400,2008,Russian Federation,Finland,"unusual price, seen in other years",128.088,5873.0,21809.38,424.12,0.0
+260400,2010,Australia,Canada,"unusual price, seen in other years",351.748,30237.0,11632.94,105.29,0.001
+260400,2010,Finland,Netherlands,"unusual price, seen in other years",101.653,5940.0,17114.7,105.29,0.0
+260400,2011,Australia,China,"unusual price, seen in other years",605.814,287230.0,2109.16,72.08,0.004
+260400,2011,Australia,Canada,"unusual price, seen in other years",380.624,39829.0,9556.53,72.08,0.001
+260400,2011,Finland,Netherlands,likely error,209.253,9509.0,22005.43,72.08,0.0
+260400,2011,South Africa,Finland,"unusual price, seen in other years",172.3,101684.0,1694.47,72.08,0.002
+260400,2011,Canada,Finland,"unusual price, seen in other years",171.457,63305.0,2708.43,72.08,0.001
+260400,2011,Zimbabwe,South Africa,"unusual price, seen in other years",158.116,52936.0,2986.91,72.08,0.001
+260400,2012,Australia,China,"unusual price, seen in other years",633.407,418611.0,1513.12,58.55,0.005
+260400,2012,South Africa,Finland,likely error,324.904,214.0,1516969.35,58.55,0.0
+260400,2012,Australia,Canada,"unusual price, seen in other years",313.923,33480.0,9376.35,58.55,0.0
+260400,2012,Brazil,Finland,"unusual price, seen in other years",112.78,30327.0,3718.78,58.55,0.0
+260400,2013,Australia,China,"unusual price, seen in other years",542.496,371762.0,1459.26,51.86,0.004
+260400,2013,South Africa,Finland,"unusual price, seen in other years",270.058,185369.0,1456.87,51.86,0.002
+260400,2014,South Africa,Finland,"unusual price, seen in other years",381.728,227279.0,1679.55,81.3,0.004
+260400,2015,USA,China,"unusual price, seen in other years",120.376,41081.0,2930.24,62.42,0.001
+260400,2015,South Africa,Botswana,"unusual price, seen in other years",116.082,83727.0,1386.44,62.42,0.002
+260400,2015,USA,Canada,"unusual price, seen in other years",114.925,8638.0,13305.1,62.42,0.0
+260400,2016,Guatemala,Ukraine,likely error,53.696,1371051.0,39.16,852.52,0.112
+260400,2017,Zimbabwe,South Africa,"unusual price, seen in other years",323.104,216025.0,1495.68,66.6,0.005
+260400,2017,USA,Canada,"unusual price, seen in other years",140.382,10955.0,12814.0,66.6,0.0
+260400,2017,Finland,China,"unusual price, seen in other years",101.047,31520.0,3205.8,66.6,0.001
+260400,2018,Australia,China,"unusual price, seen in other years",223.33,152646.0,1463.06,68.81,0.003
+260400,2018,Finland,China,"unusual price, seen in other years",194.267,41465.0,4685.05,68.81,0.001
+260400,2018,Canada,Finland,"unusual price, seen in other years",118.749,85893.0,1382.52,68.81,0.001
+260400,2018,USA,Canada,"unusual price, seen in other years",113.905,12905.0,8826.41,68.81,0.0
+260400,2019,Australia,China,"unusual price, seen in other years",287.971,229277.0,1256.0,57.07,0.003
+260400,2019,Canada,Finland,"unusual price, seen in other years",179.653,149403.0,1202.47,57.07,0.002
+260400,2019,USA,Finland,"unusual price, seen in other years",120.794,9514.0,12696.49,57.07,0.0
+260400,2020,USA,Canada,"unusual price, seen in other years",201.41,15727.0,12806.58,59.27,0.0
+260400,2020,Canada,Finland,"unusual price, seen in other years",144.709,109962.0,1315.99,59.27,0.002
+260400,2021,USA,Canada,"unusual price, seen in other years",245.531,33122.0,7412.93,107.3,0.001
+260400,2021,Finland,China,"unusual price, seen in other years",153.74,46905.0,3277.7,107.3,0.001
+260400,2021,Canada,Finland,"unusual price, seen in other years",129.275,58841.0,2197.01,107.3,0.001
+260400,2021,Switzerland,Canada,"unusual price, seen in other years",110.562,6546.0,16890.61,107.3,0.0
+260400,2022,USA,Canada,"unusual price, seen in other years",323.955,40474.0,8004.06,145.24,0.001
+260400,2022,Finland,China,"unusual price, seen in other years",286.908,37565.0,7637.61,145.24,0.001
+260400,2022,Brazil,Finland,"unusual price, seen in other years",138.969,41378.0,3358.56,145.24,0.001
+260400,2022,Zambia,Switzerland,"unusual price, seen in other years",118.737,36653.0,3239.46,145.24,0.001
+260400,2022,Zambia,China,"unusual price, seen in other years",108.163,33483.0,3230.34,145.24,0.001
+260400,2023,USA,Canada,"unusual price, seen in other years",361.68,74279.0,4869.2,107.13,0.002
+260400,2023,Australia,Canada,"unusual price, seen in other years",143.419,5257.0,27280.8,107.13,0.0
+260400,2023,Finland,Canada,"unusual price, seen in other years",133.115,17271.0,7707.27,107.13,0.001
+260400,2024,Finland,China,"unusual price, seen in other years",322.462,41404.0,7788.27,86.53,0.001
+260400,2024,Zambia,Namibia,"unusual price, seen in other years",238.634,88102.0,2708.62,86.53,0.002
+260400,2024,Brazil,China,"unusual price, seen in other years",119.312,58845.0,2027.58,86.53,0.001
+260400,2024,USA,Canada,"unusual price, seen in other years",117.146,33265.0,3521.57,86.53,0.001
+260400,2024,Namibia,China,"unusual price, seen in other years",102.55,41383.0,2478.11,86.53,0.001
+260400,2024,Zambia,China,"unusual price, seen in other years",102.125,47425.0,2153.42,86.53,0.001
+260500,2013,Indonesia,China,likely error,1.52,76000.0,20.0,1848.69,0.274
+260500,2014,New Caledonia,Japan,likely error,2.02,51078.0,39.54,2055.87,0.206
+260500,2019,Thailand,Rep. of Korea,likely error,0.403,3581.0,112.39,37054.11,0.13
+260500,2019,Indonesia,Philippines,likely error,0.053,4492.0,11.84,37054.11,0.163
+260500,2021,Dem. Rep. of the Congo,United Arab Emirates,likely error,7.325,2152.0,3403.71,141873.3,0.331
+260900,2007,Myanmar,China,likely error,3.224,16036.0,201.07,8476.92,0.23
+260900,2007,USA,Mexico,likely error,2.495,20369.0,122.48,8476.92,0.292
+260900,2014,Sierra Leone,China,"unusual price, seen in other years",236.592,2899262.0,81.6,11178.9,0.981
+260900,2021,Brazil,China,likely error,2.633,14550.0,181.0,17187.68,0.154
+260900,2022,Dem. Rep. of the Congo,China,likely error,11.217,21940.0,511.26,19243.64,0.214
+261100,2007,Sweden,Denmark,likely error,0.01,3152.0,3.15,13256.56,0.132
+261100,2012,Russian Federation,France,likely error,5.072,14617.0,346.95,16644.84,0.347
+261100,2013,Mexico,France,likely error,6.046,62004.0,97.51,15914.7,0.619
+261210,2007,Namibia,Canada,likely error,162.561,477073.0,340.75,110215.31,0.967
+261210,2009,Namibia,Canada,likely error,252.643,177677.0,1421.92,103885.2,0.927
+261210,2012,Kazakhstan,Russian Federation,likely error,0.199,4054.0,49.07,109538.68,0.293
+261210,2016,Madagascar,USA,likely error,4.943,27780.0,177.93,64480.9,0.697
+261210,2017,Iran,China,likely error,0.166,1186.0,140.0,78308.37,0.124
+261210,2020,Peru,China,likely error,3.747,1868.0,2005.42,79828.1,0.282
+261390,2013,Fiji,China,likely error,1.184,71898.0,16.47,11694.26,0.34
+261400,2014,Mozambique,Finland,likely error,13.331,45100344.0,0.3,611.75,0.647
+261400,2014,Mozambique,Mexico,likely error,11.854,18442904.0,0.64,611.75,0.265
+261510,2012,Australia,China,likely error,16.204,257817.0,62.85,2295.99,0.227
+261510,2015,Australia,China,likely error,263.941,12031.0,21937.48,1093.52,0.011
+261590,2007,South Africa,Netherlands,"unusual price, seen in other years",10.705,16176.0,661.82,14467.94,0.146
+261590,2008,South Africa,Italy,"unusual price, seen in other years",19.981,25604.0,780.39,18543.86,0.198
+261590,2008,Australia,Thailand,likely error,11.896,27612.0,430.81,18543.86,0.214
+261590,2008,South Africa,Netherlands,"unusual price, seen in other years",11.422,14608.0,781.95,18543.86,0.113
+261590,2010,Australia,United Kingdom,likely error,44.055,77256.0,570.25,19997.21,0.34
+261590,2010,South Africa,Italy,"unusual price, seen in other years",19.937,23198.0,859.43,19997.21,0.102
+261590,2013,Ukraine,United Kingdom,"unusual price, seen in other years",33.848,30143.0,1122.91,55632.45,0.386
+261590,2013,Sierra Leone,United Kingdom,likely error,11.251,10001.0,1124.98,55632.45,0.128
+261590,2013,Australia,Thailand,likely error,4.452,11359.0,391.97,55632.45,0.146
+261590,2014,Australia,United Kingdom,likely error,10.943,12135.0,901.83,45647.84,0.261
+261590,2014,Australia,Thailand,likely error,3.088,13544.0,228.01,45647.84,0.291
+261590,2015,Sri Lanka,China,"unusual price, seen in other years",7.735,43480.0,177.91,41205.12,0.573
+261590,2015,Australia,Thailand,likely error,2.348,12921.0,181.7,41205.12,0.17
+261590,2016,Australia,Thailand,likely error,3.152,15307.0,205.93,29525.67,0.283
+261590,2016,Sri Lanka,China,"unusual price, seen in other years",1.534,6367.0,240.89,29525.67,0.118
+261590,2016,Mozambique,Malaysia,likely error,1.26,15048.0,83.72,29525.67,0.279
+261590,2017,Kuwait,"Other Asia, nes","unusual price, seen in other years",2.82,4396.0,641.5,38742.01,0.118
+261590,2017,Australia,Thailand,likely error,2.383,6056.0,393.51,38742.01,0.162
+261590,2017,Nigeria,China,likely error,1.784,3914.0,455.82,38742.01,0.105
+261590,2018,Australia,Thailand,likely error,6.074,20716.0,293.21,41590.52,0.373
+261590,2019,Mozambique,Thailand,likely error,6.123,10350.0,591.6,31848.64,0.143
+261590,2019,Australia,Thailand,likely error,2.487,11465.0,216.92,31848.64,0.159
+261590,2020,Australia,Thailand,likely error,20.992,55971.0,375.06,23260.47,0.586
+261590,2021,Australia,Thailand,likely error,26.691,69976.0,381.42,34250.87,0.485
+261590,2022,South Africa,Japan,"unusual price, seen in other years",15.643,6978.0,2241.81,52580.97,0.1
+261590,2022,Australia,Thailand,likely error,4.223,11689.0,361.31,52580.97,0.168
+261590,2023,Australia,Thailand,likely error,7.771,20600.0,377.26,22634.65,0.154
+261590,2023,Mozambique,Saudi Arabia,likely error,2.39,13655.0,175.03,22634.65,0.102
+261590,2023,Mozambique,United Arab Emirates,likely error,2.255,27450.0,82.15,22634.65,0.205
+261590,2024,Mozambique,Thailand,likely error,14.444,17038.0,847.75,32422.5,0.142
+261590,2024,Australia,Thailand,likely error,13.176,33521.0,393.06,32422.5,0.28
+261590,2024,South Africa,China,likely error,3.186,31999.0,99.58,32422.5,0.267
+261610,2007,Dem. People's Rep. of Korea,China,likely error,6.509,146497.0,44.43,158433.05,0.586
+261610,2008,Australia,China,likely error,22.295,16415.0,1358.17,191030.71,0.172
+261610,2008,Dem. People's Rep. of Korea,China,likely error,1.564,23860.0,65.57,191030.71,0.249
+261610,2009,Argentina,Peru,likely error,67.575,16494.0,4097.05,261923.23,0.109
+261610,2009,Honduras,China,likely error,7.695,19750.0,389.62,261923.23,0.13
+261610,2009,Dem. People's Rep. of Korea,China,likely error,1.492,26797.0,55.67,261923.23,0.176
+261610,2010,Argentina,Peru,likely error,173.103,18232.0,9494.32,240206.23,0.068
+261610,2010,Australia,China,likely error,28.74,50556.0,568.48,240206.23,0.188
+261610,2010,Dem. People's Rep. of Korea,China,likely error,4.049,62239.0,65.06,240206.23,0.232
+261610,2011,Guatemala,USA,"unusual price, seen in other years",909.292,313.0,2909008.86,59947.06,0.001
+261610,2011,Rep. of Korea,China,likely error,9.847,60234.0,163.48,59947.06,0.217
+261610,2012,Guatemala,USA,"unusual price, seen in other years",567.332,240.0,2359919.12,29763.91,0.001
+261610,2012,Bolivia (Plurinational State of),Rep. of Korea,"unusual price, seen in other years",109.508,168.0,653422.39,29763.91,0.0
+261610,2012,Mexico,Germany,likely error,15.258,55426.0,275.29,29763.91,0.125
+261610,2013,Guatemala,USA,"unusual price, seen in other years",448.523,253.0,1770607.75,14511.44,0.001
+261610,2013,Russian Federation,China,likely error,39.767,58571.0,678.96,14511.44,0.139
+261610,2013,Belgium,China,likely error,21.02,49626.0,423.56,14511.44,0.118
+261610,2014,Guatemala,USA,"unusual price, seen in other years",357.907,260.0,1376067.1,11134.68,0.001
+261610,2015,Guatemala,USA,"unusual price, seen in other years",303.696,283.0,1072484.75,7899.7,0.0
+261610,2016,Guatemala,USA,"unusual price, seen in other years",231.267,207.0,1114764.23,8240.7,0.001
+261610,2016,Mongolia,China,"unusual price, seen in other years",35.698,90205.0,395.74,8240.7,0.239
+261610,2017,Mexico,Canada,likely error,184.109,281.0,654561.68,6064.69,0.0
+261610,2018,Mexico,Canada,likely error,166.941,236.0,706326.79,6403.75,0.0
+261610,2018,South Africa,Germany,likely error,103.308,30.0,3432375.54,6403.75,0.0
+261610,2019,South Africa,Germany,likely error,395.473,38.0,10436581.88,6417.14,0.0
+261610,2020,South Africa,Germany,likely error,895.704,39.0,22856013.65,7164.67,0.0
+261610,2021,South Africa,Germany,likely error,1013.738,20.0,49888683.17,7609.55,0.0
+261610,2021,Bolivia (Plurinational State of),Rep. of Korea,likely error,138.932,193.0,718523.71,7609.55,0.0
+261610,2024,Bolivia (Plurinational State of),Rep. of Korea,"unusual price, seen in other years",186.322,1492.0,124884.85,5780.15,0.001
+261610,2024,Bolivia (Plurinational State of),Belgium,likely error,128.73,153.0,839715.48,5780.15,0.0
+261610,2024,Bolivia (Plurinational State of),Japan,likely error,122.402,353.0,347139.38,5780.15,0.0
+261690,2007,Greenland,Canada,likely error,42.716,129580.0,329.65,1845245.42,0.297
+261690,2007,Greece,China,likely error,12.988,60645.0,214.17,1845245.42,0.139
+261690,2007,Dem. People's Rep. of Korea,China,likely error,9.844,103805.0,94.84,1845245.42,0.238
+261690,2008,Greenland,Canada,likely error,30.044,105525.0,284.71,2531224.05,0.301
+261690,2008,Chile,Mexico,likely error,20.505,46068.0,445.1,2531224.05,0.131
+261690,2008,Greece,China,likely error,14.904,61533.0,242.21,2531224.05,0.176
+261690,2009,Indonesia,Spain,"unusual price, seen in other years",363.225,12.0,29581019.87,1124638.88,0.0
+261690,2009,United Rep. of Tanzania,China,likely error,105.616,26413.0,3998.63,1124638.88,0.085
+261690,2009,Greece,China,likely error,23.806,89409.0,266.26,1124638.88,0.288
+261690,2009,Kazakhstan,Russian Federation,likely error,18.086,38260.0,472.7,1124638.88,0.123
+261690,2009,Greenland,Canada,likely error,13.165,43349.0,303.7,1124638.88,0.14
+261690,2009,Dem. People's Rep. of Korea,China,likely error,6.983,37234.0,187.55,1124638.88,0.12
+261690,2010,South Africa,Germany,"unusual price, seen in other years",362.82,317.0,1145413.7,8665.98,0.001
+261690,2010,South Africa,United Kingdom,"unusual price, seen in other years",181.925,84.0,2168434.16,8665.98,0.0
+261690,2010,Dem. People's Rep. of Korea,China,"unusual price, seen in other years",11.258,44589.0,252.49,8665.98,0.166
+261690,2011,South Africa,Germany,"unusual price, seen in other years",368.605,638.0,577967.74,16131.15,0.002
+261690,2011,South Africa,United Kingdom,"unusual price, seen in other years",266.562,429.0,621033.87,16131.15,0.001
+261690,2011,Papua New Guinea,Japan,likely error,120.657,7.0,16711491.14,16131.15,0.0
+261690,2011,Mexico,USA,"unusual price, seen in other years",108.929,251.0,434766.44,16131.15,0.001
+261690,2011,Dem. People's Rep. of Korea,China,"unusual price, seen in other years",17.374,59363.0,292.67,16131.15,0.166
+261690,2012,South Africa,Germany,"unusual price, seen in other years",198.349,149.0,1330136.06,13025.81,0.0
+261690,2012,Bulgaria,Belgium,"unusual price, seen in other years",137.969,529.0,260926.38,13025.81,0.001
+261690,2012,Papua New Guinea,Japan,likely error,137.757,4.0,30825037.59,13025.81,0.0
+261690,2012,Bulgaria,Rep. of Korea,"unusual price, seen in other years",107.918,385.0,280170.36,13025.81,0.001
+261690,2012,Dem. People's Rep. of Korea,China,"unusual price, seen in other years",26.189,91571.0,285.99,13025.81,0.145
+261690,2012,Kyrgyzstan,Kazakhstan,likely error,24.976,73319.0,340.65,13025.81,0.116
+261690,2013,South Africa,Germany,"unusual price, seen in other years",194.77,146.0,1334014.49,6501.11,0.0
+261690,2013,South Africa,United Kingdom,"unusual price, seen in other years",188.038,516.0,364144.52,6501.11,0.001
+261690,2013,Bulgaria,Belgium,"unusual price, seen in other years",144.301,625.0,230902.49,6501.11,0.001
+261690,2014,South Africa,Germany,"unusual price, seen in other years",391.783,162.0,2422602.69,5481.73,0.0
+261690,2014,Bulgaria,Germany,"unusual price, seen in other years",278.67,1361.0,204711.41,5481.73,0.001
+261690,2014,South Africa,United Kingdom,"unusual price, seen in other years",109.158,929.0,117448.01,5481.73,0.001
+261690,2014,Romania,China,likely error,16.943,232889.0,72.75,5481.73,0.169
+261690,2015,South Africa,Germany,"unusual price, seen in other years",406.563,477.0,852546.87,5737.9,0.0
+261690,2015,Bulgaria,Germany,"unusual price, seen in other years",278.348,1560.0,178427.88,5737.9,0.002
+261690,2015,South Africa,United Kingdom,"unusual price, seen in other years",101.495,111.0,911382.1,5737.9,0.0
+261690,2016,South Africa,Germany,"unusual price, seen in other years",325.168,1272.0,255634.27,7249.86,0.002
+261690,2016,Bulgaria,Germany,"unusual price, seen in other years",288.115,1419.0,203055.22,7249.86,0.002
+261690,2017,South Africa,Germany,"unusual price, seen in other years",365.355,1985.0,184020.18,6108.81,0.002
+261690,2017,Bulgaria,Germany,"unusual price, seen in other years",299.212,1397.0,214150.77,6108.81,0.001
+261690,2017,Germany,United Kingdom,"unusual price, seen in other years",177.722,109.0,1634980.17,6108.81,0.0
+261690,2018,Bulgaria,Germany,"unusual price, seen in other years",403.468,1478.0,273053.98,3494.25,0.001
+261690,2018,South Africa,Germany,"unusual price, seen in other years",379.193,778.0,487305.54,3494.25,0.0
+261690,2018,South Africa,United Kingdom,"unusual price, seen in other years",103.902,22.0,4685969.33,3494.25,0.0
+261690,2019,Bulgaria,Germany,"unusual price, seen in other years",517.881,1442.0,359023.73,4150.04,0.001
+261690,2019,Canada,Germany,"unusual price, seen in other years",234.966,1722.0,136461.48,4150.04,0.001
+261690,2019,Germany,United Kingdom,"unusual price, seen in other years",167.361,52.0,3226725.34,4150.04,0.0
+261690,2020,Bulgaria,Germany,"unusual price, seen in other years",620.058,1461.0,424464.43,5778.24,0.001
+261690,2020,Canada,Germany,likely error,501.237,26.0,19007847.52,5778.24,0.0
+261690,2020,Germany,United Kingdom,"unusual price, seen in other years",318.493,108.0,2942249.55,5778.24,0.0
+261690,2020,South Africa,United Kingdom,"unusual price, seen in other years",124.732,17.0,7282756.76,5778.24,0.0
+261690,2021,Bulgaria,Germany,"unusual price, seen in other years",812.08,1315.0,617453.72,5844.93,0.001
+261690,2021,South Africa,Germany,"unusual price, seen in other years",489.996,667.0,734185.77,5844.93,0.0
+261690,2021,South Africa,United Kingdom,likely error,329.202,25.0,13010374.98,5844.93,0.0
+261690,2021,Germany,United Kingdom,"unusual price, seen in other years",315.822,84.0,3739793.66,5844.93,0.0
+261690,2021,Finland,Switzerland,likely error,166.954,3.0,57869801.39,5844.93,0.0
+261690,2021,USA,Germany,likely error,108.015,3.0,31891057.57,5844.93,0.0
+261690,2022,South Africa,Germany,"unusual price, seen in other years",1650.178,1336.0,1235347.5,7251.51,0.001
+261690,2022,South Africa,United Kingdom,likely error,620.432,41.0,15057571.18,7251.51,0.0
+261690,2022,Bulgaria,Germany,"unusual price, seen in other years",568.854,1354.0,420174.16,7251.51,0.001
+261690,2022,Germany,United Kingdom,"unusual price, seen in other years",280.294,62.0,4541302.68,7251.51,0.0
+261690,2022,Canada,Germany,likely error,231.117,17.0,13988421.38,7251.51,0.0
+261690,2022,"Other Asia, nes",Japan,likely error,147.554,26.0,5716918.09,7251.51,0.0
+261690,2022,Finland,Switzerland,likely error,146.469,3.0,49266307.1,7251.51,0.0
+261690,2023,South Africa,Germany,"unusual price, seen in other years",1119.013,488.0,2292668.63,5943.1,0.0
+261690,2023,Bulgaria,Germany,"unusual price, seen in other years",785.215,1442.0,544687.44,5943.1,0.001
+261690,2023,South Africa,United Kingdom,"unusual price, seen in other years",460.527,1422.0,323812.5,5943.1,0.001
+261690,2023,Germany,United Kingdom,"unusual price, seen in other years",323.118,81.0,3992363.72,5943.1,0.0
+261690,2023,Ecuador,Canada,likely error,127.793,149.0,858236.42,5943.1,0.0
+261690,2024,South Africa,Germany,likely error,839.375,32.0,26477024.23,4981.26,0.0
+261690,2024,Bulgaria,Germany,likely error,762.049,1188.0,641364.83,4981.26,0.0
+261690,2024,South Africa,United Kingdom,likely error,399.41,39.0,10162325.52,4981.26,0.0
+261690,2024,Germany,United Kingdom,"unusual price, seen in other years",132.606,40.0,3316053.71,4981.26,0.0
+261690,2024,USA,"Other Asia, nes",likely error,100.577,2.0,57081299.66,4981.26,0.0
+262019,2009,USA,Mexico,likely error,0.056,95934.0,0.58,855.3,0.179
+262019,2010,USA,Mexico,likely error,0.042,64482.0,0.65,1173.79,0.156
+262021,2007,Gibraltar,Spain,likely error,0.152,5295.0,28.64,1278.4,0.482
+262021,2008,Nicaragua,Netherlands,likely error,0.002,1696.0,0.98,842.79,0.188
+262021,2010,Germany,Belgium,likely error,0.009,2361.0,3.93,917.73,0.212
+262021,2011,Germany,Belgium,likely error,0.014,2696.0,5.16,2495.69,0.516
+262021,2012,Netherlands,Germany,likely error,0.002,806.0,2.35,461.58,0.151
+262021,2013,Norway,Denmark,likely error,0.029,394.0,74.49,6535.96,0.127
+262021,2017,Ghana,Burkina Faso,likely error,0.228,327518.0,0.7,544.59,0.999
+262021,2018,Germany,Czechia,likely error,0.035,50215.0,0.7,876.7,0.762
+262021,2018,United Kingdom,USA,likely error,0.01,15002.0,0.7,876.7,0.228
+262021,2019,Belgium,Netherlands,likely error,0.212,3503.0,60.44,694503.83,0.854
+262021,2022,USA,Mexico,likely error,0.068,57.0,1203.13,90217.28,0.43
+262021,2022,Belgium,Greece,likely error,0.065,50.0,1299.82,90217.28,0.38
+262021,2022,USA,United Kingdom,likely error,0.041,13.0,3054.41,90217.28,0.102
+262021,2023,Netherlands,Belgium,likely error,0.225,187.0,1200.98,120616.16,0.639
+262021,2023,USA,Mexico,likely error,0.05,31.0,1623.5,120616.16,0.105
+262021,2024,Canada,Japan,likely error,0.042,216.0,194.52,18714.29,0.666
+262029,2019,Netherlands,Rep. of Korea,likely error,0.235,47041.0,5.0,914.67,0.116
+262029,2020,Netherlands,Rep. of Korea,likely error,0.447,89438.0,5.0,1120.4,0.186
+262029,2021,Netherlands,Rep. of Korea,likely error,0.209,37926.0,5.52,1065.69,0.121
+262029,2022,South Africa,Lesotho,likely error,0.165,24786.0,6.64,1432.87,0.107
+262030,2007,Japan,Singapore,"unusual price, seen in other years",5.942,466555.0,12.74,2052.78,0.506
+262030,2008,Oman,United Arab Emirates,"unusual price, seen in other years",8.98,122236.0,73.47,2475.17,0.121
+262030,2008,Japan,Singapore,"unusual price, seen in other years",7.062,490639.0,14.39,2475.17,0.487
+262030,2009,Japan,Singapore,"unusual price, seen in other years",4.538,366382.0,12.39,1617.65,0.46
+262030,2010,Japan,Singapore,"unusual price, seen in other years",3.497,291010.0,12.02,2119.14,0.459
+262030,2011,Japan,Singapore,"unusual price, seen in other years",2.812,304867.0,9.22,2463.0,0.393
+262030,2012,Australia,Canada,"unusual price, seen in other years",167.948,575.0,292047.98,2682.09,0.001
+262030,2012,Oman,United Arab Emirates,"unusual price, seen in other years",6.434,91197.0,70.55,2682.09,0.181
+262030,2013,Australia,Canada,"unusual price, seen in other years",154.458,775.0,199313.57,2700.81,0.002
+262030,2013,Oman,United Arab Emirates,"unusual price, seen in other years",6.624,112052.0,59.12,2700.81,0.225
+262030,2014,Spain,Japan,likely error,117.932,418.0,282134.66,3051.12,0.001
+262030,2014,Australia,Canada,"unusual price, seen in other years",113.628,721.0,157495.31,3051.12,0.002
+262030,2014,Oman,United Arab Emirates,"unusual price, seen in other years",4.669,90806.0,51.42,3051.12,0.207
+262030,2015,Australia,Canada,"unusual price, seen in other years",131.208,882.0,148686.29,1858.01,0.001
+262030,2015,Japan,Singapore,"unusual price, seen in other years",2.749,308515.0,8.91,1858.01,0.393
+262030,2016,Australia,Canada,"unusual price, seen in other years",175.456,775.0,226477.57,1675.97,0.001
+262030,2016,Japan,Singapore,"unusual price, seen in other years",2.64,272583.0,9.69,1675.97,0.249
+262030,2016,Japan,Malaysia,likely error,0.877,265641.0,3.3,1675.97,0.243
+262030,2017,Australia,Canada,"unusual price, seen in other years",114.77,370.0,310421.61,2063.69,0.0
+262030,2017,Japan,Singapore,"unusual price, seen in other years",2.059,210100.0,9.8,2063.69,0.21
+262030,2018,Australia,Rep. of Korea,"unusual price, seen in other years",169.06,527.0,321073.99,2037.69,0.001
+262030,2018,Japan,Singapore,"unusual price, seen in other years",1.912,191600.0,9.98,2037.69,0.224
+262030,2018,Indonesia,Philippines,likely error,1.157,85943.0,13.46,2037.69,0.1
+262030,2019,Australia,Rep. of Korea,"unusual price, seen in other years",166.198,471.0,352514.27,1986.16,0.0
+262030,2019,Japan,United Arab Emirates,"unusual price, seen in other years",4.324,260125.0,16.62,1986.16,0.212
+262030,2019,Japan,Singapore,"unusual price, seen in other years",2.231,219205.0,10.18,1986.16,0.178
+262030,2019,Indonesia,Philippines,likely error,1.649,132128.0,12.48,1986.16,0.108
+262030,2020,Australia,Rep. of Korea,"unusual price, seen in other years",118.056,338.0,349690.95,2047.32,0.0
+262030,2020,Australia,Canada,"unusual price, seen in other years",106.14,299.0,354710.29,2047.32,0.0
+262030,2020,Japan,United Arab Emirates,"unusual price, seen in other years",5.228,266767.0,19.6,2047.32,0.265
+262030,2021,Australia,Canada,"unusual price, seen in other years",131.321,377.0,348495.05,3045.31,0.0
+262030,2021,Australia,Rep. of Korea,"unusual price, seen in other years",104.302,288.0,362415.42,3045.31,0.0
+262030,2021,Japan,United Arab Emirates,"unusual price, seen in other years",3.506,214209.0,16.37,3045.31,0.244
+262030,2022,Australia,Canada,"unusual price, seen in other years",155.379,336.0,462217.37,3351.35,0.0
+262030,2022,Australia,Rep. of Korea,"unusual price, seen in other years",118.646,296.0,401313.82,3351.35,0.0
+262030,2022,Japan,United Arab Emirates,likely error,4.689,374016.0,12.54,3351.35,0.323
+262030,2022,Japan,Singapore,"unusual price, seen in other years",1.605,164235.0,9.77,3351.35,0.142
+262030,2023,Australia,Canada,"unusual price, seen in other years",183.92,331.0,555539.51,3289.66,0.0
+262030,2023,Australia,Rep. of Korea,"unusual price, seen in other years",109.756,234.0,470004.12,3289.66,0.0
+262030,2023,Oman,United Arab Emirates,"unusual price, seen in other years",7.876,121615.0,64.76,3289.66,0.12
+262030,2023,Japan,United Arab Emirates,likely error,2.76,310851.0,8.88,3289.66,0.307
+262030,2023,Japan,Singapore,"unusual price, seen in other years",1.139,109570.0,10.4,3289.66,0.108
+262030,2024,Australia,Rep. of Korea,"unusual price, seen in other years",542.22,716.0,756797.17,8753.1,0.001
+262040,2008,Azerbaijan,Georgia,"unusual price, seen in other years",1.934,43190.0,44.77,1018.95,0.102
+262040,2024,Italy,Denmark,"unusual price, seen in other years",1.515,69917.0,21.67,995.81,0.102
+262060,2010,USA,Canada,"unusual price, seen in other years",0.006,289.0,21.48,2782.11,0.101
+262060,2012,Portugal,Belgium,likely error,0.033,5005.0,6.6,2944.34,0.329
+262060,2014,India,Qatar,likely error,0.025,95.0,263.33,11501.57,0.225
+262060,2015,USA,Canada,"unusual price, seen in other years",0.009,1090.0,7.82,1151.06,0.189
+262060,2016,France,Switzerland,likely error,0.014,185.0,73.8,18191.26,0.187
+262060,2016,Thailand,Switzerland,likely error,0.011,205.0,55.7,18191.26,0.207
+262060,2017,USA,Canada,"unusual price, seen in other years",0.009,1167.0,7.7,1661.24,0.167
+262060,2018,USA,Canada,likely error,0.012,1553.0,7.75,5125.39,0.525
+262060,2019,South Africa,Lesotho,likely error,0.014,178.0,76.82,25904.28,0.244
+262060,2019,Singapore,Switzerland,likely error,0.006,122.0,52.98,25904.28,0.168
+262060,2019,France,Switzerland,likely error,0.0,180.0,1.66,25904.28,0.248
+262060,2020,Spain,France,likely error,0.059,151.0,391.95,23146.61,0.325
+262060,2020,Poland,Latvia,"unusual price, seen in other years",0.007,110.0,60.03,23146.61,0.236
+262060,2021,South Africa,Botswana,likely error,0.033,521.0,63.86,23968.24,0.585
+262060,2021,South Africa,Netherlands,likely error,0.002,159.0,11.86,23968.24,0.179
+262060,2022,South Africa,Botswana,likely error,0.048,849.0,56.35,11916.78,0.283
+262060,2022,USA,Canada,likely error,0.006,802.0,7.7,11916.78,0.268
+262060,2022,South Africa,Netherlands,likely error,0.006,523.0,10.83,11916.78,0.174
+262060,2023,USA,Canada,likely error,0.014,1855.0,7.46,21911.58,0.616
+262060,2023,South Africa,Netherlands,likely error,0.005,448.0,10.23,21911.58,0.149
+262060,2024,China,Malaysia,likely error,0.322,802.0,401.0,19033.64,0.297
+262060,2024,South Africa,Netherlands,likely error,0.009,790.0,11.69,19033.64,0.292
+262060,2024,USA,Canada,likely error,0.007,712.0,9.32,19033.64,0.263
+262091,2007,Australia,Rep. of Korea,likely error,0.069,691.0,100.0,10677.45,0.217
+262091,2008,India,Singapore,likely error,0.048,1092.0,43.84,3460.3,0.292
+262091,2008,Singapore,Malaysia,"unusual price, seen in other years",0.039,972.0,40.63,3460.3,0.26
+262091,2009,Venezuela,Canada,likely error,0.031,3486.0,8.79,830.87,0.439
+262091,2010,China,Canada,likely error,0.097,7621.0,12.79,2848.42,0.776
+262091,2011,Kazakhstan,Ukraine,"unusual price, seen in other years",0.42,3271.0,128.5,1194534.82,0.396
+262091,2011,USA,Canada,likely error,0.325,2165.0,149.95,1194534.82,0.262
+262091,2011,Singapore,Malaysia,likely error,0.058,1050.0,55.68,1194534.82,0.127
+262091,2012,Algeria,Spain,likely error,0.368,1208.0,304.74,405424.74,0.206
+262091,2012,Kazakhstan,Ukraine,"unusual price, seen in other years",0.314,1503.0,208.81,405424.74,0.256
+262091,2012,USA,Canada,likely error,0.278,656.0,424.27,405424.74,0.112
+262091,2012,Algeria,India,likely error,0.212,694.0,306.17,405424.74,0.118
+262091,2013,Ecuador,Japan,likely error,0.842,633.0,1329.81,423161.42,0.102
+262091,2013,Algeria,Spain,likely error,0.486,1643.0,295.71,423161.42,0.265
+262091,2013,Kazakhstan,Ukraine,"unusual price, seen in other years",0.209,1066.0,195.67,423161.42,0.172
+262091,2014,Japan,Belgium,likely error,6.492,2770.0,2343.62,367335.0,0.409
+262091,2014,China,New Zealand,likely error,0.108,883.0,122.66,367335.0,0.13
+262091,2015,Japan,Belgium,likely error,4.072,4201.0,969.2,6271357.41,0.361
+262091,2015,India,Qatar,likely error,0.232,5236.0,44.35,6271357.41,0.449
+262091,2016,India,Qatar,"unusual price, seen in other years",0.068,1714.0,39.48,1358.87,0.118
+262091,2017,India,New Zealand,"unusual price, seen in other years",0.285,4969.0,57.28,5938.8,0.454
+262091,2017,India,Kenya,"unusual price, seen in other years",0.105,1260.0,83.52,5938.8,0.115
+262091,2018,France,Belgium,likely error,0.524,30726.0,17.04,2810.69,0.897
+262091,2019,Rep. of Korea,Canada,likely error,0.003,354.0,7.54,4618.51,0.156
+262091,2020,Netherlands,South Africa,likely error,0.046,2032.0,22.78,351875.66,0.538
+262091,2020,India,Kenya,likely error,0.046,504.0,90.62,351875.66,0.133
+262091,2021,Germany,Belgium,likely error,0.684,379.0,1805.55,237324.52,0.113
+262091,2021,Japan,Viet Nam,likely error,0.35,395.0,886.79,237324.52,0.118
+262091,2021,Australia,Rep. of Korea,likely error,0.078,1022.0,76.3,237324.52,0.305
+262091,2021,Japan,"Other Asia, nes",likely error,0.063,945.0,66.56,237324.52,0.282
+262091,2022,Australia,Rep. of Korea,likely error,0.162,1573.0,103.24,12357.35,0.358
+262091,2022,Japan,Rep. of Korea,likely error,0.015,591.0,25.13,12357.35,0.135
+280450,2009,India,"Other Asia, nes",likely error,1.104,261.0,4228.73,168169.27,0.111
+280450,2011,USA,Malaysia,likely error,5.122,421.0,12158.91,299491.58,0.13
+280450,2012,Türkiye,Iran,likely error,1.003,1656.0,605.92,184710.9,0.367
+280450,2013,Türkiye,Iran,likely error,0.896,1584.0,565.64,135000.0,0.369
+280450,2014,Türkiye,Iran,likely error,0.227,484.0,468.78,122516.91,0.139
+280450,2017,Germany,Czechia,likely error,0.198,722.0,273.82,58000.0,0.126
+280450,2022,France,Spain,likely error,0.465,1063.0,437.07,87581.13,0.156
+280450,2023,France,Spain,likely error,0.381,594.0,641.57,92647.39,0.12
+280450,2024,France,Spain,likely error,0.494,866.0,570.79,80639.7,0.157
+280461,2009,China,India,likely error,25.243,14641.0,1724.16,78575.73,0.136
+280461,2010,China,India,likely error,62.033,26961.0,2300.86,57609.65,0.157
+280461,2011,China,India,likely error,62.27,22836.0,2726.81,57536.88,0.112
+280461,2015,China,Bahrain,likely error,10.77,100285.0,107.4,20359.57,0.232
+280480,2008,USA,Honduras,likely error,0.793,401.0,1975.97,150842.69,0.108
+280480,2008,China,Netherlands,likely error,0.312,432.0,723.28,150842.69,0.116
+280480,2009,Namibia,Malaysia,"unusual price, seen in other years",0.396,1197.0,331.21,20475.55,0.298
+280480,2009,China,Netherlands,likely error,0.065,592.0,109.86,20475.55,0.147
+280480,2010,China,USA,likely error,1.1,627.0,1754.56,142837.72,0.111
+280480,2010,Namibia,Malaysia,"unusual price, seen in other years",0.737,2146.0,343.7,142837.72,0.379
+280480,2011,China,India,"unusual price, seen in other years",1.198,802.0,1494.15,149713.74,0.2
+280480,2011,China,USA,likely error,1.088,634.0,1715.38,149713.74,0.158
+280480,2015,Namibia,Malaysia,"unusual price, seen in other years",1.586,135754.0,11.68,3298.37,0.959
+280480,2016,USA,Honduras,"unusual price, seen in other years",1.983,954.0,2078.19,110462.48,0.156
+280480,2016,China,USA,"unusual price, seen in other years",1.45,668.0,2169.04,110462.48,0.109
+280480,2016,China,India,"unusual price, seen in other years",1.157,623.0,1856.61,110462.48,0.102
+280480,2016,Namibia,"China, Hong Kong SAR","unusual price, seen in other years",0.407,1061.0,383.43,110462.48,0.174
+280480,2017,China,Netherlands,likely error,2.58,2345.0,1100.0,87992.4,0.319
+280480,2017,China,USA,"unusual price, seen in other years",1.358,794.0,1710.19,87992.4,0.108
+280480,2018,China,USA,likely error,1.354,865.0,1565.57,126476.32,0.222
+280480,2018,China,India,"unusual price, seen in other years",0.762,606.0,1258.15,126476.32,0.155
+280480,2018,China,Netherlands,likely error,0.618,530.0,1167.05,126476.32,0.136
+280480,2019,Malaysia,New Zealand,"unusual price, seen in other years",0.66,727.0,908.73,122243.57,0.202
+280480,2019,China,India,"unusual price, seen in other years",0.561,537.0,1045.55,122243.57,0.149
+280480,2020,China,USA,"unusual price, seen in other years",0.806,471.0,1711.3,100790.0,0.166
+280480,2020,China,India,"unusual price, seen in other years",0.442,444.0,995.08,100790.0,0.156
+280480,2021,China,USA,"unusual price, seen in other years",1.384,785.0,1763.57,110281.38,0.174
+280480,2021,China,India,"unusual price, seen in other years",0.853,724.0,1177.43,110281.38,0.16
+280480,2021,Netherlands,Bulgaria,"unusual price, seen in other years",0.351,574.0,611.79,110281.38,0.127
+280480,2022,China,USA,"unusual price, seen in other years",1.556,774.0,2009.42,103120.68,0.186
+280480,2022,China,India,"unusual price, seen in other years",1.279,1079.0,1185.88,103120.68,0.259
+280480,2023,China,USA,"unusual price, seen in other years",1.234,644.0,1915.95,96774.4,0.203
+280480,2023,China,India,"unusual price, seen in other years",0.74,818.0,904.3,96774.4,0.257
+280490,2007,Netherlands,United Kingdom,likely error,0.479,1068.0,448.19,53411.71,0.152
+280490,2009,India,Thailand,likely error,0.029,5156.0,5.57,43022.33,0.512
+280490,2010,Brazil,United Kingdom,likely error,2.73,1092.0,2499.95,66449.86,0.154
+280519,2009,Italy,Germany,likely error,1.26,1202.0,1047.87,42510.84,0.109
+280519,2010,Australia,Indonesia,likely error,0.679,1940.0,349.82,36608.52,0.157
+280519,2010,Norway,Nigeria,likely error,0.352,2340.0,150.48,36608.52,0.189
+280519,2011,India,Bahamas,"unusual price, seen in other years",42.309,68905.0,614.02,30665.28,0.83
+280519,2013,Australia,Indonesia,likely error,0.678,1352.0,501.32,38336.99,0.127
+280519,2014,Jordan,Kuwait,"unusual price, seen in other years",1.087,2700.0,402.47,42002.05,0.203
+280519,2015,South Africa,Kenya,"unusual price, seen in other years",2.65,1666.0,1590.4,52701.71,0.143
+280519,2016,Rep. of Korea,Malaysia,likely error,4.798,10613.0,452.13,57504.62,0.515
+280519,2017,South Africa,Kenya,"unusual price, seen in other years",3.577,2138.0,1672.82,67356.68,0.231
+280519,2018,Qatar,Sudan,"unusual price, seen in other years",2.164,1303.0,1661.06,82109.72,0.129
+280519,2018,South Africa,Kenya,"unusual price, seen in other years",1.9,1258.0,1511.1,82109.72,0.125
+280519,2020,Nigeria,Germany,"unusual price, seen in other years",0.43,1241.0,346.84,83582.57,0.171
+280519,2021,China,Lao People's Dem. Rep.,"unusual price, seen in other years",2.71,1681.0,1612.1,73100.33,0.156
+280519,2022,China,Lao People's Dem. Rep.,likely error,2.715,1518.0,1788.7,171337.18,0.111
+280519,2022,Mexico,USA,likely error,1.218,4457.0,273.39,171337.18,0.327
+280519,2023,Nigeria,United Kingdom,"unusual price, seen in other years",7.745,5045.0,1535.35,272113.66,0.288
+280519,2023,China,Lao People's Dem. Rep.,likely error,2.864,1991.0,1438.84,272113.66,0.114
+280519,2023,Mexico,USA,likely error,0.266,3018.0,87.99,272113.66,0.173
+280519,2024,Nigeria,United Kingdom,"unusual price, seen in other years",2.525,2894.0,872.49,121675.45,0.312
+280530,2012,Australia,Malaysia,"unusual price, seen in other years",6.006,2116.0,2837.82,80258.29,0.153
+281610,2011,Greece,Thailand,likely error,0.071,20060.0,3.54,2255.14,0.108
+281700,2008,Mexico,Viet Nam,likely error,0.401,100100.0,4.0,2372.43,0.145
+281700,2012,USA,Saudi Arabia,likely error,123.2,102.0,1212433.22,2002.15,0.0
+281820,2013,Australia,Oman,likely error,151.67,15796.0,9601.51,332.84,0.0
+281820,2015,Australia,Oman,likely error,112.549,8447.0,13324.87,327.67,0.0
+281910,2020,Trinidad and Tobago,Belgium,likely error,6.992,137286.0,50.93,2654.81,0.631
+281910,2022,Türkiye,Canada,likely error,1.796,17170.0,104.58,3528.51,0.174
+281910,2023,Türkiye,Canada,likely error,1.112,37301.0,29.82,3385.65,0.329
+281910,2023,Germany,Canada,likely error,0.169,11845.0,14.28,3385.65,0.104
+281990,2019,Papua New Guinea,China,likely error,4.897,28306.0,173.01,3529.42,0.259
+282010,2008,Spain,United Kingdom,likely error,0.532,36071.0,14.75,1632.45,0.179
+282010,2017,Myanmar,Thailand,"unusual price, seen in other years",0.576,20947.0,27.49,1717.22,0.102
+282010,2018,Myanmar,Thailand,"unusual price, seen in other years",1.61,40672.0,39.59,1800.55,0.186
+282010,2019,Myanmar,Thailand,"unusual price, seen in other years",3.126,62606.0,49.94,1805.41,0.252
+282010,2020,Myanmar,Thailand,"unusual price, seen in other years",1.827,41495.0,44.04,1695.48,0.177
+282090,2023,Rep. of Korea,India,likely error,2.389,70424.0,33.92,914.3,0.239
+282200,2009,Czechia,Slovakia,likely error,0.115,2635.0,43.74,29163.39,0.144
+282300,2018,New Zealand,Japan,likely error,2.986,52500.0,56.88,3152.58,0.13
+282490,2024,France,Spain,likely error,0.674,6018.0,112.02,2532.25,0.136
+282520,2009,Switzerland,Germany,likely error,0.179,2041.0,87.93,7318.2,0.126
+282520,2018,Canada,China,likely error,44.489,96570.0,460.69,14794.41,0.599
+282530,2022,South Africa,Mozambique,likely error,8.557,86010.0,99.49,17690.46,0.704
+282540,2016,Belgium,Viet Nam,likely error,0.591,4005.0,147.68,10525.93,0.165
+282540,2019,"Other Asia, nes",Thailand,likely error,0.265,1966.0,134.72,13996.38,0.127
+282540,2020,France,Belgium,likely error,0.411,2613.0,157.41,14742.53,0.147
+282540,2021,France,Belgium,likely error,0.941,6741.0,139.53,19278.37,0.235
+282540,2024,"Other Asia, nes",Thailand,likely error,1.513,3697.0,409.33,16691.97,0.103
+282550,2020,Japan,Canada,likely error,0.114,15263.0,7.46,6387.2,0.179
+282550,2021,Japan,Canada,likely error,0.454,56899.0,7.99,8903.39,0.382
+282550,2021,Norway,Canada,likely error,0.133,16673.0,7.99,8903.39,0.112
+282630,2018,Bahrain,Switzerland,likely error,0.472,26204.0,18.0,1073.31,0.186
+282731,2007,Netherlands,Germany,likely error,1.853,72476.0,25.57,564.95,0.175
+282731,2017,Netherlands,Germany,likely error,1.893,111064.0,17.05,372.66,0.182
+282731,2019,USA,Canada,likely error,3.219,57012.0,56.47,1314.07,0.116
+282731,2019,Netherlands,Germany,likely error,1.85,76601.0,24.16,1314.07,0.155
+282741,2009,Portugal,Spain,likely error,0.36,8308.0,43.28,4145.93,0.436
+283324,2009,South Africa,Spain,likely error,0.282,7766.0,36.33,3732.06,0.101
+283529,2015,Senegal,Poland,"unusual price, seen in other years",2.413,26843.0,89.9,2144.31,0.111
+283529,2019,Jordan,Saudi Arabia,likely error,3.285,67643.0,48.56,2302.13,0.251
+283990,2013,United Arab Emirates,India,likely error,13.371,285155.0,46.89,1777.77,0.513
+283990,2014,Kenya,United Rep. of Tanzania,likely error,111.402,1165.0,95633.93,2412.34,0.002
+283990,2014,United Arab Emirates,India,likely error,13.076,329114.0,39.73,2412.34,0.543
+283990,2015,United Arab Emirates,India,likely error,8.128,273833.0,29.68,1529.0,0.513
+283990,2016,Norway,India,likely error,2.256,28588.0,78.91,1606.71,0.107
+283990,2018,United Arab Emirates,India,likely error,3.667,115876.0,31.65,1920.41,0.34
+283990,2022,United Arab Emirates,India,likely error,7.728,284422.0,27.17,2019.89,0.548
+283990,2023,United Arab Emirates,India,likely error,1.669,72453.0,23.04,1966.32,0.247
+283990,2024,United Arab Emirates,India,likely error,0.895,38495.0,23.26,1784.35,0.138
+284020,2008,China,Zimbabwe,likely error,0.213,10725.0,19.9,2189.89,0.142
+284030,2010,Antigua and Barbuda,Nigeria,likely error,0.192,14618.0,13.12,1072.17,0.204
+284150,2016,Saudi Arabia,India,likely error,0.197,1500.0,131.11,3621.94,0.104
+284169,2010,France,Spain,likely error,0.76,1669.0,455.46,18880.35,0.193
+284169,2018,Rep. of Korea,Malaysia,likely error,0.166,1605.0,103.31,9719.29,0.157
+284170,2019,Lao People's Dem. Rep.,Viet Nam,likely error,58.88,213107.0,276.29,16104.1,0.937
+284170,2020,Lao People's Dem. Rep.,Viet Nam,likely error,12.426,48261.0,257.48,13638.59,0.753
+284310,2008,Germany,Egypt,"unusual price, seen in other years",5.472,100.0,54903.92,3621522.9,0.144
+284310,2008,Germany,Luxembourg,likely error,0.115,86.0,1334.34,3621522.9,0.125
+284310,2010,Belgium,Luxembourg,likely error,0.208,382.0,545.32,1357376.12,0.436
+284310,2011,Italy,Slovakia,"unusual price, seen in other years",31.89,1027.0,31053.32,1140071.26,0.435
+284310,2011,Netherlands,United Kingdom,likely error,1.792,280.0,6388.62,1140071.26,0.119
+284310,2013,Netherlands,USA,likely error,0.054,78.0,696.98,1150452.96,0.105
+284310,2014,"Other Asia, nes",Viet Nam,likely error,0.097,112.0,866.55,791838.42,0.116
+284310,2015,Bulgaria,Greece,likely error,0.216,117.0,1842.5,1037450.82,0.151
+284310,2017,Philippines,India,likely error,0.97,5464.0,177.61,748368.15,0.602
+284310,2017,Philippines,Indonesia,likely error,0.355,1988.0,178.55,748368.15,0.219
+284310,2018,Philippines,India,"unusual price, seen in other years",0.85,1582.0,537.5,841959.47,0.305
+284310,2018,Bulgaria,Spain,likely error,0.502,1049.0,478.01,841959.47,0.202
+284310,2018,Philippines,Indonesia,likely error,0.4,1488.0,268.9,841959.47,0.287
+284310,2019,Austria,Italy,likely error,0.039,80.0,487.42,1688839.88,0.12
+284310,2020,Philippines,India,likely error,0.093,496.0,187.58,2811670.52,0.332
+284310,2020,Philippines,Pakistan,likely error,0.075,403.0,185.96,2811670.52,0.27
+284310,2021,France,Italy,likely error,1.55,73.0,21118.91,2526569.4,0.117
+284310,2023,Romania,Italy,likely error,3.769,260.0,14496.51,6523802.26,0.203
+284310,2023,Romania,Hungary,likely error,0.912,680.0,1342.16,6523802.26,0.532
+284310,2024,Romania,Hungary,likely error,0.66,505.0,1307.35,797951.88,0.549
+284321,2011,United Kingdom,Egypt,likely error,0.359,170.0,2117.4,561726.51,0.1
+284321,2012,Czechia,Austria,likely error,0.32,180.0,1777.16,583105.37,0.127
+284321,2018,Denmark,Belgium,likely error,0.091,119.0,767.78,321983.15,0.117
+284321,2020,South Africa,China,likely error,0.611,828.0,738.4,359139.92,0.454
+284321,2022,Italy,Czechia,likely error,0.23,260.0,883.76,465776.0,0.163
+284321,2023,USA,Canada,likely error,4.498,544.0,8272.31,479898.9,0.365
+284321,2024,USA,Canada,"unusual price, seen in other years",4.889,282.0,17357.75,555573.79,0.179
+284321,2024,France,Italy,likely error,1.785,188.0,9482.25,555573.79,0.119
+284329,2007,United Kingdom,Poland,likely error,0.752,1061.0,708.61,1473924.26,0.498
+284329,2009,Nigeria,Saudi Arabia,"unusual price, seen in other years",0.306,184.0,1661.47,323909.7,0.178
+284329,2011,Sweden,Sudan (...2011),likely error,0.087,154.0,561.0,672240.53,0.13
+284329,2012,USA,Belgium,likely error,0.924,105.0,8808.81,592562.58,0.102
+284329,2012,India,France,likely error,0.228,134.0,1697.76,592562.58,0.131
+284329,2013,United Kingdom,Belgium,likely error,0.215,82.0,2628.98,523556.83,0.128
+284329,2014,United Rep. of Tanzania,China,likely error,0.616,150.0,4103.86,405805.34,0.173
+284329,2015,Spain,Côte d'Ivoire,likely error,0.247,130.0,1898.68,375007.44,0.13
+284329,2016,Japan,Malaysia,likely error,2.128,337.0,6320.54,389781.13,0.183
+284329,2016,Spain,Côte d'Ivoire,likely error,0.821,403.0,2036.22,389781.13,0.219
+284329,2017,Japan,Malaysia,likely error,2.594,169.0,15322.14,386729.25,0.123
+284329,2017,India,Indonesia,likely error,0.465,156.0,2982.85,386729.25,0.113
+284329,2018,India,Indonesia,likely error,0.49,163.0,3013.45,388071.94,0.127
+284329,2019,India,Indonesia,likely error,0.608,188.0,3232.02,348801.38,0.162
+284329,2020,Malaysia,China,likely error,1.19,345.0,3448.71,449084.89,0.203
+284329,2020,Saudi Arabia,Malaysia,likely error,0.933,284.0,3286.44,449084.89,0.167
+284329,2021,Netherlands,Belgium,likely error,4.031,214.0,18853.06,849987.27,0.15
+284329,2022,Netherlands,Belgium,likely error,3.773,306.0,12333.17,475554.44,0.152
+284329,2022,Saudi Arabia,Malaysia,likely error,1.296,432.0,2999.79,475554.44,0.214
+284329,2023,Italy,France,likely error,0.725,146.0,4953.43,467498.46,0.122
+284329,2024,Netherlands,Belgium,likely error,2.737,246.0,11120.28,620503.88,0.244
+284390,2007,Germany,Belgium,likely error,37.042,190.0,194955.48,6692681.68,0.112
+284390,2007,Singapore,Malaysia,likely error,4.017,196.0,20539.44,6692681.68,0.115
+284390,2008,USA,India,likely error,39.847,192.0,207377.6,7691559.82,0.124
+284390,2009,Poland,Slovakia,likely error,0.109,313.0,349.35,5060704.73,0.249
+284390,2012,Türkiye,China,likely error,0.04,204.0,197.92,14361448.82,0.169
+284390,2013,"Other Asia, nes",Malaysia,likely error,0.117,210.0,556.29,15631629.11,0.175
+284390,2016,Viet Nam,Bangladesh,"unusual price, seen in other years",0.876,186.0,4708.25,5022787.88,0.158
+284390,2017,Viet Nam,Bangladesh,"unusual price, seen in other years",1.048,228.0,4602.65,4464428.09,0.137
+284390,2021,China,Singapore,likely error,3.293,121.0,27192.1,24352794.52,0.122
+284420,2008,United Kingdom,Spain,likely error,529.956,23088.0,22953.28,1462285.19,0.733
+284420,2008,Netherlands,United Kingdom,likely error,109.952,0.0,12216871555.56,1462285.19,0.0
+284420,2010,United Kingdom,Spain,likely error,625.48,31429.0,19901.23,1462376.83,0.792
+284420,2012,United Kingdom,Spain,likely error,523.91,30016.0,17454.31,1528771.73,0.797
+284420,2015,USA,Mexico,likely error,119.804,2.0,63590170.91,1148188.11,0.0
+284420,2016,Japan,France,likely error,87.31,2807.0,31102.17,1234939.16,0.364
+284420,2017,USA,Mexico,likely error,124.797,2.0,69602296.71,1032582.98,0.0
+284430,2007,France,Russian Federation,"unusual price, seen in other years",2.227,9427.0,236.26,12548.32,0.294
+284430,2007,Germany,Russian Federation,"unusual price, seen in other years",1.876,4632.0,404.91,12548.32,0.144
+284430,2007,Netherlands,Russian Federation,"unusual price, seen in other years",1.745,4543.0,384.13,12548.32,0.142
+284430,2008,France,Russian Federation,"unusual price, seen in other years",2.377,9027.0,263.3,7816.42,0.259
+284430,2008,Netherlands,Russian Federation,"unusual price, seen in other years",1.424,3721.0,382.79,7816.42,0.107
+284430,2010,France,Netherlands,likely error,28.493,4818.0,5914.1,131990.16,0.194
+284430,2010,Germany,France,likely error,14.715,5305.0,2773.5,131990.16,0.213
+284430,2010,Netherlands,France,likely error,2.472,3897.0,634.42,131990.16,0.157
+284430,2010,France,Russian Federation,likely error,1.207,5142.0,234.68,131990.16,0.207
+284430,2011,Netherlands,France,likely error,2.306,5729.0,402.51,51088.19,0.344
+284430,2012,Netherlands,France,likely error,3.169,7732.0,409.83,42708.74,0.481
+284430,2014,Netherlands,France,"unusual price, seen in other years",1.253,2880.0,434.91,16050.82,0.257
+284430,2015,France,Netherlands,likely error,4.981,2520.0,1976.32,106858.16,0.141
+284430,2015,Netherlands,France,likely error,3.184,7421.0,429.05,106858.16,0.415
+284430,2015,Denmark,United Kingdom,likely error,0.048,1899.0,25.16,106858.16,0.106
+284430,2016,United Kingdom,Russian Federation,"unusual price, seen in other years",2.583,7011.0,368.42,18141.8,0.326
+284430,2016,Netherlands,France,"unusual price, seen in other years",1.768,4193.0,421.69,18141.8,0.195
+284430,2016,Slovakia,Italy,likely error,1.571,3127.0,502.39,18141.8,0.145
+284430,2017,United Kingdom,Russian Federation,likely error,9.059,23730.0,381.74,1105220.23,0.604
+284430,2017,Niger,Russian Federation,likely error,1.812,4467.0,405.66,1105220.23,0.114
+284430,2020,Germany,Russian Federation,"unusual price, seen in other years",2.073,8795.0,235.64,4910.69,0.527
+284430,2021,Netherlands,United Kingdom,likely error,0.005,920.0,5.35,16387.48,0.113
+284430,2022,Slovakia,Hungary,likely error,2.828,1135.0,2491.62,96656.31,0.159
+284430,2022,Spain,Portugal,likely error,2.119,1320.0,1604.62,96656.31,0.185
+284430,2022,Netherlands,United Kingdom,likely error,0.014,950.0,14.94,96656.31,0.133
+284430,2023,Spain,Portugal,likely error,2.698,2025.0,1332.52,172727.73,0.372
+284430,2023,Slovakia,Hungary,likely error,1.664,1106.0,1504.31,172727.73,0.203
+284430,2024,Italy,Spain,likely error,1.563,336.0,4657.52,481125.92,0.115
+284430,2024,Spain,Portugal,likely error,0.991,649.0,1526.48,481125.92,0.224
+284430,2024,Slovakia,Hungary,likely error,0.911,639.0,1426.19,481125.92,0.22
+284430,2024,Portugal,Spain,likely error,0.388,345.0,1123.01,481125.92,0.119
+284610,2019,Malaysia,China,"unusual price, seen in other years",2.548,4772.0,533.9,13533.12,0.135
+284610,2020,Malaysia,China,"unusual price, seen in other years",1.803,4448.0,405.29,18449.09,0.141
+284610,2021,Malaysia,France,"unusual price, seen in other years",3.85,4940.0,779.44,17958.55,0.136
+284610,2023,Malaysia,France,"unusual price, seen in other years",3.688,5952.0,619.71,14401.78,0.151
+284610,2024,China,"Other Asia, nes",likely error,2.533,3667.0,690.64,19277.19,0.114
+284690,2008,Japan,Thailand,likely error,259.761,302.0,860980.06,23572.15,0.005
+284690,2016,Russian Federation,Estonia,"unusual price, seen in other years",6.065,5951.0,1019.22,41714.63,0.126
+284690,2017,Myanmar,China,likely error,12.396,19958.0,621.1,25949.57,0.246
+284690,2019,Turkmenistan,Benin,likely error,1.266,27500.0,46.04,24090.54,0.236
+284690,2024,Türkiye,Benin,likely error,2.151,40700.0,52.85,18434.03,0.24
+310310,2023,Singapore,Papua New Guinea,likely error,1.809,1557460.0,1.16,408.64,0.202
+380110,2017,China,Malaysia,likely error,193.058,2047.0,94333.56,4315.86,0.003
+380110,2021,China,Malaysia,likely error,347.946,2644.0,131582.23,6335.76,0.004
+380110,2024,China,Malaysia,likely error,354.894,3352.0,105873.67,4964.63,0.004
+380190,2008,Russian Federation,Ukraine,likely error,0.758,23143.0,32.77,5204.85,0.102
+380190,2016,United Arab Emirates,China,"unusual price, seen in other years",3.279,24424.0,134.27,7781.81,0.153
+380190,2022,Russian Federation,Kazakhstan,"unusual price, seen in other years",8.111,41282.0,196.48,5940.87,0.13
+380190,2023,Russian Federation,Kazakhstan,"unusual price, seen in other years",6.91,37563.0,183.96,6510.44,0.108
+710610,2007,Australia,New Zealand,likely error,4.204,973.0,4319.66,355921.13,0.17
+710610,2007,Germany,United Kingdom,likely error,1.302,665.0,1956.74,355921.13,0.116
+710610,2009,USA,Dominican Rep.,likely error,0.653,872.0,748.65,474243.65,0.188
+710691,2011,United Arab Emirates,Kuwait,likely error,10.851,7558.0,1435.7,1131937.65,0.193
+710691,2014,China,India,likely error,1146.895,317864.0,3608.13,630733.68,0.836
+710691,2014,"Other Asia, nes",India,likely error,217.0,18484.0,11740.08,630733.68,0.049
+710692,2009,USA,Dominican Rep.,likely error,6.08,1817.0,3346.53,411166.2,0.104
+710692,2011,USA,Costa Rica,likely error,6.587,2319.0,2840.12,1022373.47,0.133
+710692,2012,USA,Costa Rica,likely error,5.307,2886.0,1839.11,907687.3,0.154
+710692,2012,Sweden,Finland,likely error,3.311,2532.0,1307.62,907687.3,0.135
+710692,2013,USA,Costa Rica,likely error,5.026,2524.0,1991.36,717165.77,0.162
+710692,2014,Russian Federation,India,likely error,11.588,3016.0,3842.54,604461.51,0.177
+710692,2014,USA,Costa Rica,likely error,3.763,1823.0,2064.06,604461.51,0.107
+710692,2024,Armenia,Russian Federation,likely error,153.174,2.0,73570637.85,734342.07,0.0
+710692,2024,China,India,likely error,0.829,1950.0,425.29,734342.07,0.136
+710700,2007,Australia,Rep. of Korea,likely error,2.596,3961.0,655.43,146881.9,0.803
+710700,2008,Chile,Singapore,likely error,0.138,219.0,629.72,190798.53,0.184
+710700,2009,Syria,Jordan,likely error,0.092,226.0,408.26,153046.94,0.253
+710700,2009,Syria,Saudi Arabia,likely error,0.08,90.0,892.02,153046.94,0.101
+710700,2010,Syria,Jordan,likely error,0.32,704.0,454.56,207856.55,0.446
+710700,2012,Spain,United Kingdom,likely error,0.789,1297.0,608.19,217781.15,0.515
+710700,2014,Spain,United Kingdom,likely error,0.893,1556.0,574.02,186564.9,0.609
+710700,2015,Spain,United Kingdom,likely error,0.816,1376.0,593.43,168282.33,0.557
+710700,2016,Spain,United Kingdom,likely error,1.954,2066.0,946.04,187519.36,0.668
+710700,2017,Spain,United Kingdom,likely error,2.419,2275.0,1063.13,194948.61,0.707
+710700,2018,Spain,United Kingdom,likely error,1.943,2482.0,782.57,203549.08,0.659
+710700,2020,Spain,United Kingdom,likely error,0.62,1406.0,441.18,225472.97,0.575
+710700,2022,Sweden,Italy,likely error,0.184,157.0,1172.16,229074.82,0.13
+710700,2023,USA,United Arab Emirates,likely error,0.042,108.0,387.06,198740.04,0.109
+710700,2024,Germany,Hungary,likely error,0.543,135.0,4021.86,240570.58,0.137
+711011,2009,Rep. of Korea,USA,likely error,3.361,72.0,46629.64,38876759.32,0.148
+711011,2010,United Kingdom,Slovakia,likely error,60.335,349.0,172744.28,49999044.45,0.518
+711011,2011,Poland,United Kingdom,likely error,8.115,64.0,125892.27,54406784.55,0.143
+711011,2012,Singapore,Japan,likely error,27.327,59.0,465346.51,49536708.21,0.118
+711011,2012,Finland,France,likely error,4.939,106.0,46385.45,49536708.21,0.214
+711011,2013,Singapore,Japan,likely error,53.376,69.0,775267.35,47069456.85,0.173
+711019,2007,Austria,Bulgaria,likely error,0.437,66.0,6577.13,38856523.81,0.145
+711019,2007,Rep. of Korea,Poland,likely error,0.369,178.0,2072.65,38856523.81,0.388
+711019,2008,Slovakia,Latvia,likely error,13.524,46.0,292945.85,39252882.66,0.161
+711019,2009,Italy,Slovakia,likely error,1.968,580.0,3391.7,34629308.79,0.642
+711019,2011,USA,United Kingdom,likely error,21.162,41.0,517802.17,52512062.09,0.112
+711019,2011,South Africa,Rep. of Korea,likely error,0.296,100.0,2963.41,52512062.09,0.274
+711019,2013,South Africa,Switzerland,likely error,48.554,28.0,1704438.73,44152381.6,0.108
+711019,2013,Russian Federation,Belarus,likely error,17.517,29.0,598616.17,44152381.6,0.111
+711019,2013,Estonia,Finland,likely error,0.185,35.0,5345.48,44152381.6,0.131
+711019,2016,Poland,United Kingdom,likely error,12.468,59.0,212232.31,30270903.5,0.168
+711019,2016,"Other Asia, nes",USA,likely error,10.794,49.0,218806.75,30270903.5,0.141
+711019,2018,"Other Asia, nes",USA,likely error,1.498,95.0,15780.84,27219725.54,0.289
+711019,2019,Portugal,Spain,likely error,5.252,28.0,187676.09,26897473.43,0.102
+711019,2024,USA,Mexico,likely error,35.544,36.0,989730.99,30434672.76,0.15
+711021,2009,United Kingdom,Cyprus,likely error,77.946,4849.0,16074.85,8393315.61,0.923
+711021,2014,South Africa,India,likely error,13.385,55.0,243878.1,25043156.54,0.116
+711021,2014,Malaysia,Indonesia,likely error,0.347,78.0,4457.04,25043156.54,0.164
+711021,2022,Germany,Belgium,likely error,320.719,0.0,1653192412.37,67412350.45,0.0
+711029,2008,Denmark,Czechia,likely error,0.082,47.0,1743.79,13118851.53,0.356
+711029,2010,Thailand,USA,likely error,0.094,13.0,6979.89,15222936.89,0.106
+711029,2014,Lao People's Dem. Rep.,Thailand,likely error,0.241,121.0,2000.0,24473400.46,0.445
+711029,2015,Russian Federation,Armenia,likely error,0.212,11.0,18622.91,22793518.79,0.106
+711029,2018,Switzerland,United Kingdom,likely error,312.773,0.0,5585231160.71,33196609.58,0.001
+711029,2019,Switzerland,United Kingdom,likely error,505.63,0.0,12640757300.0,48503631.62,0.0
+711029,2024,Switzerland,"China, Hong Kong SAR",likely error,252.336,0.0,50467178600.0,31572382.78,0.0
+711031,2009,Thailand,Malaysia,likely error,0.347,24.0,14337.48,55085721.07,0.344
+711031,2010,Thailand,Malaysia,likely error,0.84,62.0,13555.58,74202808.51,0.46
+711031,2010,Thailand,Singapore,likely error,0.185,22.0,8430.63,74202808.51,0.163
+711031,2011,Thailand,Malaysia,likely error,0.554,34.0,16061.46,66398082.61,0.435
+711031,2012,Finland,France,likely error,0.64,16.0,38883.73,41397197.28,0.228
+711031,2012,Finland,Germany,likely error,0.159,13.0,12279.26,41397197.28,0.18
+711039,2007,Saudi Arabia,Oman,"unusual price, cannot be checked",1.56,5.0,312063.4,107507257.42,0.389
+711039,2008,United Kingdom,Czechia,likely error,1.593,4.0,377742.47,134829223.05,0.129
+711039,2008,Germany,United Kingdom,likely error,0.328,9.0,36230.96,134829223.05,0.276
+711039,2008,Thailand,Sri Lanka,likely error,0.014,3.0,4133.02,134829223.05,0.102
+711039,2009,Thailand,Austria,likely error,0.403,12.0,32585.52,37858341.8,0.279
+711039,2009,Pakistan,United Kingdom,likely error,0.272,6.0,49507.82,37858341.8,0.124
+711039,2009,Rep. of Korea,Viet Nam,likely error,0.154,5.0,28910.17,37858341.8,0.12
+711039,2010,Singapore,USA,likely error,0.095,10.0,9160.64,67036441.06,0.346
+711039,2011,United Arab Emirates,Iran,"unusual price, seen in other years",4.196,4.0,1059580.81,57555647.1,0.159
+711039,2013,Germany,United Kingdom,likely error,0.518,9.0,57148.06,30746907.73,0.448
+711039,2014,USA,India,likely error,2.431,3.0,767217.49,33574274.93,0.128
+711039,2015,Germany,United Kingdom,likely error,0.299,9.0,32697.77,30544661.26,0.159
+711039,2015,United Kingdom,Germany,likely error,0.249,31.0,8158.91,30544661.26,0.532
+711039,2016,Luxembourg,United Kingdom,likely error,1.111,54.0,20692.5,20205854.51,0.669
+711039,2016,United Kingdom,Luxembourg,likely error,0.188,10.0,18917.23,20205854.51,0.124
+711039,2017,China,United Kingdom,likely error,0.033,3.0,12696.38,27266212.12,0.185
+711039,2017,United Kingdom,Spain,likely error,0.003,2.0,1688.16,27266212.12,0.127
+711039,2018,China,Malaysia,"unusual price, seen in other years",10.461,4.0,2806867.72,62392027.78,0.395
+711039,2020,United Kingdom,Malaysia,"unusual price, seen in other years",10.095,1.0,7195558.8,158465959.33,0.108
+711039,2020,Germany,Denmark,likely error,0.041,3.0,16539.2,158465959.33,0.192
+711039,2021,Germany,Denmark,likely error,0.091,3.0,34261.79,508299595.11,0.189
+711039,2023,USA,Dominican Rep.,likely error,0.468,2.0,190883.72,219380092.27,0.269
+711041,2010,Trinidad and Tobago,USA,likely error,0.257,11.0,22940.53,9173165.26,0.101
+711041,2011,Singapore,Indonesia,likely error,0.151,16.0,9469.9,11893495.15,0.158
+711041,2012,Singapore,Indonesia,"unusual price, seen in other years",0.194,17.0,11550.17,8970086.26,0.206
+711041,2013,Singapore,Indonesia,"unusual price, seen in other years",0.171,13.0,13022.3,6120269.51,0.135
+711041,2014,Singapore,Indonesia,likely error,0.184,18.0,10228.08,8769204.61,0.171
+711041,2016,Ireland,United Kingdom,likely error,0.753,11.0,65820.69,4904940.81,0.142
+711041,2017,Thailand,Lao People's Dem. Rep.,likely error,0.527,245.0,2147.29,7043352.43,0.66
+711041,2020,Germany,France,likely error,2.142,54.0,40006.7,13950246.66,0.412
+711041,2024,Germany,France,likely error,0.191,16.0,12226.32,39052004.86,0.15
+711049,2008,Ireland,United Kingdom,likely error,0.152,15.0,10417.51,13986020.59,0.434
+711049,2009,Philippines,Malaysia,likely error,0.01,14.0,693.25,5102322.94,0.238
+711049,2009,China,Malaysia,likely error,0.004,7.0,615.44,5102322.94,0.118
+711049,2010,China,Malaysia,likely error,0.01,8.0,1326.92,7313653.72,0.123
+711049,2011,Singapore,Germany,likely error,0.586,14.0,41792.04,11998653.06,0.153
+711049,2011,Italy,Bosnia Herzegovina,likely error,0.023,25.0,938.19,11998653.06,0.268
+711049,2016,South Africa,Namibia,likely error,0.006,7.0,827.94,10607239.53,0.174
+711049,2018,Rep. of Korea,United Arab Emirates,likely error,0.091,5.0,19959.44,10311393.26,0.114
+711100,2007,Czechia,Netherlands,likely error,0.497,71.0,6994.68,2197479.7,0.174
+711100,2007,Italy,Türkiye,likely error,0.397,143.0,2777.46,2197479.7,0.35
+711100,2008,Czechia,Netherlands,likely error,0.342,236.0,1450.05,1972558.85,0.555
+711100,2008,China,Dominican Rep.,likely error,0.007,51.0,142.13,1972558.85,0.119
+711100,2009,"China, Hong Kong SAR",China,likely error,1.172,52.0,22743.62,8458163.64,0.198
+711100,2009,United Kingdom,Ireland,likely error,0.395,119.0,3315.76,8458163.64,0.458
+711100,2010,"China, Hong Kong SAR",China,likely error,1.429,65.0,21893.19,4945730.86,0.194
+711100,2010,China,Nigeria,likely error,0.021,54.0,378.22,4945730.86,0.162
+711100,2011,Czechia,Slovakia,likely error,48.921,12429.0,3936.11,290960904.92,0.609
+711100,2011,Czechia,Germany,likely error,36.481,7698.0,4738.75,290960904.92,0.377
+711100,2012,Japan,Malaysia,"unusual price, seen in other years",182.169,13.0,13827935.25,299800325.96,0.001
+711100,2012,Czechia,Germany,likely error,153.237,15653.0,9789.85,299800325.96,0.914
+711100,2014,Czechia,Germany,likely error,40.657,1894.0,21470.67,10063145.34,0.257
+711100,2014,Egypt,Ukraine,likely error,0.525,5200.0,101.04,10063145.34,0.707
+711100,2015,Germany,Czechia,likely error,3.872,33.0,116516.47,10165620.46,0.143
+711100,2016,Poland,Czechia,likely error,1.72,27.0,63494.59,20096958.51,0.113
+711100,2016,Belgium,Germany,likely error,0.146,54.0,2716.17,20096958.51,0.224
+711100,2017,Slovakia,Poland,likely error,0.092,37.0,2469.66,18581382.62,0.108
+711100,2018,Slovakia,Poland,"unusual price, seen in other years",0.98,425.0,2305.13,12457953.04,0.614
+711100,2019,Slovakia,Czechia,"unusual price, seen in other years",1.022,773.0,1322.55,2790158.5,0.217
+711100,2019,Slovakia,Poland,"unusual price, seen in other years",0.904,1627.0,555.65,2790158.5,0.456
+711100,2020,Slovakia,Austria,likely error,1.276,867.0,1472.0,15632800.37,0.249
+711100,2020,Slovakia,Czechia,likely error,0.838,668.0,1253.66,15632800.37,0.192
+711100,2020,Slovakia,Poland,likely error,0.714,800.0,892.23,15632800.37,0.23
+711100,2021,Papua New Guinea,"China, Hong Kong SAR",likely error,27.404,72.0,382597.4,49846180.16,0.249
+711100,2022,Germany,Italy,likely error,1.901,92.0,20660.96,43488888.27,0.112
+711100,2022,Germany,Netherlands,likely error,1.208,558.0,2165.6,43488888.27,0.678
+711100,2023,Germany,Netherlands,likely error,1.437,1023.0,1404.41,52294904.24,0.8
+711100,2024,Germany,Netherlands,likely error,0.479,423.0,1134.04,13405027.71,0.622
+711230,2007,Dominican Rep.,USA,likely error,1.264,4292.0,294.39,503844.04,0.241
+711230,2007,China,USA,likely error,1.159,8809.0,131.59,503844.04,0.495
+711230,2008,Germany,Sweden,likely error,4.466,859.0,5199.12,392781.28,0.152
+711230,2010,United Kingdom,Japan,likely error,173.033,2.0,77872733.57,607579.94,0.0
+711230,2010,United Kingdom,China,likely error,108.141,3.0,39801682.74,607579.94,0.0
+711230,2010,Ireland,Viet Nam,likely error,0.523,1010.0,517.58,607579.94,0.158
+711230,2011,Mexico,Belgium,likely error,50.957,3441.0,14806.68,685780.56,0.184
+711230,2011,Czechia,Germany,likely error,1.108,2269.0,488.22,685780.56,0.121
+711230,2012,Mexico,Belgium,likely error,60.081,5616.0,10698.87,543439.07,0.376
+711230,2012,Belgium,Spain,"unusual price, seen in other years",17.699,1878.0,9423.42,543439.07,0.126
+711230,2012,Czechia,Poland,likely error,0.596,1828.0,325.99,543439.07,0.122
+711230,2013,Canada,United Kingdom,"unusual price, seen in other years",191.778,23.0,8503051.79,222391.85,0.001
+711230,2013,Mexico,Belgium,"unusual price, seen in other years",52.599,4981.0,10560.21,222391.85,0.313
+711230,2014,USA,Canada,likely error,2.473,14837.0,166.7,6390470.61,0.486
+711230,2015,Canada,United Kingdom,"unusual price, seen in other years",348.46,47.0,7453699.34,307668.03,0.003
+711230,2015,Germany,Czechia,likely error,3.755,4869.0,771.18,307668.03,0.305
+711230,2016,Germany,Czechia,likely error,1.448,5775.0,250.68,404629.47,0.358
+711230,2017,Germany,Czechia,likely error,16.656,8906.0,1870.2,487366.55,0.377
+711230,2018,Germany,Czechia,likely error,8.776,7535.0,1164.66,146031.76,0.213
+711230,2018,Philippines,Japan,likely error,0.762,13310.0,57.28,146031.76,0.376
+711230,2019,Czechia,Japan,likely error,268.101,2869.0,93439.33,5693808.28,0.063
+711230,2019,Belgium,Germany,likely error,106.861,609.0,175475.0,5693808.28,0.013
+711230,2019,Germany,Czechia,likely error,18.158,11822.0,1535.94,5693808.28,0.259
+711230,2019,Philippines,Japan,likely error,3.904,19588.0,199.31,5693808.28,0.43
+711230,2020,United Kingdom,Netherlands,likely error,18.251,8324.0,2192.54,344906.42,0.373
+711230,2020,Philippines,Japan,likely error,0.968,2457.0,394.09,344906.42,0.11
+711230,2020,Slovenia,Czechia,likely error,0.162,2281.0,71.19,344906.42,0.102
+711230,2021,USA,United Kingdom,"unusual price, seen in other years",1348.963,14.0,99605899.43,3389291.44,0.0
+711230,2021,Germany,Czechia,likely error,96.958,14871.0,6519.95,3389291.44,0.307
+711230,2021,Philippines,Japan,likely error,7.72,16724.0,461.61,3389291.44,0.345
+711230,2022,USA,United Kingdom,"unusual price, seen in other years",476.135,44.0,10810194.48,401574.7,0.003
+711230,2022,Slovakia,Czechia,"unusual price, seen in other years",5.236,3871.0,1352.75,401574.7,0.228
+711230,2023,USA,United Kingdom,"unusual price, seen in other years",351.289,19.0,18436510.23,564669.98,0.0
+711230,2023,France,Rep. of Korea,likely error,21.052,4609.0,4567.59,564669.98,0.105
+711230,2023,Slovakia,Czechia,likely error,3.421,4601.0,743.47,564669.98,0.104
+711230,2023,Japan,Rep. of Korea,likely error,2.804,16711.0,167.79,564669.98,0.379
+711230,2024,France,Rep. of Korea,likely error,16.354,4285.0,3816.48,168252.17,0.168
+711230,2024,USA,Rep. of Korea,likely error,4.701,2956.0,1590.09,168252.17,0.116
+711230,2024,Slovenia,Czechia,"unusual price, seen in other years",0.391,2644.0,147.94,168252.17,0.104
+711292,2007,USA,Japan,likely error,243.014,6.0,40022028.99,369368.51,0.0
+711292,2007,USA,South Africa,likely error,70.167,7265.0,9658.19,369368.51,0.266
+711292,2008,USA,Japan,likely error,395.197,3.0,132571792.35,733594.48,0.0
+711292,2008,Japan,"China, Hong Kong SAR","unusual price, seen in other years",210.72,6.0,37548124.91,733594.48,0.0
+711292,2008,"China, Hong Kong SAR",Switzerland,"unusual price, seen in other years",208.343,5.0,43010538.81,733594.48,0.0
+711292,2008,Japan,Switzerland,"unusual price, seen in other years",133.354,2.0,53750189.84,733594.48,0.0
+711292,2008,USA,Canada,likely error,27.806,2547.0,10918.15,733594.48,0.129
+711292,2010,Japan,"China, Hong Kong SAR","unusual price, seen in other years",154.118,3.0,44235896.1,357068.77,0.0
+711292,2010,Japan,United Kingdom,likely error,151.286,20.0,7535669.8,357068.77,0.001
+711292,2011,Japan,"China, Hong Kong SAR","unusual price, seen in other years",215.052,4.0,48228852.21,496905.99,0.0
+711292,2011,USA,Singapore,"unusual price, seen in other years",206.447,4.0,56762925.76,496905.99,0.0
+711292,2012,Canada,United Kingdom,likely error,275.16,26.0,10645301.92,398198.86,0.001
+711292,2012,USA,Singapore,"unusual price, seen in other years",217.597,4.0,50010917.03,398198.86,0.0
+711292,2012,Japan,United Kingdom,likely error,195.312,7.0,26418512.51,398198.86,0.0
+711292,2012,Japan,"China, Hong Kong SAR","unusual price, seen in other years",121.426,2.0,55445828.77,398198.86,0.0
+711292,2013,USA,Singapore,"unusual price, seen in other years",211.023,5.0,45206397.6,432512.68,0.0
+711292,2013,Japan,United Kingdom,likely error,137.842,11.0,12041722.11,432512.68,0.0
+711292,2015,USA,Belgium,likely error,12.542,28599.0,438.56,192544.41,0.483
+711292,2016,USA,Japan,likely error,164.293,1.0,257110325.51,339092.09,0.0
+711292,2017,Belgium,Singapore,"unusual price, seen in other years",114.968,4.0,29854114.78,260231.61,0.0
+711292,2017,Qatar,USA,likely error,112.903,4.0,30580503.25,260231.61,0.0
+711292,2017,Singapore,USA,likely error,100.518,5.0,21108275.93,260231.61,0.0
+711292,2018,South Africa,Belgium,likely error,331.918,18284.0,18153.89,372743.96,0.373
+711292,2018,USA,Belgium,likely error,254.235,6.0,40470403.69,372743.96,0.0
+711292,2018,France,Singapore,"unusual price, seen in other years",129.552,10.0,13511883.81,372743.96,0.0
+711292,2018,Singapore,USA,likely error,129.359,13.0,10263302.6,372743.96,0.0
+711292,2019,South Africa,Belgium,likely error,295.69,9.0,34733990.37,346100.08,0.0
+711292,2019,USA,Belgium,likely error,209.496,14.0,14779283.39,346100.08,0.0
+711292,2019,France,Singapore,"unusual price, seen in other years",130.887,8.0,17363609.84,346100.08,0.0
+711292,2020,USA,Germany,likely error,610.464,120.0,5099010.12,214664.32,0.002
+711292,2020,France,Singapore,"unusual price, seen in other years",176.167,5.0,34926115.19,214664.32,0.0
+711292,2020,Switzerland,Italy,likely error,124.068,2.0,52749935.8,214664.32,0.0
+711292,2021,USA,Germany,likely error,1860.494,142.0,13137038.76,455333.04,0.003
+711292,2021,USA,Japan,likely error,1344.006,11.0,125163566.21,455333.04,0.0
+711292,2021,USA,United Kingdom,likely error,370.624,3.0,137319050.39,455333.04,0.0
+711292,2021,France,Singapore,"unusual price, seen in other years",320.027,5.0,59595424.21,455333.04,0.0
+711292,2021,Switzerland,Italy,likely error,124.939,3.0,49796272.62,455333.04,0.0
+711292,2021,Belarus,Russian Federation,"unusual price, seen in other years",102.87,1.0,103595188.32,455333.04,0.0
+711292,2022,France,Singapore,"unusual price, seen in other years",303.174,7.0,46406621.15,380478.96,0.0
+711292,2022,Switzerland,Italy,likely error,104.558,2.0,43475349.27,380478.96,0.0
+711292,2023,USA,Japan,likely error,575.267,3.0,169545362.51,406659.5,0.0
+711292,2023,France,Singapore,"unusual price, seen in other years",188.704,4.0,49515725.27,406659.5,0.0
+711299,2007,"Other Asia, nes",United Kingdom,likely error,103.094,1.0,80104404.82,135434.06,0.0
+711299,2008,USA,United Kingdom,likely error,200.554,73.0,2738689.59,135607.57,0.0
+711299,2010,Japan,United Kingdom,likely error,122.263,33.0,3760783.33,162070.4,0.0
+711299,2010,USA,Japan,likely error,115.896,14777.0,7842.79,162070.4,0.099
+711299,2011,USA,Japan,likely error,165.343,17091.0,9674.17,206099.98,0.077
+711299,2011,Sweden,United Kingdom,likely error,72.86,22805.0,3194.92,206099.98,0.102
+711299,2013,United Kingdom,Switzerland,likely error,112.944,6.0,17472777.85,88441.79,0.0
+711299,2014,USA,Japan,likely error,280.038,57854.0,4840.39,112930.36,0.169
+711299,2014,Rep. of Korea,United Kingdom,likely error,124.692,3.0,35697822.22,112930.36,0.0
+711299,2015,Ecuador,China,likely error,60.866,60698.0,1002.76,115280.69,0.162
+711299,2016,Ecuador,China,likely error,39.725,44767.0,887.37,155902.79,0.103
+711299,2017,Canada,Norway,likely error,137.342,17.0,8189722.48,117634.42,0.0
+711299,2019,Canada,Norway,likely error,338.074,26.0,12914915.08,150240.37,0.0
+711299,2019,Netherlands,Japan,"unusual price, seen in other years",112.804,19631.0,5746.36,150240.37,0.04
+711299,2019,"Other Asia, nes",Japan,likely error,109.492,16763.0,6531.56,150240.37,0.034
+711299,2019,Germany,Belgium,likely error,108.062,14464.0,7470.92,150240.37,0.029
+711299,2020,USA,Canada,likely error,221.325,21952.0,10082.3,203020.33,0.047
+711299,2020,USA,Japan,likely error,219.31,26505.0,8274.4,203020.33,0.056
+711299,2020,"Other Asia, nes",Japan,likely error,127.372,16395.0,7769.07,203020.33,0.035
+711299,2021,Canada,Norway,likely error,575.988,21.0,27746401.13,234947.54,0.0
+711299,2021,"Other Asia, nes",Japan,likely error,186.925,19050.0,9812.54,234947.54,0.043
+711299,2021,Netherlands,Germany,"unusual price, seen in other years",156.738,21954.0,7139.52,234947.54,0.05
+711299,2021,Germany,Belgium,likely error,152.469,13654.0,11166.89,234947.54,0.031
+711299,2021,Netherlands,Japan,likely error,120.98,29119.0,4154.64,234947.54,0.066
+711299,2021,Switzerland,United Kingdom,likely error,118.975,25.0,4732317.33,234947.54,0.0
+711299,2022,Canada,Norway,likely error,485.018,19.0,26062225.36,331243.79,0.0
+711299,2022,Netherlands,Germany,"unusual price, seen in other years",163.157,25167.0,6482.87,331243.79,0.081
+711299,2023,Canada,Norway,"unusual price, seen in other years",323.604,17.0,19522456.26,435265.46,0.0
+711299,2023,Germany,Belgium,likely error,164.665,10943.0,15047.78,435265.46,0.042
+711299,2023,Saudi Arabia,Germany,likely error,157.165,11.0,13817920.17,435265.46,0.0
+711299,2023,Netherlands,Germany,likely error,103.567,21686.0,4775.68,435265.46,0.083
+711299,2024,Germany,Belgium,likely error,152.238,8820.0,17261.3,417348.25,0.038
+711299,2024,Netherlands,Germany,"unusual price, seen in other years",142.338,15812.0,9001.84,417348.25,0.069
+711299,2024,Spain,Belgium,likely error,65.167,25605.0,2545.11,417348.25,0.111
+720219,2010,Germany,Egypt,likely error,2.359,180905.0,13.04,2021.0,0.203
+720219,2013,Norway,Egypt,likely error,3.022,450621.0,6.71,1465.49,0.384
+720221,2014,China,"Other Asia, nes",likely error,104.411,669.0,156176.82,1472.11,0.0
+720229,2013,Norway,Egypt,likely error,0.306,67452.0,4.54,2093.17,0.129
+720280,2011,Australia,Germany,likely error,0.041,1000.0,40.66,37280.31,0.102
+720292,2007,South Africa,China,likely error,5.581,6683.0,835.1,28252.59,0.149
+720292,2009,China,Trinidad and Tobago,likely error,0.221,10355.0,21.32,21729.91,0.326
+720292,2018,New Zealand,Switzerland,"unusual price, seen in other years",19.807,9307.0,2128.24,55116.49,0.149
+720292,2019,New Zealand,Switzerland,"unusual price, seen in other years",17.986,11667.0,1541.65,39837.05,0.216
+720293,2009,Germany,United Kingdom,likely error,4.997,9484.0,526.9,24105.57,0.128
+720293,2014,Netherlands,Spain,likely error,10.702,17886.0,598.33,26063.78,0.135
+740312,2023,China,United Arab Emirates,likely error,0.36,1745.0,206.18,8569.88,0.129
+740319,2010,Indonesia,Japan,likely error,807.112,1452.0,555867.72,7839.4,0.004
+740319,2011,Indonesia,Japan,likely error,1314.3,1466.0,896650.49,9862.76,0.006
+740319,2012,Indonesia,Japan,likely error,346.103,289.0,1198064.5,8477.63,0.001
+740319,2012,Slovakia,Germany,likely error,105.276,144.0,732251.9,8477.63,0.001
+740319,2018,Zambia,Switzerland,likely error,33.04,169786.0,194.6,6553.94,0.143
+740329,2017,Zambia,Luxembourg,likely error,9.573,634819.0,15.08,6472.45,0.756
+740400,2010,United Rep. of Tanzania,Switzerland,likely error,138.876,568.0,244513.32,4740.12,0.0
+740610,2021,China,Singapore,likely error,157.451,47.0,3377616.81,14000.58,0.001
+740610,2024,USA,Malaysia,likely error,11.566,18117.0,638.44,13483.91,0.236
+740710,2015,United Arab Emirates,India,likely error,119.528,26.0,4637736.39,6937.04,0.0
+740710,2016,United Arab Emirates,India,likely error,118.734,87.0,1360065.28,6030.03,0.0
+740729,2010,Russian Federation,Egypt,likely error,20.05,202901.0,98.82,11396.14,0.719
+740729,2017,Bulgaria,Czechia,likely error,3.835,87173.0,43.99,11976.23,0.543
+740822,2021,Australia,New Zealand,likely error,0.409,1809.0,226.18,20567.84,0.168
+740822,2024,Australia,New Zealand,likely error,0.722,1916.0,376.81,21079.86,0.196
+740829,2013,Singapore,"China, Hong Kong SAR",likely error,0.2,12928.0,15.5,10948.04,0.166
+740939,2024,Angola,China,likely error,0.763,1000.0,762.9,19302.36,0.101
+741022,2010,"China, Hong Kong SAR",Malaysia,likely error,1.539,14797.0,103.99,15849.67,0.554
+741022,2022,Australia,Malaysia,likely error,6.327,4916.0,1287.04,31265.78,0.171
+741022,2024,Japan,Philippines,likely error,169.083,194.0,872713.98,5848.61,0.002
+750511,2017,USA,Mexico,likely error,0.141,475.0,295.81,26477.6,0.292
+750511,2020,Italy,Saudi Arabia,likely error,0.593,528.0,1122.98,22588.87,0.205
+750511,2023,Spain,Italy,likely error,1.842,1681.0,1096.25,37606.61,0.31
+750511,2023,United Arab Emirates,Saudi Arabia,likely error,1.667,970.0,1718.69,37606.61,0.179
+750521,2016,Malaysia,Pakistan,likely error,0.096,296.0,323.79,20397.77,0.103
+750521,2023,Belgium,Malaysia,likely error,1.401,1121.0,1250.2,34764.51,0.257
+750522,2011,Portugal,Spain,likely error,2.793,3924.0,711.78,33819.89,0.139
+750620,2020,China,Singapore,likely error,8.308,6677.0,1244.25,27999.54,0.114
+750620,2020,Singapore,Netherlands,likely error,8.211,7280.0,1127.83,27999.54,0.124
+760110,2014,Netherlands,Mozambique,likely error,528.984,2759.0,191709.81,2200.83,0.0
+760110,2015,Netherlands,Mozambique,likely error,469.082,2381.0,196969.68,1996.97,0.0
+760110,2017,Netherlands,Mozambique,likely error,472.85,4054.0,116628.73,2046.73,0.0
+760320,2007,Rep. of Korea,China,likely error,1.568,15362.0,102.08,6100.83,0.365
+760320,2010,Rep. of Korea,China,likely error,0.872,9730.0,89.58,2787.55,0.105
+760320,2012,Rep. of Korea,China,likely error,0.842,12099.0,69.59,7164.28,0.194
+760320,2013,Rep. of Korea,China,likely error,1.11,15222.0,72.94,3043.61,0.137
+760320,2013,Thailand,China,likely error,0.857,14657.0,58.49,3043.61,0.132
+760410,2014,Mozambique,Netherlands,likely error,1045.664,3890.0,268819.78,5861.04,0.006
+760692,2008,Malaysia,Singapore,likely error,226.805,2193.0,103411.98,4734.03,0.005
+780200,2014,Pakistan,India,likely error,0.441,252237.0,1.75,1808.94,0.379
+780200,2015,Pakistan,India,likely error,0.744,710401.0,1.05,1568.87,0.641
+780200,2016,Pakistan,India,likely error,0.528,918216.0,0.58,1581.56,0.69
+780411,2017,Ireland,United Kingdom,likely error,0.037,1059.0,35.01,4718.6,0.103
+780411,2018,Ireland,United Kingdom,likely error,0.303,1085.0,278.95,6724.66,0.104
+780411,2019,Germany,Romania,likely error,0.126,1121.0,112.31,4527.74,0.118
+790111,2024,Spain,Mexico,likely error,48.806,5012760.0,9.74,2867.34,0.607
+790310,2022,Philippines,Thailand,likely error,5.006,25829.0,193.81,4156.24,0.12
+790310,2022,Bangladesh,Thailand,likely error,4.843,29997.0,161.46,4156.24,0.139
+790390,2010,Thailand,China,likely error,1.089,27056.0,40.26,3131.95,0.277
+790390,2011,Thailand,China,likely error,2.791,66172.0,42.18,3793.36,0.51
+790390,2012,Thailand,China,likely error,0.478,11638.0,41.11,4096.77,0.17
+790390,2014,Thailand,China,likely error,0.266,6532.0,40.69,3583.82,0.108
+790390,2015,Thailand,China,likely error,1.087,22419.0,48.48,3336.28,0.282
+790390,2016,Thailand,China,likely error,0.859,12151.0,70.67,3297.81,0.17
+790700,2023,Slovenia,Sweden,likely error,0.236,40042.0,5.89,10196.37,0.164
+800120,2008,China,Singapore,likely error,1.32,126151.0,10.46,19644.45,0.834
+800120,2013,China,United Kingdom,likely error,3.444,3113.0,1106.11,22205.75,0.104
+800120,2014,China,United Kingdom,likely error,6.059,5636.0,1075.09,23774.81,0.224
+800120,2023,Spain,Hungary,likely error,0.968,2659.0,363.95,26452.51,0.103
+800200,2009,Canada,USA,"unusual price, seen in other years",15.105,80020.0,188.76,4553.63,0.55
+800200,2010,Canada,USA,"unusual price, seen in other years",15.444,56583.0,272.95,8797.53,0.436
+800200,2010,USA,Canada,"unusual price, seen in other years",10.807,27014.0,400.05,8797.53,0.208
+800200,2011,Canada,USA,"unusual price, seen in other years",20.133,57172.0,352.14,12492.43,0.395
+800200,2011,USA,Canada,"unusual price, seen in other years",8.908,25327.0,351.71,12492.43,0.175
+800200,2012,Canada,USA,"unusual price, seen in other years",23.281,71932.0,323.65,12223.44,0.513
+800200,2013,Canada,USA,"unusual price, seen in other years",17.78,62668.0,283.71,10207.97,0.578
+800200,2014,Canada,USA,"unusual price, seen in other years",15.26,49151.0,310.48,10222.51,0.443
+800200,2015,Canada,USA,"unusual price, seen in other years",7.527,32134.0,234.25,10067.12,0.477
+800200,2015,Australia,India,"unusual price, seen in other years",2.241,9041.0,247.86,10067.12,0.134
+800200,2016,Canada,USA,"unusual price, seen in other years",4.914,26976.0,182.16,12830.21,0.427
+800200,2016,Australia,India,"unusual price, seen in other years",1.456,6857.0,212.31,12830.21,0.109
+800200,2017,Canada,USA,"unusual price, seen in other years",12.823,51459.0,249.19,14007.06,0.57
+800200,2018,Canada,USA,"unusual price, seen in other years",12.808,47259.0,271.02,12415.32,0.431
+800200,2019,Canada,USA,"unusual price, seen in other years",7.507,29818.0,251.75,12271.78,0.425
+800200,2019,USA,Canada,likely error,1.196,12668.0,94.39,12271.78,0.181
+800200,2020,Canada,USA,"unusual price, seen in other years",4.741,20354.0,232.94,11316.01,0.463
+800200,2021,Canada,USA,"unusual price, seen in other years",6.656,17926.0,371.33,16886.25,0.319
+800200,2021,USA,Canada,likely error,1.109,8566.0,129.52,16886.25,0.153
+800200,2022,Malaysia,India,"unusual price, seen in other years",7.141,21708.0,328.94,13779.51,0.217
+800200,2022,Canada,USA,"unusual price, seen in other years",4.445,10556.0,421.1,13779.51,0.105
+800200,2023,Malaysia,India,"unusual price, seen in other years",11.076,42128.0,262.9,12849.97,0.296
+800200,2023,United Arab Emirates,Pakistan,"unusual price, seen in other years",9.338,16680.0,559.87,12849.97,0.117
+800200,2024,Malaysia,India,"unusual price, seen in other years",10.552,40481.0,260.66,12755.09,0.406
+800200,2024,Malaysia,Bangladesh,likely error,4.222,18817.0,224.37,12755.09,0.189
+800300,2014,Singapore,USA,likely error,107.928,75.0,1447635.68,25075.03,0.001
+800700,2007,USA,India,likely error,4.64,8124.0,571.14,17775.73,0.117
+800700,2008,Australia,India,"unusual price, seen in other years",4.896,10146.0,482.53,18655.64,0.139
+800700,2009,Japan,South Africa,likely error,7.067,7078.0,998.4,20260.83,0.102
+800700,2020,Saudi Arabia,Pakistan,"unusual price, seen in other years",3.031,5842.0,518.78,22472.8,0.113
+800700,2021,Saudi Arabia,Pakistan,"unusual price, seen in other years",1.501,6351.0,236.31,29462.76,0.108
+800700,2023,Malaysia,Bangladesh,likely error,1.675,8089.0,207.02,32995.53,0.187
+800700,2024,Malaysia,Bangladesh,likely error,2.881,13544.0,212.69,34598.52,0.307
+810110,2012,Nigeria,France,likely error,0.214,3250.0,65.79,61183.47,0.301
+810110,2013,Romania,Hungary,likely error,0.252,2473.0,101.91,55656.54,0.202
+810110,2013,Romania,Slovakia,likely error,0.107,2866.0,37.22,55656.54,0.234
+810110,2014,Romania,Hungary,likely error,0.121,1166.0,103.7,56151.96,0.127
+810110,2016,Netherlands,Thailand,likely error,0.301,1204.0,250.26,33430.39,0.167
+810110,2021,China,Nigeria,likely error,2.032,3215.0,632.06,37928.43,0.315
+810110,2022,China,Nigeria,likely error,3.349,3147.0,1063.91,45932.93,0.269
+810196,2007,Portugal,Spain,"unusual price, seen in other years",0.725,755.0,960.27,165111.72,0.321
+810196,2008,Saudi Arabia,United Arab Emirates,"unusual price, seen in other years",3.049,2108.0,1446.21,147689.85,0.457
+810196,2008,Portugal,Spain,"unusual price, seen in other years",1.327,545.0,2435.38,147689.85,0.118
+810196,2009,Portugal,Spain,"unusual price, seen in other years",0.306,252.0,1215.34,160244.99,0.15
+810196,2010,Portugal,Spain,"unusual price, seen in other years",0.28,247.0,1137.36,151933.79,0.101
+810196,2010,Philippines,Malaysia,likely error,0.056,253.0,219.38,151933.79,0.104
+810196,2012,United Arab Emirates,Kenya,likely error,1.98,3000.0,660.09,162740.31,0.507
+810196,2013,Saudi Arabia,Egypt,"unusual price, seen in other years",1.187,1351.0,878.76,160347.43,0.424
+810196,2015,Saudi Arabia,Qatar,"unusual price, seen in other years",0.658,825.0,798.07,139269.97,0.36
+810196,2018,Malaysia,"China, Hong Kong SAR",likely error,0.142,288.0,492.42,173975.39,0.119
+810196,2019,South Africa,Botswana,"unusual price, seen in other years",0.742,575.0,1288.51,178452.23,0.222
+810196,2020,South Africa,Botswana,"unusual price, seen in other years",1.21,759.0,1593.79,141749.05,0.273
+810196,2021,China,Zambia,likely error,0.083,233.0,357.43,177782.4,0.137
+810196,2023,Italy,Ethiopia,likely error,0.093,782.0,119.36,185973.27,0.214
+810196,2024,China,Saudi Arabia,likely error,0.693,1134.0,610.95,184793.62,0.315
+810196,2024,China,Zambia,likely error,0.16,492.0,324.93,184793.62,0.137
+810197,2014,Zimbabwe,South Africa,"unusual price, seen in other years",3.07,18630.0,164.81,27854.19,0.537
+810197,2015,United Rep. of Tanzania,Pakistan,likely error,1.021,2990.0,341.38,19494.04,0.195
+810197,2016,Zimbabwe,South Africa,"unusual price, seen in other years",0.507,4236.0,119.77,16331.26,0.22
+810197,2017,Zimbabwe,South Africa,"unusual price, seen in other years",0.284,2370.0,120.0,18859.46,0.1
+810197,2019,Japan,Malaysia,likely error,6.557,7757.0,845.31,17020.42,0.201
+810197,2020,Japan,Malaysia,likely error,3.618,5872.0,616.15,18353.76,0.2
+810197,2022,Japan,Malaysia,likely error,7.921,7027.0,1127.28,22822.46,0.181
+810197,2023,Brunei Darussalam,Singapore,"unusual price, seen in other years",2.755,14900.0,184.89,22496.96,0.41
+810197,2024,Brunei Darussalam,Singapore,"unusual price, seen in other years",2.231,10940.0,203.9,22633.92,0.286
+810199,2013,China,Brazil,likely error,4.741,758.0,6252.07,144129.07,0.117
+810199,2013,USA,Brazil,likely error,2.59,666.0,3890.64,144129.07,0.103
+810199,2013,"Other Asia, nes",Brazil,likely error,1.542,817.0,1886.17,144129.07,0.126
+810199,2016,Sri Lanka,China,likely error,1.384,520.0,2661.94,134136.81,0.104
+810199,2022,Malaysia,China,likely error,14.329,10727.0,1335.8,131361.15,0.675
+810199,2023,Brunei Darussalam,Singapore,likely error,2.293,15400.0,148.91,165948.64,0.68
+810199,2024,Brunei Darussalam,Singapore,likely error,2.785,18600.0,149.71,171804.12,0.522
+810199,2024,Brunei Darussalam,Japan,likely error,1.734,6785.0,255.51,171804.12,0.19
+810210,2007,Malaysia,Thailand,likely error,1.583,5499.0,287.81,74500.0,0.68
+810210,2021,Belarus,Russian Federation,likely error,0.536,400.0,1339.96,47256.17,0.187
+810295,2008,Rep. of Korea,United Arab Emirates,likely error,0.451,558.0,807.65,144451.94,0.134
+810295,2024,China,Saudi Arabia,likely error,13.469,18222.0,739.17,100423.8,0.866
+810296,2007,Malaysia,Singapore,"unusual price, seen in other years",0.494,478.0,1034.07,111799.65,0.259
+810296,2008,Malaysia,Singapore,"unusual price, seen in other years",0.698,443.0,1575.44,124955.45,0.206
+810296,2010,Portugal,Spain,likely error,0.129,157.0,822.34,87447.36,0.102
+810296,2014,Malaysia,India,"unusual price, seen in other years",0.51,391.0,1305.37,87012.56,0.2
+810296,2014,Malaysia,China,"unusual price, seen in other years",0.136,198.0,683.75,87012.56,0.101
+810296,2015,Malaysia,India,likely error,1.55,5772.0,268.51,82521.83,0.694
+810296,2016,Malaysia,India,likely error,3.068,10365.0,295.98,81494.77,0.829
+810296,2017,Malaysia,India,"unusual price, seen in other years",2.17,5009.0,433.3,67076.82,0.68
+810296,2017,Malaysia,Pakistan,"unusual price, seen in other years",0.258,744.0,347.43,67076.82,0.101
+810296,2018,Malaysia,India,"unusual price, seen in other years",3.228,5131.0,629.15,68481.15,0.703
+810296,2019,Malaysia,India,"unusual price, seen in other years",4.543,11264.0,403.27,70181.64,0.852
+810296,2020,Malaysia,India,"unusual price, seen in other years",0.745,1310.0,568.72,90244.75,0.308
+810296,2020,Malaysia,China,"unusual price, seen in other years",0.476,1252.0,380.48,90244.75,0.295
+810296,2021,Malaysia,China,"unusual price, seen in other years",10.459,7594.0,1377.38,77774.76,0.677
+810296,2022,Malaysia,China,"unusual price, seen in other years",1.033,616.0,1677.28,89293.04,0.175
+810296,2022,Malaysia,Pakistan,"unusual price, seen in other years",0.881,1168.0,753.81,89293.04,0.331
+810296,2023,Thailand,Lao People's Dem. Rep.,"unusual price, seen in other years",0.102,105.0,970.85,109399.1,0.108
+810296,2024,Austria,Spain,likely error,0.58,165.0,3509.53,94490.32,0.124
+810297,2011,"Other Asia, nes",China,"unusual price, seen in other years",2.618,2078.0,1259.57,39358.2,0.197
+810297,2011,Germany,Poland,likely error,1.635,1226.0,1334.07,39358.2,0.116
+810297,2012,"Other Asia, nes",China,"unusual price, seen in other years",1.413,1131.0,1249.09,35591.97,0.131
+810299,2010,Rep. of Korea,Viet Nam,likely error,0.4,460.0,870.0,152643.62,0.105
+810299,2016,Austria,Poland,likely error,0.336,386.0,871.09,132055.05,0.145
+810299,2019,Romania,India,likely error,1.249,1381.0,904.45,92073.8,0.381
+810299,2021,Belarus,Russian Federation,likely error,0.355,340.0,1043.5,131983.43,0.152
+810320,2010,Malaysia,China,likely error,0.43,339.0,1267.48,362460.43,0.151
+810320,2012,Malaysia,China,"unusual price, seen in other years",3.458,395.0,8761.46,526227.39,0.211
+810320,2015,Malaysia,China,"unusual price, seen in other years",2.676,231.0,11598.52,454496.95,0.133
+810330,2016,Bahrain,United Arab Emirates,likely error,0.082,220.0,373.18,172013.29,0.158
+810330,2016,Bahrain,Pakistan,likely error,0.015,140.0,110.0,172013.29,0.101
+810330,2017,Oman,Pakistan,likely error,0.234,1284.0,182.43,182994.62,0.499
+810330,2021,Kuwait,Pakistan,likely error,0.078,411.0,190.06,184302.99,0.281
+810330,2024,Bulgaria,Austria,likely error,0.296,153.0,1937.26,174206.24,0.134
+810390,2007,Brazil,Estonia,"unusual price, seen in other years",6.045,1000.0,6044.56,360228.77,0.36
+810390,2007,Brazil,China,"unusual price, seen in other years",2.592,719.0,3604.11,360228.77,0.259
+810390,2008,Brazil,Estonia,"unusual price, seen in other years",6.525,760.0,8585.33,375831.22,0.256
+810390,2008,Brazil,China,"unusual price, seen in other years",3.455,913.0,3783.05,375831.22,0.308
+810390,2009,Brazil,China,"unusual price, seen in other years",5.961,835.0,7140.9,320984.26,0.321
+810390,2009,Brazil,Estonia,"unusual price, seen in other years",3.424,324.0,10582.77,320984.26,0.124
+810390,2010,Brazil,Estonia,"unusual price, seen in other years",7.049,562.0,12542.83,391254.16,0.171
+810390,2010,Brazil,China,"unusual price, seen in other years",5.562,583.0,9544.85,391254.16,0.177
+810390,2011,Brazil,Estonia,"unusual price, seen in other years",6.963,354.0,19670.25,645136.93,0.127
+810390,2011,Brazil,Germany,"unusual price, seen in other years",5.373,425.0,12638.74,645136.93,0.152
+810390,2011,Brazil,China,"unusual price, seen in other years",4.892,535.0,9151.61,645136.93,0.191
+810390,2012,Brazil,Estonia,"unusual price, seen in other years",8.773,405.0,21660.65,625178.72,0.148
+810390,2012,Brazil,China,"unusual price, seen in other years",6.294,620.0,10151.59,625178.72,0.226
+810390,2013,Brazil,China,"unusual price, seen in other years",16.848,870.0,19365.93,533724.16,0.304
+810390,2013,Brazil,Estonia,"unusual price, seen in other years",8.538,410.0,20825.51,533724.16,0.143
+810390,2013,Brazil,Japan,"unusual price, seen in other years",5.971,295.0,20241.97,533724.16,0.103
+810390,2014,Singapore,"China, Hong Kong SAR",likely error,26.552,1094.0,24271.23,554756.6,0.264
+810390,2014,Brazil,China,"unusual price, seen in other years",18.225,1175.0,15510.28,554756.6,0.284
+810390,2014,Brazil,Estonia,"unusual price, seen in other years",6.697,512.0,13079.39,554756.6,0.124
+810390,2015,Brazil,Germany,"unusual price, seen in other years",9.977,700.0,14253.34,486557.91,0.275
+810390,2015,Brazil,Estonia,"unusual price, seen in other years",5.161,405.0,12744.07,486557.91,0.159
+810390,2015,Brazil,China,"unusual price, seen in other years",3.465,275.0,12600.92,486557.91,0.108
+810390,2016,Brazil,China,"unusual price, seen in other years",14.691,950.0,15464.4,512371.36,0.527
+810390,2017,Brazil,China,"unusual price, seen in other years",14.419,965.0,14942.18,481611.21,0.354
+810390,2017,Brazil,Germany,"unusual price, seen in other years",7.248,470.0,15421.07,481611.21,0.172
+810390,2018,Brazil,China,"unusual price, seen in other years",5.762,321.0,17950.05,489566.79,0.191
+810490,2023,China,Mexico,likely error,0.129,4561.0,28.38,14350.17,0.15
+810590,2007,South Africa,China,likely error,1.393,1854.0,751.55,59259.25,0.163
+810590,2011,Japan,Gambia,likely error,2.531,4437.0,570.44,108326.66,0.277
+810590,2013,United Kingdom,Brazil,likely error,0.057,1142.0,49.6,109325.48,0.121
+810590,2016,Dem. Rep. of the Congo,United Rep. of Tanzania,"unusual price, seen in other years",77.607,21390.0,3628.22,74285.42,0.666
+810590,2022,Dem. Rep. of the Congo,United Arab Emirates,likely error,11.96,3483.0,3433.75,104820.82,0.101
+810590,2023,Dem. Rep. of the Congo,Singapore,likely error,42.149,12926.0,3260.86,121257.71,0.533
+810590,2023,Dem. Rep. of the Congo,China,likely error,11.954,3759.0,3179.9,121257.71,0.155
+810890,2008,Norway,Brazil,likely error,6.393,16666.0,383.64,58065.19,0.166
+810920,2007,South Africa,Saudi Arabia,"unusual price, seen in other years",0.574,514.0,1117.7,30504.08,0.149
+810920,2008,South Africa,Saudi Arabia,"unusual price, seen in other years",0.913,903.0,1010.56,47525.99,0.141
+810920,2008,Thailand,China,likely error,0.468,2204.0,212.18,47525.99,0.343
+810920,2009,Spain,Syria,likely error,0.819,711.0,1151.83,53019.14,0.298
+810920,2009,France,China,likely error,0.641,249.0,2579.05,53019.14,0.104
+810920,2010,Spain,Algeria,"unusual price, seen in other years",0.402,298.0,1349.48,49696.79,0.127
+810920,2016,Spain,Algeria,"unusual price, seen in other years",0.532,485.0,1096.71,85964.2,0.172
+810920,2016,China,France,likely error,0.477,361.0,1322.99,85964.2,0.128
+810920,2018,Sierra Leone,China,likely error,0.108,520.0,207.65,54979.7,0.157
+810920,2019,South Africa,China,"unusual price, seen in other years",0.439,407.0,1079.01,73047.87,0.129
+810920,2020,South Africa,China,"unusual price, seen in other years",3.592,3950.0,909.32,61069.19,0.647
+810920,2021,South Africa,China,"unusual price, seen in other years",2.043,2161.0,945.43,64901.52,0.55
+810920,2022,South Africa,China,"unusual price, seen in other years",3.221,2947.0,1092.99,68628.37,0.555
+810920,2023,South Africa,China,"unusual price, seen in other years",2.139,1876.0,1140.08,69508.57,0.408
+810920,2023,Malaysia,China,likely error,0.173,851.0,203.6,69508.57,0.185
+810920,2024,Mozambique,China,likely error,1.361,1953.0,697.12,77932.03,0.464
+810930,2010,Costa Rica,"China, Hong Kong SAR",likely error,0.115,3500.0,32.83,23879.43,0.627
+810930,2011,Japan,Rep. of Korea,likely error,0.148,230.0,644.04,16221.08,0.14
+810930,2012,Japan,Rep. of Korea,likely error,0.124,194.0,641.51,23877.62,0.193
+810930,2016,Bahrain,India,likely error,0.138,280.0,493.57,14113.92,0.124
+810930,2016,Bahrain,Pakistan,"unusual price, cannot be checked",0.043,340.0,125.59,14113.92,0.151
+810930,2019,Spain,France,likely error,0.022,169.0,130.76,13894.56,0.113
+810990,2012,Singapore,China,likely error,0.787,600.0,1311.44,115483.1,0.101
+810990,2013,China,Malaysia,likely error,0.251,626.0,401.01,152373.08,0.127
+810990,2014,South Africa,China,"unusual price, seen in other years",29.16,42726.0,682.49,113277.76,0.881
+810990,2015,South Africa,China,"unusual price, seen in other years",28.99,44128.0,656.94,119222.61,0.92
+810990,2016,South Africa,China,"unusual price, seen in other years",21.149,35569.0,594.6,127223.52,0.879
+810990,2017,South Africa,China,"unusual price, seen in other years",15.55,22720.0,684.43,132725.34,0.846
+810990,2018,South Africa,China,"unusual price, seen in other years",17.265,19795.0,872.22,134880.12,0.818
+810990,2019,South Africa,China,"unusual price, seen in other years",11.098,12940.0,857.68,129341.41,0.762
+810990,2020,South Africa,China,"unusual price, seen in other years",7.817,9076.0,861.24,132698.84,0.751
+810990,2021,South Africa,China,"unusual price, seen in other years",13.712,15461.0,886.84,146278.63,0.814
+810990,2022,South Africa,China,"unusual price, seen in other years",6.652,6585.0,1010.15,157804.96,0.595
+810990,2022,Mozambique,China,"unusual price, seen in other years",0.913,1264.0,722.61,157804.96,0.114
+810990,2023,South Africa,China,"unusual price, seen in other years",8.193,7672.0,1067.92,176136.38,0.659
+810990,2024,South Africa,China,"unusual price, seen in other years",5.099,4620.0,1103.74,167564.09,0.615
+811010,2021,Czechia,Poland,likely error,2.91,7889.0,368.92,9956.71,0.144
+811020,2009,Sweden,Belgium,likely error,0.067,438.0,153.65,5123.76,0.133
+811020,2016,Bahrain,United Arab Emirates,likely error,0.06,520.0,115.0,4543.85,0.248
+811100,2014,Côte d'Ivoire,China,"unusual price, seen in other years",12.304,134000.0,91.82,2302.02,0.223
+811100,2023,USA,Mexico,likely error,105.343,103.0,1027191.94,2341.32,0.0
+811212,2007,Netherlands,South Africa,"unusual price, seen in other years",0.263,40.0,6573.68,179556.63,0.237
+811212,2007,China,South Africa,"unusual price, seen in other years",0.129,20.0,6442.45,179556.63,0.119
+811212,2008,Germany,South Africa,"unusual price, seen in other years",0.287,40.0,7110.47,247869.63,0.128
+811212,2008,Spain,South Africa,"unusual price, seen in other years",0.284,40.0,7097.87,247869.63,0.127
+811212,2008,Netherlands,Portugal,likely error,0.042,52.0,802.76,247869.63,0.164
+811212,2008,Brazil,USA,"unusual price, seen in other years",0.024,38.0,628.95,247869.63,0.121
+811212,2009,Brazil,USA,"unusual price, seen in other years",0.025,57.0,445.61,136088.89,0.498
+811212,2010,United Kingdom,France,likely error,0.27,33.0,8269.02,636377.78,0.262
+811212,2010,Russian Federation,USA,"unusual price, seen in other years",0.23,20.0,11500.0,636377.78,0.16
+811212,2010,China,United Kingdom,likely error,0.07,21.0,3318.86,636377.78,0.168
+811212,2010,China,Australia,likely error,0.021,15.0,1370.16,636377.78,0.121
+811212,2011,United Kingdom,France,"unusual price, seen in other years",0.792,52.0,15374.9,409634.78,0.218
+811212,2011,Brazil,China,"unusual price, seen in other years",0.141,100.0,1412.15,409634.78,0.423
+811212,2012,USA,Indonesia,likely error,0.042,52.0,814.76,603164.56,0.449
+811212,2013,Belgium,France,"unusual price, seen in other years",0.124,23.0,5452.26,560915.67,0.279
+811212,2013,Madagascar,China,"unusual price, seen in other years",0.025,25.0,1017.92,560915.67,0.307
+811212,2013,USA,Indonesia,likely error,0.016,9.0,1828.97,560915.67,0.109
+811212,2014,United Kingdom,Netherlands,"unusual price, seen in other years",0.058,6.0,10270.96,501640.21,0.165
+811212,2014,Poland,Hungary,"unusual price, seen in other years",0.038,4.0,9420.75,501640.21,0.117
+811212,2015,United Kingdom,Netherlands,"unusual price, seen in other years",0.052,5.0,10326.6,481835.07,0.206
+811212,2015,United Kingdom,USA,likely error,0.033,3.0,10083.18,481835.07,0.134
+811212,2016,Madagascar,China,"unusual price, seen in other years",0.209,208.0,1004.09,560039.65,0.534
+811212,2016,Ethiopia,China,likely error,0.125,84.0,1491.48,560039.65,0.216
+811212,2016,Germany,Spain,likely error,0.097,46.0,2096.01,560039.65,0.119
+811212,2017,United Kingdom,Germany,likely error,0.091,34.0,2676.8,750371.9,0.356
+811212,2017,China,Iran,likely error,0.046,24.0,1936.46,750371.9,0.251
+811212,2018,Japan,Malaysia,"unusual price, seen in other years",0.123,6.0,20473.83,704355.98,0.103
+811212,2018,United Kingdom,Netherlands,"unusual price, seen in other years",0.108,8.0,12856.22,704355.98,0.144
+811212,2018,France,Hungary,"unusual price, seen in other years",0.075,6.0,12507.67,704355.98,0.103
+811212,2018,Mali,China,likely error,0.059,6.0,9877.5,704355.98,0.103
+811212,2019,United Kingdom,Germany,likely error,0.166,9.0,18238.68,725482.4,0.179
+811212,2019,United Kingdom,Netherlands,"unusual price, seen in other years",0.097,7.0,14483.43,725482.4,0.131
+811212,2019,Türkiye,Iran,"unusual price, seen in other years",0.096,7.0,13714.0,725482.4,0.137
+811212,2019,China,Nigeria,likely error,0.0,7.0,51.21,725482.4,0.145
+811212,2020,Nigeria,China,likely error,0.07,200.0,352.13,726262.96,0.864
+811212,2021,France,Hungary,"unusual price, seen in other years",0.063,7.0,9027.0,765675.1,0.216
+811212,2022,Nigeria,China,likely error,0.088,259.0,341.01,797090.73,0.566
+811212,2022,Madagascar,China,likely error,0.037,126.0,294.81,797090.73,0.275
+811212,2023,Nigeria,China,likely error,0.104,153.0,679.21,879723.16,0.621
+811212,2024,Madagascar,China,"unusual price, seen in other years",0.433,207.0,2086.96,1007542.47,0.301
+811212,2024,Luxembourg,Spain,likely error,0.148,408.0,362.4,1007542.47,0.592
+811213,2007,Bulgaria,Greece,"unusual price, cannot be checked",0.066,463.0,143.36,2965.02,0.551
+811213,2007,Namibia,South Africa,"unusual price, seen in other years",0.006,90.0,66.22,2965.02,0.107
+811213,2008,Croatia,Germany,likely error,0.112,37.0,3026.03,67677.81,0.386
+811213,2008,Namibia,South Africa,likely error,0.003,21.0,158.33,67677.81,0.219
+811213,2011,Latvia,Finland,"unusual price, seen in other years",0.036,55.0,656.72,18063.18,0.17
+811213,2012,Latvia,Estonia,likely error,0.015,12.0,1259.13,149995.96,0.103
+811213,2012,Namibia,South Africa,likely error,0.006,55.0,105.25,149995.96,0.491
+811213,2015,Burundi,Rwanda,"unusual price, seen in other years",0.057,480.0,119.07,3581.57,0.304
+811213,2015,Burundi,Uganda,"unusual price, seen in other years",0.037,262.0,141.05,3581.57,0.166
+811213,2015,Namibia,South Africa,"unusual price, seen in other years",0.019,201.0,94.18,3581.57,0.127
+811213,2018,Switzerland,Austria,likely error,0.098,80.0,1217.71,29344.75,0.54
+811213,2018,Luxembourg,Germany,"unusual price, seen in other years",0.007,24.0,307.09,29344.75,0.158
+811213,2019,Switzerland,Austria,likely error,0.099,85.0,1172.87,27537.12,0.542
+811213,2019,Luxembourg,Germany,"unusual price, seen in other years",0.008,26.0,291.04,27537.12,0.166
+811213,2021,Croatia,Germany,likely error,0.036,232.0,153.94,21851.3,0.626
+811213,2023,Switzerland,Austria,likely error,0.099,75.0,1323.95,35049.57,0.704
+811213,2023,Namibia,South Africa,likely error,0.001,12.0,57.81,35049.57,0.118
+811213,2024,Switzerland,Austria,likely error,0.055,23.0,2374.76,93568.75,0.714
+811219,2007,Russian Federation,France,likely error,3.591,479.0,7495.88,1018593.3,0.42
+811219,2007,China,France,likely error,0.85,128.0,6637.45,1018593.3,0.112
+811219,2007,Luxembourg,Spain,"unusual price, seen in other years",0.054,216.0,251.53,1018593.3,0.189
+811219,2008,Russian Federation,France,likely error,4.809,475.0,10125.2,937500.22,0.546
+811219,2009,Russian Federation,France,likely error,2.089,198.0,10549.87,1578393.72,0.527
+811219,2010,Russian Federation,USA,"unusual price, seen in other years",2.97,171.0,17335.57,366547.43,0.311
+811219,2010,Russian Federation,France,likely error,0.562,57.0,9859.68,366547.43,0.104
+811219,2011,Russian Federation,France,likely error,2.286,165.0,13855.28,1889248.27,0.334
+811219,2012,Luxembourg,Spain,"unusual price, seen in other years",0.019,48.0,405.04,1717648.59,0.171
+811219,2012,USA,Indonesia,likely error,0.017,29.0,572.41,1717648.59,0.104
+811219,2013,China,Norway,likely error,0.472,360.0,1309.58,2434961.21,0.338
+811219,2013,Luxembourg,Spain,"unusual price, seen in other years",0.195,552.0,352.98,2434961.21,0.518
+811219,2014,China,Norway,likely error,2.12,1642.0,1290.63,2592973.45,0.806
+811219,2014,Luxembourg,Spain,"unusual price, seen in other years",0.098,264.0,369.89,2592973.45,0.13
+811219,2015,China,Norway,likely error,1.243,976.0,1273.28,10602480.0,0.796
+811219,2016,China,Norway,likely error,0.742,624.0,1188.36,1652482.88,0.43
+811219,2016,Luxembourg,Spain,"unusual price, seen in other years",0.092,264.0,348.54,1652482.88,0.182
+811219,2017,Rwanda,China,likely error,0.198,236.0,840.48,1467325.74,0.373
+811219,2017,Ethiopia,China,likely error,0.164,112.0,1470.07,1467325.74,0.177
+811219,2018,France,United Kingdom,likely error,0.812,35.0,23186.63,986572.08,0.173
+811219,2018,Spain,Netherlands,likely error,0.034,32.0,1070.98,986572.08,0.156
+811219,2019,Kazakhstan,USA,"unusual price, seen in other years",1.75,21.0,83969.24,2663693.71,0.122
+811219,2019,USA,Malaysia,likely error,0.529,56.0,9473.35,2663693.71,0.327
+811219,2020,Kazakhstan,USA,"unusual price, seen in other years",2.028,24.0,83998.96,3224994.59,0.227
+811219,2020,USA,Malaysia,likely error,0.583,16.0,36559.13,3224994.59,0.15
+811219,2020,Malaysia,Singapore,likely error,0.022,13.0,1686.67,3224994.59,0.122
+811219,2021,Italy,Spain,likely error,0.149,33.0,4476.91,2889127.05,0.173
+811219,2021,Germany,Poland,likely error,0.07,30.0,2335.92,2889127.05,0.156
+811219,2021,Malaysia,Singapore,likely error,0.016,34.0,478.53,2889127.05,0.177
+811219,2022,Rep. of Korea,India,likely error,0.18,60.0,3000.97,3191721.51,0.164
+811219,2022,Mexico,India,likely error,0.176,58.0,3041.78,3191721.51,0.158
+811219,2022,"China, Hong Kong SAR",India,likely error,0.122,43.0,2833.54,3191721.51,0.118
+811219,2022,Malaysia,Singapore,likely error,0.009,53.0,162.09,3191721.51,0.145
+811219,2023,Netherlands,United Kingdom,likely error,0.206,25.0,8134.78,3205926.8,0.1
+811219,2023,Russian Federation,United Kingdom,likely error,0.2,25.0,7909.9,3205926.8,0.1
+811219,2023,Malaysia,Singapore,likely error,0.058,41.0,1414.35,3205926.8,0.163
+811219,2023,Luxembourg,Spain,"unusual price, seen in other years",0.015,48.0,319.52,3205926.8,0.19
+811219,2024,Netherlands,Italy,likely error,0.444,48.0,9348.44,3299340.36,0.185
+811219,2024,China,Poland,likely error,0.203,45.0,4477.56,3299340.36,0.176
+811219,2024,Mozambique,China,likely error,0.163,50.0,3251.91,3299340.36,0.194
+811221,2009,Türkiye,China,likely error,0.362,2578.0,140.37,9662.17,0.108
+811229,2008,United Arab Emirates,Rwanda,likely error,2.247,3838.0,585.56,48419.21,0.424
+811251,2008,Japan,Thailand,likely error,0.267,45.0,5941.27,610629.63,0.888
+811251,2009,United Kingdom,India,likely error,0.094,7.0,13962.26,609194.38,0.3
+811251,2009,United Kingdom,USA,likely error,0.046,4.0,10269.84,609194.38,0.201
+811251,2009,United Kingdom,Brazil,likely error,0.043,3.0,14403.33,609194.38,0.134
+811251,2011,Kazakhstan,Netherlands,likely error,0.347,30.0,11530.15,505552.8,0.37
+811251,2011,Japan,Malaysia,likely error,0.102,31.0,3281.9,505552.8,0.382
+811251,2011,China,Bangladesh,likely error,0.03,13.0,2324.34,505552.8,0.157
+811251,2013,Japan,Thailand,likely error,0.049,12.0,4045.0,433386.19,0.326
+811251,2015,Namibia,Angola,"unusual price, cannot be checked",0.001,3.0,389.29,644520.92,0.686
+811252,2007,Sudan (...2011),India,"unusual price, cannot be checked",0.006,41.0,157.72,156994.41,0.415
+811252,2007,Namibia,South Africa,likely error,0.002,56.0,43.0,156994.41,0.568
+811252,2009,Namibia,South Africa,likely error,0.001,3.0,312.67,782727.27,0.975
+811252,2010,Namibia,South Africa,likely error,0.004,25.0,157.33,283722.22,0.974
+811252,2012,Slovakia,Czechia,"unusual price, cannot be checked",0.032,778.0,40.49,164989.69,0.905
+811252,2013,Burundi,Uganda,"unusual price, cannot be checked",0.004,22.0,200.42,202607.59,0.73
+811252,2013,Norway,Sweden,"unusual price, cannot be checked",0.003,4.0,906.22,202607.59,0.125
+811252,2014,France,USA,likely error,0.073,14.0,5355.14,309863.98,0.203
+811252,2014,Samoa,New Zealand,"unusual price, cannot be checked",0.01,48.0,202.52,309863.98,0.717
+811252,2015,Saint Lucia,USA,likely error,0.016,43.0,369.7,9651.27,0.406
+811252,2016,Namibia,South Africa,likely error,0.019,41.0,453.59,11512.7,0.297
+811252,2016,United Arab Emirates,Oman,likely error,0.002,20.0,88.5,11512.7,0.145
+811252,2017,Namibia,South Africa,likely error,0.016,144.0,107.73,434255.49,0.928
+811252,2019,Belgium,Austria,likely error,0.028,30.0,920.35,1106300.75,0.635
+811252,2019,Botswana,South Africa,likely error,0.003,8.0,345.38,1106300.75,0.168
+811252,2019,United Arab Emirates,Oman,"unusual price, seen in other years",0.002,8.0,188.5,1106300.75,0.168
+811252,2020,China,Côte d'Ivoire,likely error,0.003,7.0,437.36,419125.35,0.557
+811252,2020,United Arab Emirates,Oman,"unusual price, seen in other years",0.001,4.0,272.25,419125.35,0.3
+811259,2007,France,Saudi Arabia,likely error,0.187,81.0,2309.28,73000.0,0.394
+811259,2007,Belgium,France,likely error,0.104,49.0,2126.32,73000.0,0.239
+811259,2009,USA,"China, Hong Kong SAR",likely error,0.008,17.0,452.94,175326.92,0.286
+811259,2009,Germany,Greece,likely error,0.002,35.0,47.2,175326.92,0.588
+811259,2010,Nigeria,Australia,likely error,0.221,272.0,813.61,251890.44,0.887
+811259,2011,Germany,Hungary,likely error,0.442,163.0,2718.33,251119.47,0.741
+811259,2011,Bulgaria,Italy,likely error,0.026,37.0,704.13,251119.47,0.168
+811259,2012,Poland,Slovakia,likely error,0.417,628.0,663.54,429448.39,0.485
+811259,2012,Hungary,Slovakia,likely error,0.355,530.0,670.29,429448.39,0.409
+811259,2013,Slovakia,Hungary,likely error,0.343,1334.0,257.57,27746.56,0.35
+811259,2013,Fiji,Rep. of Korea,"unusual price, seen in other years",0.068,1866.0,36.57,27746.56,0.49
+811259,2014,Fiji,Rep. of Korea,"unusual price, seen in other years",0.058,213.0,274.09,47315.08,0.796
+811259,2015,Fiji,Rep. of Korea,likely error,0.07,282.0,248.71,1332569.62,0.94
+811259,2016,Fiji,Rep. of Korea,likely error,0.018,20.0,900.15,52456.14,0.795
+811259,2018,Myanmar,India,likely error,0.022,125.0,175.0,13987.44,0.664
+811259,2019,USA,Egypt,likely error,0.026,72.0,355.94,17722.0,0.543
+811259,2020,Germany,Spain,likely error,0.005,10.0,500.89,22722.14,0.146
+811259,2023,India,Bangladesh,likely error,0.002,3.0,498.18,106165.3,0.11
+811259,2024,USA,Mexico,likely error,0.042,3.0,13328.5,311907.0,0.271
+811259,2024,Türkiye,Belgium,likely error,0.0,2.0,163.33,311907.0,0.175
+811292,2007,Singapore,India,likely error,0.329,670.0,491.26,497030.72,0.103
+811292,2013,Australia,"Other Asia, nes","unusual price, seen in other years",5.646,1110.0,5086.23,388218.5,0.112
+811292,2016,Australia,"Other Asia, nes",likely error,2.918,1764.0,1654.07,200749.9,0.154
+811292,2017,Philippines,China,likely error,0.136,1393.0,97.78,182873.9,0.114
+811292,2018,Australia,"Other Asia, nes",likely error,5.563,5129.0,1084.71,241318.52,0.175
+811292,2018,Ireland,United Kingdom,likely error,1.353,6780.0,199.51,241318.52,0.232
+811292,2019,"Other Asia, nes",Malaysia,likely error,7.403,4089.0,1810.39,175048.84,0.131
+811292,2019,Australia,"Other Asia, nes",likely error,3.533,3288.0,1074.46,175048.84,0.106
+811292,2019,Ireland,United Kingdom,likely error,1.127,7170.0,157.13,175048.84,0.23
+811292,2020,"Other Asia, nes",Malaysia,likely error,10.596,5189.0,2042.03,167228.23,0.175
+811292,2020,"Other Asia, nes",Philippines,likely error,3.546,4715.0,752.05,167228.23,0.159
+811292,2020,Ireland,United Kingdom,likely error,1.292,11403.0,113.31,167228.23,0.385
+811292,2021,"Other Asia, nes",Malaysia,likely error,18.102,5618.0,3222.13,184050.24,0.228
+811292,2021,"Other Asia, nes",Philippines,likely error,4.305,5742.0,749.74,184050.24,0.233
+811292,2021,Ireland,Germany,likely error,0.409,3576.0,114.42,184050.24,0.145
+811292,2023,"Other Asia, nes",Philippines,likely error,3.872,5071.0,763.63,230779.09,0.252
+811299,2008,France,Saudi Arabia,"unusual price, seen in other years",2.253,783.0,2877.48,265090.04,0.136
+811299,2009,Singapore,Indonesia,likely error,4.589,778.0,5899.27,241654.87,0.106
+811299,2010,Singapore,China,likely error,37.21,6973.0,5336.11,203303.03,0.428
+811299,2011,France,Saudi Arabia,likely error,3.014,1156.0,2607.62,281240.94,0.136
+811299,2012,France,Saudi Arabia,"unusual price, seen in other years",2.89,1252.0,2308.2,239635.54,0.181
+811299,2013,France,Saudi Arabia,"unusual price, seen in other years",2.314,821.0,2818.03,254926.41,0.126
+811299,2014,France,Saudi Arabia,"unusual price, seen in other years",2.358,931.0,2532.24,195604.26,0.126
+811299,2015,France,Saudi Arabia,"unusual price, seen in other years",1.461,686.0,2130.15,206271.94,0.125
+811299,2016,USA,Mexico,likely error,1.896,765.0,2478.97,210342.64,0.128
+811299,2016,France,Saudi Arabia,"unusual price, seen in other years",1.358,648.0,2095.06,210342.64,0.109
+811299,2017,Philippines,India,likely error,0.453,698.0,649.51,183833.13,0.102
+811299,2021,Viet Nam,Lao People's Dem. Rep.,likely error,0.554,1980.0,280.0,154225.33,0.243

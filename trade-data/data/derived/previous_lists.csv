@@ -1,0 +1,63 @@
+Material,OECD,EU,USGS,CMI,Japan
+Aluminium,x,x*,x*,x*,-
+Antimony,x,x,x,x,x
+Arsenic,x,x,x,-,-
+Barytes,x,x*,x*,-,x*
+Bentonite,x,-,-,-,-
+Beryllium,x,x,x,x,x
+Bismuth,x,x,x,x,x
+Borates,x,x*,-,-,x*
+Cadmium,x,-,-,-,-
+Chromium,x,-,x,-,x
+Cobalt,x,x,x,x,x
+Coke,x,-,-,-,-
+Coking coal,x,x,-,-,x*
+Copper,x,x,-,x,-
+Diamonds,x,-,-,-,-
+Diatomite,x,-,-,-,-
+Feldspar,x,x,-,-,-
+Fluorspar,x,x,x,-,-
+Gallium,x,x,x,x,x
+Garnet,x,-,-,-,-
+Germanium,x,x,x,x,x
+Gold,x,-,-,-,-
+Gypsum,x,-,-,-,-
+Indium,x,-,x,x,-
+Iron and steel,x,-,-,-,-
+Kaolin,x,-,-,-,-
+Lead,x,-,-,-,-
+Limestone,x,-,-,-,-
+Lithium,x,x,x,x,x
+Magnesite,x,-,-,-,-
+Magnesium,x,x,x,x,x
+Manganese,x,x,x,x,x
+Mercury,x,-,-,-,-
+Molybdenum,x,-,-,-,x
+Natural graphite,x,x*,x*,x*,-
+Nickel,x,x,x,x,x
+Niobium,x,x,x,x,x
+Other,-,x*,x*,-,x*
+Perlite,x,-,-,-,-
+Phosphates,x,x*,-,-,-
+Pig iron,x,-,-,-,-
+Platinum group metals (PGMs),x,x*,x*,x*,x*
+Potash,x,-,-,-,-
+Rare earths (REE),x,x*,x*,x*,x*
+Rhenium,x,-,-,-,x
+Selenium,x,-,-,-,x
+Silica,x,-,-,-,-
+Silicon,x,x*,-,x,x
+Silver,x,-,-,-,-
+Strontium,x,x,-,-,x
+Talc,x,-,-,-,-
+Tantalum,x,x,x,x,x
+Tellurium,x,-,x,-,x
+Tin,x,-,x,-,-
+Titanium,x,x*,x,x,x
+Tungsten,x,x,x,x,x
+Uranium,-,-,-,x,-
+Vanadium,x,x,x,x,x
+Zinc,x,-,x,-,-
+Zirconium,x,-,x,-,x
+Notes:
+"The table lists unique materials mapped to a canonical OECD name. An 'x' denotes presence on a list. An 'x*' indicates that the material is present, but listed under a different name in that organization's original list. Sources: OECD (2024), 'OECD Inventory of Export Restrictions on Industrial Raw Materials 2024'; EU (2024), Regulation (EU) 2024/1252 on Critical Raw Materials; USGS (2022), 'US Geological Survey Releases 2022 List of Critical Minerals'; CMI (2025), 'Breaking: The CMI Critical Minerals List 2025'; Japan (IEA), 'International Resource Strategy: National Stockpiling System'."

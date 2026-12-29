@@ -1,0 +1,13 @@
+hs2007,year,kind,value_before_bn,value_bn,value_after_bn,largest_exporter,largest_importer,share_of_largest_flow
+282200,2022,drop,4.947,2.047,4.67,Dem. Rep. of the Congo,Zambia,0.12
+282200,2023,jump,2.047,4.67,0.766,Dem. Rep. of the Congo,China,0.57
+711039,2021,jump,0.618,1.441,0.7,South Africa,USA,0.39
+740620,2020,drop,1.026,0.235,0.822,Malaysia,Japan,0.16
+760320,2022,jump,0.458,0.977,0.473,USA,Malaysia,0.42
+280530,2011,jump,0.266,0.973,0.481,China,Japan,0.59
+750511,2012,drop,0.433,0.21,0.671,Australia,Belgium,0.25
+261210,2021,drop,0.398,0.181,0.492,Namibia,France,0.32
+262091,2011,jump,0.002,0.439,0.135,Spain,Japan,0.99
+720250,2022,jump,0.133,0.289,0.141,Indonesia,China,0.25
+284430,2017,jump,0.052,0.112,0.047,United Kingdom,Rep. of Korea,0.62
+280480,2012,jump,0.021,0.1,0.017,Namibia,Malaysia,0.84

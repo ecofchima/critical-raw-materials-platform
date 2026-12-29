@@ -1,0 +1,22 @@
+check,result
+rows,4647418
+distinct codes,293
+"repeated year, exporter, importer and code",0
+"zero, negative or missing values",0
+flows from a country to itself,0
+country codes without a name,0
+ISO3 codes used by two country codes in the same year,0
+"largest gap between code totals and step 3, thousand USD",0.0
+"flows without a quantity, % of rows",2.38
+"flows without a quantity, % of value",0.26
+"flows flagged ""likely error""",86620
+"flows flagged ""likely error"", % of value",0.6
+"flows flagged ""unusual price, cannot be checked""",260
+"flows flagged ""unusual price, cannot be checked"", % of value",0.0
+"flows flagged ""unusual price, seen in other years""",50239
+"flows flagged ""unusual price, seen in other years"", % of value",0.42
+"flows flagged ""unusual price, small shipment""",211724
+"flows flagged ""unusual price, small shipment"", % of value",0.01
+"code-years where one flow priced far too low is over half of all tonnes, flagged ""likely error""",108
+"code-years where one flow priced far too low is over half of all tonnes, flagged ""unusual price, cannot be checked""",5
+"code-years where one flow priced far too low is over half of all tonnes, flagged ""unusual price, seen in other years""",35

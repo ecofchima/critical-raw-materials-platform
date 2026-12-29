@@ -1,0 +1,100 @@
+version,network,codes,hs2007,materials,uses_of_each_material
+oecd,Aluminium,28,260600; 262040; 281810; 281820; 281830; 282612; 282732; 283322; 283330; 760110; 760120; 760200; 760310; 760320; 760410; 760421; 760429; 760511; 760519; 760521; 760529; 760611; 760612; 760691; 760692; 760711; 760719; 760720,Aluminium,
+oecd,Antimony,5,261710; 282580; 811010; 811020; 811090,Antimony,
+oecd,Arsenic,2,262060; 280480,Arsenic,
+oecd,Barytes,1,251110,Barytes,
+oecd,Beryllium,3,811212; 811213; 811219,Beryllium,
+oecd,Bismuth,1,810600,Bismuth,
+oecd,Borates,7,252810; 252890; 281000; 284011; 284019; 284020; 284030,Borates,
+oecd,Chromium,6,261000; 281910; 281990; 811221; 811222; 811229,Chromium,
+oecd,Cobalt,5,260500; 282200; 810520; 810530; 810590,Cobalt,
+oecd,Coking coal,1,270112,Coking coal,
+oecd,Copper,38,260300; 262030; 282550; 282741; 283325; 740100; 740200; 740311; 740312; 740313; 740319; 740321; 740322; 740329; 740400; 740500; 740610; 740620; 740710; 740721; 740729; 740811; 740819; 740821; 740822; 740829; 740911; 740919; 740921; 740929; 740931; 740939; 740940; 740990; 741011; 741012; 741021; 741022,Copper,
+oecd,Feldspar,1,252910,Feldspar,
+oecd,Fluorspar,3,252921; 252922; 252930,Fluorspar,
+oecd,Lead,13,260700; 262021; 262029; 282410; 282490; 780110; 780191; 780199; 780200; 780411; 780419; 780420; 780600,Lead,
+oecd,Lithium,2,282520; 283691,Lithium,
+oecd,Magnesium,8,281610; 282731; 283321; 810411; 810419; 810420; 810430; 810490,Magnesium,
+oecd,Manganese,6,260200; 282010; 282090; 284161; 284169; 811100,Manganese,
+oecd,Molybdenum,10,261310; 261390; 282570; 284170; 810210; 810294; 810295; 810296; 810297; 810299,Molybdenum,
+oecd,Natural graphite,2,250410; 250490,Natural graphite,
+oecd,Nickel,16,260400; 282540; 282735; 283324; 750110; 750120; 750210; 750220; 750300; 750400; 750511; 750512; 750521; 750522; 750610; 750620,Nickel,
+oecd,Phosphates,11,251010; 251020; 280470; 280920; 283522; 283524; 283525; 283526; 283529; 283531; 283539,Phosphates,
+oecd,Platinum-group metals,12,261690; 284390; 711011; 711019; 711021; 711029; 711031; 711039; 711041; 711049; 711100; 711292,Platinum-group metals,
+oecd,Potash,3,310420; 310430; 310490,Potash,
+oecd,Rare-earth elements,3,280530; 284610; 284690,Rare-earth elements,
+oecd,Selenium,1,280490,Selenium,
+oecd,Shared code 261590,1,261590,Niobium; Tantalum; Vanadium,"Niobium: High-strength steel, and superalloys for aerospace. Tantalum: Capacitors, alloys, carbides. Vanadium: Alloying of iron and steel, and catalysts for chemicals"
+oecd,Shared code 262091,1,262091,Antimony; Beryllium; Chromium,"Antimony: Flame retardants, lead-acid batteries, ammunition. Beryllium: Consumer electronics, aerospace and defence, often as copper alloy. Chromium: Stainless and heat-resisting steel, superalloys"
+oecd,Shared code 280450,1,280450,Borates; Tellurium,"Borates: Glass and ceramics, abrasives, cleaning products, insulation. Tellurium: Thin-film solar cells (cadmium telluride), thermoelectric devices"
+oecd,Shared code 280519,1,280519,Beryllium; Magnesium; Strontium,"Beryllium: Consumer electronics, aerospace and defence, often as copper alloy. Magnesium: Not named by the HS text of this code. Kept because the OECD lists it. Strontium: Drilling fluids, ferrite magnets, pyrotechnics"
+oecd,Shared code 282560,1,282560,Germanium; Zirconium,"Germanium: Fibre optics, and solar cells for satellites. Zirconium: Ceramics, foundry sand, refractories, chemicals"
+oecd,Shared code 284310,1,284310,Platinum-group metals; Silver,"Platinum-group metals: Catalytic converters, chemical and refining catalysts, electronics. Silver: Electrical and electronics, solar panels, coins, jewellery"
+oecd,Shared code 711230,1,711230,Platinum-group metals; Silver,"Platinum-group metals: Catalytic converters, chemical and refining catalysts, electronics. Silver: Electrical and electronics, solar panels, coins, jewellery"
+oecd,Shared code 711299,1,711299,Platinum-group metals; Silver,"Platinum-group metals: Catalytic converters, chemical and refining catalysts, electronics. Silver: Electrical and electronics, solar panels, coins, jewellery"
+oecd,Shared code 811292,1,811292,Gallium; Germanium; Indium; Niobium; Rhenium; Vanadium,"Gallium: Semiconductor wafers (gallium arsenide and nitride), LEDs, lasers, solar cells. Germanium: Fibre optics, and solar cells for satellites. Indium: Indium tin oxide coatings for flat screens, solders, semiconductors. Niobium: High-strength steel, and superalloys for aerospace. Rhenium: Turbine-engine superalloys, and petroleum-reforming catalysts. Vanadium: Alloying of iron and steel, and catalysts for chemicals"
+oecd,Shared code 811299,1,811299,Gallium; Germanium; Indium; Niobium; Rhenium; Vanadium,"Gallium: Semiconductor wafers (gallium arsenide and nitride), LEDs, lasers, solar cells. Germanium: Fibre optics, and solar cells for satellites. Indium: Indium tin oxide coatings for flat screens, solders, semiconductors. Niobium: High-strength steel, and superalloys for aerospace. Rhenium: Turbine-engine superalloys, and petroleum-reforming catalysts. Vanadium: Alloying of iron and steel, and catalysts for chemicals"
+oecd,Silicon,8,280461; 280469; 281122; 283911; 283919; 283990; 284210; 284920,Silicon,
+oecd,Silver,7,261610; 284321; 284329; 710610; 710691; 710692; 710700,Silver,
+oecd,Strontium,2,281640; 283692,Strontium,
+oecd,Tantalum,3,810320; 810330; 810390,Tantalum,
+oecd,Tin,6,260900; 800110; 800120; 800200; 800300; 800700,Tin,
+oecd,Titanium,5,261400; 282300; 810820; 810830; 810890,Titanium,
+oecd,Tungsten,7,261100; 284180; 810110; 810194; 810196; 810197; 810199,Tungsten,
+oecd,Vanadium,1,282530,Vanadium,
+oecd,Zinc,13,260800; 262011; 262019; 281700; 790111; 790112; 790120; 790200; 790310; 790390; 790400; 790500; 790700,Zinc,
+oecd,Zirconium,4,261510; 810920; 810930; 810990,Zirconium,
+all,Aluminium,27,260600; 262040; 281810; 281820; 281830; 282732; 283322; 283330; 760110; 760120; 760200; 760310; 760320; 760410; 760421; 760429; 760511; 760519; 760521; 760529; 760611; 760612; 760691; 760692; 760711; 760719; 760720,Aluminium,
+all,Antimony,5,261710; 282580; 811010; 811020; 811090,Antimony,
+all,Arsenic,2,262060; 280480,Arsenic,
+all,Barytes,3,251110; 283327; 283660,Barytes,
+all,Beryllium,3,811212; 811213; 811219,Beryllium,
+all,Bismuth,1,810600,Bismuth,
+all,Borates,7,252810; 252890; 281000; 284011; 284019; 284020; 284030,Borates,
+all,Chromium,11,261000; 281910; 281990; 284130; 284150; 720241; 720249; 720250; 811221; 811222; 811229,Chromium,
+all,Cobalt,5,260500; 282200; 810520; 810530; 810590,Cobalt,
+all,Coking coal,1,270112,Coking coal,
+all,Copper,38,260300; 262030; 282550; 282741; 283325; 740100; 740200; 740311; 740312; 740313; 740319; 740321; 740322; 740329; 740400; 740500; 740610; 740620; 740710; 740721; 740729; 740811; 740819; 740821; 740822; 740829; 740911; 740919; 740921; 740929; 740931; 740939; 740940; 740990; 741011; 741012; 741021; 741022,Copper,
+all,Feldspar,1,252910,Feldspar,
+all,Fluorspar,5,252921; 252922; 252930; 281111; 282630,Fluorspar,
+all,Lead,13,260700; 262021; 262029; 282410; 282490; 780110; 780191; 780199; 780200; 780411; 780419; 780420; 780600,Lead,
+all,Lithium,2,282520; 283691,Lithium,
+all,Magnesium,11,251910; 251990; 253020; 281610; 282731; 283321; 810411; 810419; 810420; 810430; 810490,Magnesium,
+all,Manganese,9,260200; 282010; 282090; 284161; 284169; 720211; 720219; 720230; 811100,Manganese,
+all,Molybdenum,11,261310; 261390; 282570; 284170; 720270; 810210; 810294; 810295; 810296; 810297; 810299,Molybdenum,
+all,Natural graphite,2,250410; 250490,Natural graphite,
+all,"Natural graphite, kept apart",3,380110; 380120; 380190,Natural graphite,
+all,Nickel,17,260400; 282540; 282735; 283324; 720260; 750110; 750120; 750210; 750220; 750300; 750400; 750511; 750512; 750521; 750522; 750610; 750620,Nickel,
+all,Niobium,1,720293,Niobium,
+all,Phosphates,11,251010; 251020; 280470; 280920; 283522; 283524; 283525; 283526; 283529; 283531; 283539,Phosphates,
+all,"Phosphates, kept apart",3,310310; 310530; 310540,Phosphates,
+all,Platinum-group metals,12,261690; 284390; 711011; 711019; 711021; 711029; 711031; 711039; 711041; 711049; 711100; 711292,Platinum-group metals,
+all,Potash,4,283421; 310420; 310430; 310490,Potash,
+all,Rare-earth elements,3,280530; 284610; 284690,Rare-earth elements,
+all,Selenium,1,280490,Selenium,
+all,Shared code 261590,1,261590,Niobium; Tantalum; Vanadium,"Niobium: High-strength steel, and superalloys for aerospace. Tantalum: Capacitors, alloys, carbides. Vanadium: Alloying of iron and steel, and catalysts for chemicals"
+all,Shared code 262091,1,262091,Antimony; Beryllium; Chromium,"Antimony: Flame retardants, lead-acid batteries, ammunition. Beryllium: Consumer electronics, aerospace and defence, often as copper alloy. Chromium: Stainless and heat-resisting steel, superalloys"
+all,Shared code 280450,1,280450,Borates; Tellurium,"Borates: Glass and ceramics, abrasives, cleaning products, insulation. Tellurium: Thin-film solar cells (cadmium telluride), thermoelectric devices"
+all,Shared code 280519,1,280519,Beryllium; Magnesium; Strontium,"Beryllium: Consumer electronics, aerospace and defence, often as copper alloy. Magnesium: Not named by the HS text of this code. Kept because the OECD lists it. Strontium: Drilling fluids, ferrite magnets, pyrotechnics"
+all,Shared code 281640,1,281640,Barytes; Strontium,"Barytes: Weighting agent in drilling fluids; filler in paint, plastics and rubber. Strontium: Drilling fluids, ferrite magnets, pyrotechnics"
+all,Shared code 282560,1,282560,Germanium; Zirconium,"Germanium: Fibre optics, and solar cells for satellites. Zirconium: Ceramics, foundry sand, refractories, chemicals"
+all,Shared code 282612,1,282612,Aluminium; Fluorspar,"Aluminium: Alumina for aluminium metal; abrasives, ceramics, chemicals, refractories. Fluorspar: Hydrogen fluoride for refrigerants, fluoropolymers and semiconductor etching"
+all,Shared code 284310,1,284310,Platinum-group metals; Silver,"Platinum-group metals: Catalytic converters, chemical and refining catalysts, electronics. Silver: Electrical and electronics, solar panels, coins, jewellery"
+all,Shared code 711230,1,711230,Platinum-group metals; Silver,"Platinum-group metals: Catalytic converters, chemical and refining catalysts, electronics. Silver: Electrical and electronics, solar panels, coins, jewellery"
+all,Shared code 711299,1,711299,Platinum-group metals; Silver,"Platinum-group metals: Catalytic converters, chemical and refining catalysts, electronics. Silver: Electrical and electronics, solar panels, coins, jewellery"
+all,Shared code 811292,1,811292,Gallium; Germanium; Hafnium; Indium; Niobium; Rhenium; Vanadium,"Gallium: Semiconductor wafers (gallium arsenide and nitride), LEDs, lasers, solar cells. Germanium: Fibre optics, and solar cells for satellites. Hafnium: Superalloys. Indium: Indium tin oxide coatings for flat screens, solders, semiconductors. Niobium: High-strength steel, and superalloys for aerospace. Rhenium: Turbine-engine superalloys, and petroleum-reforming catalysts. Vanadium: Alloying of iron and steel, and catalysts for chemicals"
+all,Shared code 811299,1,811299,Gallium; Germanium; Hafnium; Indium; Niobium; Rhenium; Vanadium,"Gallium: Semiconductor wafers (gallium arsenide and nitride), LEDs, lasers, solar cells. Germanium: Fibre optics, and solar cells for satellites. Hafnium: Superalloys. Indium: Indium tin oxide coatings for flat screens, solders, semiconductors. Niobium: High-strength steel, and superalloys for aerospace. Rhenium: Turbine-engine superalloys, and petroleum-reforming catalysts. Vanadium: Alloying of iron and steel, and catalysts for chemicals"
+all,Silicon,10,280461; 280469; 281122; 283911; 283919; 283990; 284210; 284920; 720221; 720229,Silicon,
+all,Silver,7,261610; 284321; 284329; 710610; 710691; 710692; 710700,Silver,
+all,Strontium,1,283692,Strontium,
+all,Tantalum,3,810320; 810330; 810390,Tantalum,
+all,Thallium,3,811251; 811252; 811259,Thallium,
+all,Tin,6,260900; 800110; 800120; 800200; 800300; 800700,Tin,
+all,Titanium,6,261400; 282300; 720291; 810820; 810830; 810890,Titanium,
+all,"Titanium, kept apart",2,320611; 320619,Titanium,
+all,Tungsten,8,261100; 284180; 720280; 810110; 810194; 810196; 810197; 810199,Tungsten,
+all,Uranium,3,261210; 284410; 284420,Uranium,
+all,"Uranium, kept apart",1,284430,Uranium,
+all,Vanadium,2,282530; 720292,Vanadium,
+all,Zinc,13,260800; 262011; 262019; 281700; 790111; 790112; 790120; 790200; 790310; 790390; 790400; 790500; 790700,Zinc,
+all,Zirconium,4,261510; 810920; 810930; 810990,Zirconium,

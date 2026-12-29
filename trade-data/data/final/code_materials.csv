@@ -1,0 +1,319 @@
+hs2007,material,layer,use,status,usgs_2025,eu_2024,japan_2026,korea_38,korea_51,cmi_2025
+250410,Natural graphite,OECD,Main results,Confirmed,1,1,1,1,1,1
+250490,Natural graphite,OECD,Main results,Confirmed,1,1,1,1,1,1
+251010,Phosphates,OECD,Main results,Confirmed,1,1,1,0,1,0
+251020,Phosphates,OECD,Main results,Confirmed,1,1,1,0,1,0
+251110,Barytes,OECD,Main results,Confirmed,1,1,1,0,0,0
+251910,Magnesium,Added,Main results,Add,1,1,1,1,1,1
+251990,Magnesium,Added,Main results,Add,1,1,1,1,1,1
+252810,Borates,OECD,Main results,Keep (OECD only),1,1,1,0,0,0
+252890,Borates,OECD,Main results,Confirmed,1,1,1,0,0,0
+252910,Feldspar,OECD,Main results,Confirmed,0,1,0,0,0,0
+252921,Fluorspar,OECD,Main results,Confirmed,1,1,1,0,1,0
+252922,Fluorspar,OECD,Main results,Confirmed,1,1,1,0,1,0
+252930,Fluorspar,OECD,Main results,"Keep, with a note",1,1,1,0,1,0
+253020,Magnesium,Added,Main results,Add,1,1,1,1,1,1
+260200,Manganese,OECD,Main results,Confirmed,1,1,1,1,1,1
+260300,Copper,OECD,Main results,Confirmed,1,1,0,1,1,1
+260400,Nickel,OECD,Main results,Confirmed,1,1,1,1,1,1
+260500,Cobalt,OECD,Main results,Confirmed,1,1,1,1,1,1
+260600,Aluminium,OECD,Main results,Confirmed,1,1,0,1,1,1
+260700,Lead,OECD,Main results,Confirmed,1,0,0,1,1,0
+260800,Zinc,OECD,Main results,Confirmed,1,0,0,1,1,0
+260900,Tin,OECD,Main results,Keep (OECD only),1,0,0,1,1,0
+261000,Chromium,OECD,Main results,Confirmed,1,0,1,1,1,0
+261100,Tungsten,OECD,Main results,Confirmed,1,1,1,1,1,1
+261210,Uranium,Added,Main results,Add,1,0,1,0,0,1
+261310,Molybdenum,OECD,Main results,Confirmed,0,0,1,1,1,0
+261390,Molybdenum,OECD,Main results,Confirmed,0,0,1,1,1,0
+261400,Titanium,OECD,Main results,Confirmed,1,1,1,1,1,1
+261510,Zirconium,OECD,Main results,Confirmed,1,0,1,1,1,0
+261590,Niobium,OECD,Main results,Confirmed,1,1,1,1,1,1
+261590,Tantalum,OECD,Main results,Confirmed,1,1,1,1,1,1
+261590,Vanadium,OECD,Main results,Confirmed,1,1,1,1,1,1
+261610,Silver,OECD,Main results,Confirmed,1,0,0,0,0,0
+261690,Platinum-group metals,OECD,Main results,Keep (OECD only),1,1,1,1,1,1
+261710,Antimony,OECD,Main results,Confirmed,1,1,1,1,1,1
+262011,Zinc,OECD,Main results,Keep (OECD only),1,0,0,1,1,0
+262019,Zinc,OECD,Main results,Keep (OECD only),1,0,0,1,1,0
+262021,Lead,OECD,Main results,Keep (OECD only),1,0,0,1,1,0
+262029,Lead,OECD,Main results,Keep (OECD only),1,0,0,1,1,0
+262030,Copper,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+262040,Aluminium,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+262060,Arsenic,OECD,Main results,Keep (OECD only),1,1,0,0,0,0
+262091,Antimony,OECD,Main results,Keep (OECD only),1,1,1,1,1,1
+262091,Beryllium,OECD,Main results,Keep (OECD only),1,1,1,0,0,1
+262091,Chromium,OECD,Main results,Keep (OECD only),1,0,1,1,1,0
+270112,Coking coal,OECD,Main results,Keep (OECD only),1,1,0,0,0,0
+280450,Borates,OECD,Main results,Keep (OECD only),1,1,1,0,0,0
+280450,Tellurium,OECD,Main results,Confirmed,1,0,1,0,0,0
+280461,Silicon,OECD,Main results,Confirmed,1,1,1,1,1,1
+280469,Silicon,OECD,Main results,Confirmed,1,1,1,1,1,1
+280470,Phosphates,OECD,Main results,Keep (OECD only),1,1,1,0,1,0
+280480,Arsenic,OECD,Main results,Confirmed,1,1,0,0,0,0
+280490,Selenium,OECD,Main results,Confirmed,0,0,1,1,1,0
+280519,Beryllium,OECD,Main results,"Keep, with a note",1,1,1,0,0,1
+280519,Magnesium,OECD,Main results,"Keep, with a note",1,1,1,1,1,1
+280519,Strontium,OECD,Main results,Confirmed,0,1,1,1,1,0
+280530,Rare-earth elements,OECD,Main results,Confirmed,1,1,1,1,1,1
+280920,Phosphates,OECD,Main results,Keep (OECD only),1,1,1,0,1,0
+281000,Borates,OECD,Main results,Confirmed,1,1,1,0,0,0
+281111,Fluorspar,Added,Main results,Add,1,1,1,0,1,0
+281122,Silicon,OECD,Main results,Keep (OECD only),1,1,1,1,1,1
+281610,Magnesium,OECD,Main results,Confirmed,1,1,1,1,1,1
+281640,Barytes,Added,"Main results, shared code",Add,1,1,1,0,0,0
+281640,Strontium,OECD,Main results,Confirmed,0,1,1,1,1,0
+281700,Zinc,OECD,Main results,Confirmed,1,0,0,1,1,0
+281810,Aluminium,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+281820,Aluminium,OECD,Main results,Confirmed,1,1,0,1,1,1
+281830,Aluminium,OECD,Main results,Confirmed,1,1,0,1,1,1
+281910,Chromium,OECD,Main results,Confirmed,1,0,1,1,1,0
+281990,Chromium,OECD,Main results,Confirmed,1,0,1,1,1,0
+282010,Manganese,OECD,Main results,Confirmed,1,1,1,1,1,1
+282090,Manganese,OECD,Main results,Keep (OECD only),1,1,1,1,1,1
+282200,Cobalt,OECD,Main results,Confirmed,1,1,1,1,1,1
+282300,Titanium,OECD,Main results,Confirmed,1,1,1,1,1,1
+282410,Lead,OECD,Main results,Keep (OECD only),1,0,0,1,1,0
+282490,Lead,OECD,Main results,Keep (OECD only),1,0,0,1,1,0
+282520,Lithium,OECD,Main results,Confirmed,1,1,1,1,1,1
+282530,Vanadium,OECD,Main results,Confirmed,1,1,1,1,1,1
+282540,Nickel,OECD,Main results,Keep (OECD only),1,1,1,1,1,1
+282550,Copper,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+282560,Germanium,OECD,Main results,Confirmed,1,1,1,0,1,1
+282560,Zirconium,OECD,Main results,Confirmed,1,0,1,1,1,0
+282570,Molybdenum,OECD,Main results,Confirmed,0,0,1,1,1,0
+282580,Antimony,OECD,Main results,Confirmed,1,1,1,1,1,1
+282612,Aluminium,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+282612,Fluorspar,Added,"Main results, shared code",Add,1,1,1,0,1,0
+282630,Fluorspar,Added,Main results,Add,1,1,1,0,1,0
+282731,Magnesium,OECD,Main results,Confirmed,1,1,1,1,1,1
+282732,Aluminium,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+282735,Nickel,OECD,Main results,Keep (OECD only),1,1,1,1,1,1
+282741,Copper,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+283321,Magnesium,OECD,Main results,Confirmed,1,1,1,1,1,1
+283322,Aluminium,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+283324,Nickel,OECD,Main results,Confirmed,1,1,1,1,1,1
+283325,Copper,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+283327,Barytes,Added,Main results,Add,1,1,1,0,0,0
+283330,Aluminium,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+283421,Potash,Added,Main results,Add,1,0,0,0,0,0
+283522,Phosphates,OECD,Main results,Keep (OECD only),1,1,1,0,1,0
+283524,Phosphates,OECD,Main results,Keep (OECD only),1,1,1,0,1,0
+283525,Phosphates,OECD,Main results,Confirmed,1,1,1,0,1,0
+283526,Phosphates,OECD,Main results,Confirmed,1,1,1,0,1,0
+283529,Phosphates,OECD,Main results,Keep (OECD only),1,1,1,0,1,0
+283531,Phosphates,OECD,Main results,Keep (OECD only),1,1,1,0,1,0
+283539,Phosphates,OECD,Main results,Keep (OECD only),1,1,1,0,1,0
+283660,Barytes,Added,Main results,Add,1,1,1,0,0,0
+283691,Lithium,OECD,Main results,Confirmed,1,1,1,1,1,1
+283692,Strontium,OECD,Main results,Confirmed,0,1,1,1,1,0
+283911,Silicon,OECD,Main results,Keep (OECD only),1,1,1,1,1,1
+283919,Silicon,OECD,Main results,Keep (OECD only),1,1,1,1,1,1
+283990,Silicon,OECD,Main results,Keep (OECD only),1,1,1,1,1,1
+284011,Borates,OECD,Main results,Confirmed,1,1,1,0,0,0
+284019,Borates,OECD,Main results,Confirmed,1,1,1,0,0,0
+284020,Borates,OECD,Main results,Keep (OECD only),1,1,1,0,0,0
+284030,Borates,OECD,Main results,Keep (OECD only),1,1,1,0,0,0
+284130,Chromium,Added,Main results,Add,1,0,1,1,1,0
+284150,Chromium,Added,Main results,Add,1,0,1,1,1,0
+284161,Manganese,OECD,Main results,Keep (OECD only),1,1,1,1,1,1
+284169,Manganese,OECD,Main results,Keep (OECD only),1,1,1,1,1,1
+284170,Molybdenum,OECD,Main results,Confirmed,0,0,1,1,1,0
+284180,Tungsten,OECD,Main results,Confirmed,1,1,1,1,1,1
+284210,Silicon,OECD,Main results,Keep (OECD only),1,1,1,1,1,1
+284310,Platinum-group metals,OECD,Main results,Keep (OECD only),1,1,1,1,1,1
+284310,Silver,OECD,Main results,Keep (OECD only),1,0,0,0,0,0
+284321,Silver,OECD,Main results,Confirmed,1,0,0,0,0,0
+284329,Silver,OECD,Main results,Confirmed,1,0,0,0,0,0
+284390,Platinum-group metals,OECD,Main results,Keep (OECD only),1,1,1,1,1,1
+284410,Uranium,Added,Main results,Add,1,0,1,0,0,1
+284420,Uranium,Added,Main results,Add,1,0,1,0,0,1
+284430,Uranium,Added,Keep apart from main results,Add,1,0,1,0,0,1
+284610,Rare-earth elements,OECD,Main results,Confirmed,1,1,1,1,1,1
+284690,Rare-earth elements,OECD,Main results,Confirmed,1,1,1,1,1,1
+284920,Silicon,OECD,Main results,Keep (OECD only),1,1,1,1,1,1
+310310,Phosphates,Added,Keep apart from main results,Add,1,1,1,0,1,0
+310420,Potash,OECD,Main results,Confirmed,1,0,0,0,0,0
+310430,Potash,OECD,Main results,Confirmed,1,0,0,0,0,0
+310490,Potash,OECD,Main results,Confirmed,1,0,0,0,0,0
+310530,Phosphates,Added,Keep apart from main results,Add,1,1,1,0,1,0
+310540,Phosphates,Added,Keep apart from main results,Add,1,1,1,0,1,0
+320611,Titanium,Added,Keep apart from main results,Add,1,1,1,1,1,1
+320619,Titanium,Added,Keep apart from main results,Add,1,1,1,1,1,1
+380110,Natural graphite,Added,Keep apart from main results,Add,1,1,1,1,1,1
+380120,Natural graphite,Added,Keep apart from main results,Add,1,1,1,1,1,1
+380190,Natural graphite,Added,Keep apart from main results,Add,1,1,1,1,1,1
+710610,Silver,OECD,Main results,Confirmed,1,0,0,0,0,0
+710691,Silver,OECD,Main results,Confirmed,1,0,0,0,0,0
+710692,Silver,OECD,Main results,Confirmed,1,0,0,0,0,0
+710700,Silver,OECD,Main results,Keep (OECD only),1,0,0,0,0,0
+711011,Platinum-group metals,OECD,Main results,Confirmed,1,1,1,1,1,1
+711019,Platinum-group metals,OECD,Main results,Confirmed,1,1,1,1,1,1
+711021,Platinum-group metals,OECD,Main results,Confirmed,1,1,1,1,1,1
+711029,Platinum-group metals,OECD,Main results,Confirmed,1,1,1,1,1,1
+711031,Platinum-group metals,OECD,Main results,Confirmed,1,1,1,1,1,1
+711039,Platinum-group metals,OECD,Main results,Confirmed,1,1,1,1,1,1
+711041,Platinum-group metals,OECD,Main results,Confirmed,1,1,1,1,1,1
+711049,Platinum-group metals,OECD,Main results,Confirmed,1,1,1,1,1,1
+711100,Platinum-group metals,OECD,Main results,Keep (OECD only),1,1,1,1,1,1
+711230,Platinum-group metals,OECD,Main results,Keep (OECD only),1,1,1,1,1,1
+711230,Silver,OECD,Main results,Keep (OECD only),1,0,0,0,0,0
+711292,Platinum-group metals,OECD,Main results,Confirmed,1,1,1,1,1,1
+711299,Platinum-group metals,OECD,Main results,Keep (OECD only),1,1,1,1,1,1
+711299,Silver,OECD,Main results,Confirmed,1,0,0,0,0,0
+720211,Manganese,Added,Main results,Add,1,1,1,1,1,1
+720219,Manganese,Added,Main results,Add,1,1,1,1,1,1
+720221,Silicon,Added,Main results,Add,1,1,1,1,1,1
+720229,Silicon,Added,Main results,Add,1,1,1,1,1,1
+720230,Manganese,Added,Main results,Add,1,1,1,1,1,1
+720241,Chromium,Added,Main results,Add,1,0,1,1,1,0
+720249,Chromium,Added,Main results,Add,1,0,1,1,1,0
+720250,Chromium,Added,Main results,Add,1,0,1,1,1,0
+720260,Nickel,Added,Main results,Add,1,1,1,1,1,1
+720270,Molybdenum,Added,Main results,Add,0,0,1,1,1,0
+720280,Tungsten,Added,Main results,Add,1,1,1,1,1,1
+720291,Titanium,Added,Main results,Add,1,1,1,1,1,1
+720292,Vanadium,Added,Main results,Add,1,1,1,1,1,1
+720293,Niobium,Added,Main results,Add,1,1,1,1,1,1
+740100,Copper,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+740200,Copper,OECD,Main results,Confirmed,1,1,0,1,1,1
+740311,Copper,OECD,Main results,Confirmed,1,1,0,1,1,1
+740312,Copper,OECD,Main results,Confirmed,1,1,0,1,1,1
+740313,Copper,OECD,Main results,Confirmed,1,1,0,1,1,1
+740319,Copper,OECD,Main results,Confirmed,1,1,0,1,1,1
+740321,Copper,OECD,Main results,Confirmed,1,1,0,1,1,1
+740322,Copper,OECD,Main results,Confirmed,1,1,0,1,1,1
+740329,Copper,OECD,Main results,Confirmed,1,1,0,1,1,1
+740400,Copper,OECD,Main results,Confirmed,1,1,0,1,1,1
+740500,Copper,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+740610,Copper,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+740620,Copper,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+740710,Copper,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+740721,Copper,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+740729,Copper,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+740811,Copper,OECD,Main results,Confirmed,1,1,0,1,1,1
+740819,Copper,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+740821,Copper,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+740822,Copper,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+740829,Copper,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+740911,Copper,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+740919,Copper,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+740921,Copper,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+740929,Copper,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+740931,Copper,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+740939,Copper,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+740940,Copper,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+740990,Copper,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+741011,Copper,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+741012,Copper,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+741021,Copper,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+741022,Copper,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+750110,Nickel,OECD,Main results,Confirmed,1,1,1,1,1,1
+750120,Nickel,OECD,Main results,Confirmed,1,1,1,1,1,1
+750210,Nickel,OECD,Main results,Confirmed,1,1,1,1,1,1
+750220,Nickel,OECD,Main results,Confirmed,1,1,1,1,1,1
+750300,Nickel,OECD,Main results,Confirmed,1,1,1,1,1,1
+750400,Nickel,OECD,Main results,Keep (OECD only),1,1,1,1,1,1
+750511,Nickel,OECD,Main results,Keep (OECD only),1,1,1,1,1,1
+750512,Nickel,OECD,Main results,Keep (OECD only),1,1,1,1,1,1
+750521,Nickel,OECD,Main results,Keep (OECD only),1,1,1,1,1,1
+750522,Nickel,OECD,Main results,Keep (OECD only),1,1,1,1,1,1
+750610,Nickel,OECD,Main results,Keep (OECD only),1,1,1,1,1,1
+750620,Nickel,OECD,Main results,Keep (OECD only),1,1,1,1,1,1
+760110,Aluminium,OECD,Main results,Confirmed,1,1,0,1,1,1
+760120,Aluminium,OECD,Main results,Confirmed,1,1,0,1,1,1
+760200,Aluminium,OECD,Main results,Confirmed,1,1,0,1,1,1
+760310,Aluminium,OECD,Main results,Confirmed,1,1,0,1,1,1
+760320,Aluminium,OECD,Main results,Confirmed,1,1,0,1,1,1
+760410,Aluminium,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+760421,Aluminium,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+760429,Aluminium,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+760511,Aluminium,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+760519,Aluminium,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+760521,Aluminium,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+760529,Aluminium,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+760611,Aluminium,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+760612,Aluminium,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+760691,Aluminium,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+760692,Aluminium,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+760711,Aluminium,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+760719,Aluminium,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+760720,Aluminium,OECD,Main results,Keep (OECD only),1,1,0,1,1,1
+780110,Lead,OECD,Main results,Confirmed,1,0,0,1,1,0
+780191,Lead,OECD,Main results,Confirmed,1,0,0,1,1,0
+780199,Lead,OECD,Main results,Confirmed,1,0,0,1,1,0
+780200,Lead,OECD,Main results,Confirmed,1,0,0,1,1,0
+780411,Lead,OECD,Main results,Keep (OECD only),1,0,0,1,1,0
+780419,Lead,OECD,Main results,Keep (OECD only),1,0,0,1,1,0
+780420,Lead,OECD,Main results,Keep (OECD only),1,0,0,1,1,0
+780600,Lead,OECD,Main results,Keep (OECD only),1,0,0,1,1,0
+790111,Zinc,OECD,Main results,Confirmed,1,0,0,1,1,0
+790112,Zinc,OECD,Main results,Confirmed,1,0,0,1,1,0
+790120,Zinc,OECD,Main results,Confirmed,1,0,0,1,1,0
+790200,Zinc,OECD,Main results,Confirmed,1,0,0,1,1,0
+790310,Zinc,OECD,Main results,Keep (OECD only),1,0,0,1,1,0
+790390,Zinc,OECD,Main results,Keep (OECD only),1,0,0,1,1,0
+790400,Zinc,OECD,Main results,Keep (OECD only),1,0,0,1,1,0
+790500,Zinc,OECD,Main results,Keep (OECD only),1,0,0,1,1,0
+790700,Zinc,OECD,Main results,Keep (OECD only),1,0,0,1,1,0
+800110,Tin,OECD,Main results,Confirmed,1,0,0,1,1,0
+800120,Tin,OECD,Main results,Confirmed,1,0,0,1,1,0
+800200,Tin,OECD,Main results,Confirmed,1,0,0,1,1,0
+800300,Tin,OECD,Main results,Keep (OECD only),1,0,0,1,1,0
+800700,Tin,OECD,Main results,Keep (OECD only),1,0,0,1,1,0
+810110,Tungsten,OECD,Main results,Confirmed,1,1,1,1,1,1
+810194,Tungsten,OECD,Main results,Confirmed,1,1,1,1,1,1
+810196,Tungsten,OECD,Main results,Confirmed,1,1,1,1,1,1
+810197,Tungsten,OECD,Main results,Confirmed,1,1,1,1,1,1
+810199,Tungsten,OECD,Main results,Confirmed,1,1,1,1,1,1
+810210,Molybdenum,OECD,Main results,Confirmed,0,0,1,1,1,0
+810294,Molybdenum,OECD,Main results,Confirmed,0,0,1,1,1,0
+810295,Molybdenum,OECD,Main results,Confirmed,0,0,1,1,1,0
+810296,Molybdenum,OECD,Main results,Confirmed,0,0,1,1,1,0
+810297,Molybdenum,OECD,Main results,Confirmed,0,0,1,1,1,0
+810299,Molybdenum,OECD,Main results,Confirmed,0,0,1,1,1,0
+810320,Tantalum,OECD,Main results,Confirmed,1,1,1,1,1,1
+810330,Tantalum,OECD,Main results,Confirmed,1,1,1,1,1,1
+810390,Tantalum,OECD,Main results,Confirmed,1,1,1,1,1,1
+810411,Magnesium,OECD,Main results,Confirmed,1,1,1,1,1,1
+810419,Magnesium,OECD,Main results,Confirmed,1,1,1,1,1,1
+810420,Magnesium,OECD,Main results,Confirmed,1,1,1,1,1,1
+810430,Magnesium,OECD,Main results,Confirmed,1,1,1,1,1,1
+810490,Magnesium,OECD,Main results,Confirmed,1,1,1,1,1,1
+810520,Cobalt,OECD,Main results,Confirmed,1,1,1,1,1,1
+810530,Cobalt,OECD,Main results,Confirmed,1,1,1,1,1,1
+810590,Cobalt,OECD,Main results,Confirmed,1,1,1,1,1,1
+810600,Bismuth,OECD,Main results,Confirmed,1,1,1,1,1,1
+810820,Titanium,OECD,Main results,Confirmed,1,1,1,1,1,1
+810830,Titanium,OECD,Main results,Confirmed,1,1,1,1,1,1
+810890,Titanium,OECD,Main results,Confirmed,1,1,1,1,1,1
+810920,Zirconium,OECD,Main results,Confirmed,1,0,1,1,1,0
+810930,Zirconium,OECD,Main results,Confirmed,1,0,1,1,1,0
+810990,Zirconium,OECD,Main results,Confirmed,1,0,1,1,1,0
+811010,Antimony,OECD,Main results,Confirmed,1,1,1,1,1,1
+811020,Antimony,OECD,Main results,Confirmed,1,1,1,1,1,1
+811090,Antimony,OECD,Main results,Confirmed,1,1,1,1,1,1
+811100,Manganese,OECD,Main results,Confirmed,1,1,1,1,1,1
+811212,Beryllium,OECD,Main results,Confirmed,1,1,1,0,0,1
+811213,Beryllium,OECD,Main results,Confirmed,1,1,1,0,0,1
+811219,Beryllium,OECD,Main results,Confirmed,1,1,1,0,0,1
+811221,Chromium,OECD,Main results,Confirmed,1,0,1,1,1,0
+811222,Chromium,OECD,Main results,Confirmed,1,0,1,1,1,0
+811229,Chromium,OECD,Main results,Confirmed,1,0,1,1,1,0
+811251,Thallium,Added,Main results,Add,0,0,1,0,0,0
+811252,Thallium,Added,Main results,Add,0,0,1,0,0,0
+811259,Thallium,Added,Main results,Add,0,0,1,0,0,0
+811292,Gallium,OECD,Main results,Confirmed,1,1,1,1,1,1
+811292,Germanium,OECD,Main results,Confirmed,1,1,1,0,1,1
+811292,Hafnium,Added,"Main results, shared code",Add,1,1,1,0,0,0
+811292,Indium,OECD,Main results,Confirmed,1,0,1,1,1,1
+811292,Niobium,OECD,Main results,Confirmed,1,1,1,1,1,1
+811292,Rhenium,OECD,Main results,Confirmed,1,0,1,0,0,0
+811292,Vanadium,OECD,Main results,Confirmed,1,1,1,1,1,1
+811299,Gallium,OECD,Main results,Keep (OECD only),1,1,1,1,1,1
+811299,Germanium,OECD,Main results,Confirmed,1,1,1,0,1,1
+811299,Hafnium,Added,"Main results, shared code",Add,1,1,1,0,0,0
+811299,Indium,OECD,Main results,Keep (OECD only),1,0,1,1,1,1
+811299,Niobium,OECD,Main results,Confirmed,1,1,1,1,1,1
+811299,Rhenium,OECD,Main results,Confirmed,1,0,1,0,0,0
+811299,Vanadium,OECD,Main results,Confirmed,1,1,1,1,1,1

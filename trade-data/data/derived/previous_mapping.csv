@@ -1,0 +1,67 @@
+crm_gp,HSCodes,Count,Common_Uses
+Aluminium,"260600, 262040, 281810, 281820, 281830, 282612, 282732, 283322, 283330, 760110, 760120, 760200, 760310, 760320, 760410, 760421, 760429, 760511, 760519, 760521, 760529, 760611, 760612, 760691, 760692, 760711, 760719, 760720",28,"Electric vehicle (EV) bodies, high-voltage cables, and solar panel frames."
+Antimony,"261710, 262091, 282580, 811010, 811020, 811090",6,Flame retardants for EV plastics and semiconductors.
+Arsenic,"262060, 280480",2,Semiconductors for power electronics and solar cells.
+Barytes,251110,1,Drilling fluids for geothermal energy projects.
+Bentonite,250810,1,Drilling fluids for geothermal energy projects.
+Beryllium,"262091, 280519, 811212, 811213, 811219",5,Aerospace components for satellites and telecommunications.
+Bismuth,810600,1,Low-temperature solders for electronics and semiconductors.
+Borates,"252810, 252890, 280450, 281000, 284011, 284019, 284020, 284030",8,"Insulation, wind turbine blades, and boron-doped solar cells."
+Cadmium,"262091, 810720, 810730, 810790",4,Cadmium telluride (CdTe) solar cells.
+Chromium,"261000, 262091, 281910, 281990, 811221, 811222, 811229",7,Stainless steel for solar power plants and corrosion-resistant components.
+Cobalt,"260500, 282200, 810520, 810530, 810590",5,Lithium-ion batteries for EVs and energy storage systems.
+Coke,270400,1,Steel production for wind turbines and electric infrastructure.
+Coking coal,270112,1,Steelmaking for wind turbines and electric infrastructure.
+Copper,"260300, 262030, 282550, 282741, 283325, 740100, 740200, 740311, 740312, 740313, 740319, 740321, 740322, 740329, 740400, 740500, 740610, 740620, 740710, 740721, 740729, 740811, 740819, 740821, 740822, 740829, 740911, 740919, 740921, 740929, 740931, 740939, 740940, 740990, 741011, 741012, 741021, 741022",38,"Electrical wiring for grid infrastructure, motors, and EV components."
+Diamonds,"710210, 710221, 710229, 710231, 710239, 710510",6,Cutting tools for manufacturing renewable energy components.
+Diatomite,251200,1,Filtration for water treatment in green technologies.
+Feldspar,252910,1,Glass production for solar panels.
+Fluorspar,"252921, 252922, 252930",3,Manufacturing of lithium-ion batteries and solar PV panels.
+Gallium,"811292, 811299",2,Semiconductors for solar cells and high-efficiency LEDs.
+Garnet,251320,1,Abrasive for cutting and polishing materials used in green tech manufacturing.
+Germanium,"282560, 811292, 811299",3,Fiber optics for smart grids and infrared optics for thermal imaging.
+Gold,"261690, 284310, 284330, 710811, 710812, 710813, 710900, 711230, 711291",9,Electronics and as a catalyst in certain industrial processes.
+Gypsum,"252010, 252020",2,Building materials and agricultural applications.
+Indium,"811292, 811299",2,ITO (indium tin oxide) for solar cells and touchscreens.
+Industrial roundwood coniferous,"440310, 440320",2,Building and furniture manufacturing.
+Industrial roundwood non- coniferous non-tropical,"440391, 440392, 440399",3,Building and furniture manufacturing.
+Industrial roundwood non- coniferous tropical,"440341, 440349",2,Building and furniture manufacturing.
+Iron and steel,"250200, 260111, 260112, 260120, 261800, 261900, 282110, 720211, 720219, 720221, 720229, 720230, 720241, 720249, 720250, 720260, 720270, 720280, 720291, 720292, 720293, 720299, 720310, 720390, 720410, 720421, 720429, 720430, 720441, 720449, 720450, 720521, 720529, 720610, 720690, 720711, 720712, 720719, 720720, 720810, 720825, 720826, 720827, 720836, 720837, 720838, 720839, 720840, 720851, 720852, 720853, 720854, 720890, 720915, 720916, 720917, 720918, 720925, 720926, 720927, 720928, 720990, 721011, 721012, 721020, 721030, 721041, 721049, 721050, 721061, 721069, 721070, 721090, 721113, 721114, 721119, 721123, 721129, 721190, 721210, 721220, 721230, 721240, 721250, 721260, 721310, 721320, 721391, 721399, 721410, 721420, 721430, 721491, 721499, 721510, 721550, 721590, 721610, 721621, 721622, 721631, 721632, 721633, 721640, 721650, 721661, 721669, 721691, 721699, 721710, 721720, 721730, 721790, 721810, 721891, 721899, 721911, 721912, 721913, 721914, 721921, 721922, 721923, 721924, 721931, 721932, 721933, 721934, 721935, 721990, 722011, 722012, 722020, 722090, 722100, 722211, 722219, 722220, 722230, 722240, 722300, 722410, 722490, 722511, 722519, 722530, 722540, 722550, 722591, 722592, 722599, 722611, 722619, 722620, 722691, 722692, 722699, 722710, 722720, 722790, 722810, 722820, 722830, 722840, 722850, 722860, 722870, 722880, 722920, 722990",170,"Construction of wind turbines, EV chassis, and infrastructure."
+Kaolin,250700,1,Ceramics and composites for electronics.
+Lead,"260700, 262021, 262029, 282410, 282490, 780110, 780191, 780199, 780200, 780411, 780419, 780420, 780600",13,Grid-scale batteries and radiation shielding for nuclear energy.
+Limestone,"252100, 252210, 252220, 252230",4,Cement for construction of renewable energy infrastructure.
+Lithium,"282520, 283691",2,Key component for EV batteries and large-scale energy storage.
+Magnesite,"251910, 251990",2,Refractories for high-temperature industrial processes.
+Magnesium,"280519, 281610, 282731, 283321, 810411, 810419, 810420, 810430, 810490",9,"Lightweight alloys for EVs, wind turbines, and other green tech."
+Manganese,"260200, 282010, 282090, 284161, 284169, 811100",6,Steel alloys for turbine shafts and EV batteries.
+Mercury,"262060, 280540, 285200",3,Switching devices and catalysts.
+Metal waste and scrap,"261800, 261900, 262011, 262019, 262021, 262029, 262030, 262040, 262060, 262091, 262099, 711230, 711291, 711292, 711299, 720410, 720421, 720429, 720430, 720441, 720449, 720450, 740400, 750300, 760200, 780200, 790200, 800200, 810197, 810297, 810330, 810420, 810530, 810730, 810830, 810930, 811020, 811100, 811213, 811222, 811292",41,Some products can be upcycled while others are recyled
+Molybdenum,"261310, 261390, 282570, 284170, 810210, 810294, 810295, 810296, 810297, 810299",10,Steel alloys for components in offshore wind turbines.
+Natural graphite,"250410, 250490",2,Anodes for lithium-ion batteries and fuel cells.
+Nickel,"260400, 282540, 282735, 283324, 750110, 750120, 750210, 750220, 750300, 750400, 750511, 750512, 750521, 750522, 750610, 750620",16,"Electric vehicle batteries, fuel cells, and hydrogen production."
+Niobium,"261590, 811292, 811299",3,High-strength steel for pipelines and wind turbine blades.
+Other,"250590, 253090, 261790, 282590, 284990",5,"Aid as chemical solvents, construction and advanced manufacturing"
+PMG (Platinum Metal Group),"261690, 284310, 284390, 711011, 711019, 711021, 711029, 711031, 711039, 711041, 711049, 711100, 711230, 711292, 711299",15,Catalytic converters for hydrogen fuel cells and wind turbine bearings.
+Perlite,253010,1,Insulation for geothermal pipes and construction materials.
+Phosphates,"251010, 251020, 280470, 280920, 283522, 283524, 283525, 283526, 283529, 283531, 283539",11,Fertilizers for bio-based energy crops.
+Pig iron,"720110, 720120, 720150, 720510",4,Steelmaking for green infrastructure.
+Potash,"310420, 310430, 310490",3,Fertilizers for sustainable agriculture.
+Rare-earth elements,"280530, 284610, 284690",3,"Magnets for wind turbines and EV motors, and catalysts."
+Rhenium,"811292, 811299",2,High-temperature alloys for jet engines.
+Sawnwood coniferous,440710,1,Building and furniture manufacturing.
+Sawnwood non- coniferous tropical,"440721, 440722, 440725, 440726, 440727, 440728, 440729",7,Building and furniture manufacturing.
+Sawnwood non-coniferous non-tropical,"440791, 440792, 440793, 440794, 440795, 440799",6,Building and furniture manufacturing.
+Selenium,280490,1,Photovoltaic cells and semiconductors.
+Silica,250510,1,Glass for solar panels and fiber optics.
+Silicon,"280461, 280469, 281122, 283911, 283919, 283990, 284210, 284920",8,Semiconductors for electronics and solar panels.
+Silver,"261610, 284310, 284321, 284329, 710610, 710691, 710692, 710700, 711230, 711299",10,Solar panels and electrical contacts.
+Strontium,"280519, 281640, 283692",3,Pyrotechnics and specialty glass.
+Talc,"252610, 252620",2,Insulation for high-temperature applications.
+Tantalum,"261590, 810320, 810330, 810390",4,Capacitors for electronics and medical implants.
+Tellurium,280450,1,Thermoelectric devices for waste heat recovery.
+Tin,"260900, 800110, 800120, 800200, 800300, 800700",6,Lead-free solders for electronics and battery alloys.
+Titanium,"261400, 282300, 810820, 810830, 810890",5,Lightweight alloys for aerospace and pigments for solar panels.
+Tungsten,"261100, 284180, 810110, 810194, 810196, 810197, 810199",7,Carbide tools for machining and components for electronics.
+Vanadium,"261590, 282530, 811292, 811299",4,Steel alloys for construction of wind turbines.
+Zinc,"260800, 262011, 262019, 281700, 790111, 790112, 790120, 790200, 790310, 790390, 790400, 790500, 790700",13,Galvanizing steel for corrosion protection of infrastructure.
+Zirconium,"261510, 282560, 810920, 810930, 810990",5,Nuclear fuel rods and ceramics.

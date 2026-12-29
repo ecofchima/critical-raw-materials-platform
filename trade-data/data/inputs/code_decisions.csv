@@ -1,0 +1,51 @@
+material,hs2007,decision,reason
+Barytes,281640,Add,
+Barytes,283327,Add,
+Barytes,283660,Add,
+Beryllium,280519,"Keep, with a note",Covers alkali and alkaline-earth metals other than sodium and calcium. Beryllium metal is in 8112.
+Chromium,284130,Add,
+Chromium,284150,Add,
+Chromium,720241,Add,
+Chromium,720249,Add,
+Chromium,720250,Add,
+Chromium,720421,Note only,"Stainless-steel scrap, mostly iron. USGS counts only the chromium content."
+Coking coal,270112,Note only,"All bituminous coal, so thermal coal is included. There is no 6-digit code for coking coal."
+Fluorspar,252930,"Keep, with a note","Leucite, nepheline and nepheline syenite. No fluorspar in this code."
+Fluorspar,281111,Add,
+Fluorspar,282612,Add,
+Fluorspar,282630,Add,
+Hafnium,811292,Add,"Hafnium has its own codes only from HS2022 (811231, 811239)."
+Hafnium,811299,Add,
+Helium,280429,Note only,"Rare gases other than argon. USGS uses it for helium, but neon, krypton and xenon are included."
+Magnesium,251910,Add,
+Magnesium,251990,Add,
+Magnesium,253020,Add,
+Magnesium,280519,"Keep, with a note",Covers alkali and alkaline-earth metals other than sodium and calcium. Magnesium metal is in 8104.
+Manganese,720211,Add,
+Manganese,720219,Add,
+Manganese,720230,Add,
+Molybdenum,720270,Add,
+Natural graphite,380110,Add,"Artificial graphite. The USGS list says ""graphite""; the EU list means natural graphite."
+Natural graphite,380120,Add,"Artificial graphite. The USGS list says ""graphite""; the EU list means natural graphite."
+Natural graphite,380190,Add,"Artificial graphite. The USGS list says ""graphite""; the EU list means natural graphite."
+Nickel,720260,Add,
+Niobium,720293,Add,
+Phosphates,310310,Add,"Fertiliser made from phosphate rock. The official lists name the rock, not the fertiliser."
+Phosphates,310530,Add,"Fertiliser made from phosphate rock. The official lists name the rock, not the fertiliser."
+Phosphates,310540,Add,"Fertiliser made from phosphate rock. The official lists name the rock, not the fertiliser."
+Potash,283421,Add,
+Rhenium,811292,Note only,"Rhenium has its own codes only from HS2022 (811241, 811249)."
+Silicon,720221,Add,
+Silicon,720229,Add,
+Thallium,811251,Add,
+Thallium,811252,Add,
+Thallium,811259,Add,
+Titanium,320611,Add,
+Titanium,320619,Add,
+Titanium,720291,Add,
+Tungsten,720280,Add,
+Uranium,261210,Add,"Uranium ores and concentrates. USGS publishes no trade code for uranium, so this comes from the official HS text."
+Uranium,284410,Add,"Natural uranium. USGS publishes no trade code for uranium, so this comes from the official HS text."
+Uranium,284420,Add,"Enriched uranium, and plutonium. USGS publishes no trade code for uranium, so this comes from the official HS text."
+Uranium,284430,Add,"Depleted uranium, and thorium. USGS publishes no trade code for uranium, so this comes from the official HS text."
+Vanadium,720292,Add,

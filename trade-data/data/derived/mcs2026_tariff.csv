@@ -1,0 +1,466 @@
+commodity,pdf_page,item,hts
+ABRASIVES (MANUFACTURED),42,"Artificial corundum, crude",2818.10.1000
+ABRASIVES (MANUFACTURED),42,"White, pink, ruby artificial corundum, greater than",2818.10.2010
+ABRASIVES (MANUFACTURED),42,"Artificial corundum, not elsewhere specified or",2818.10.2090
+ABRASIVES (MANUFACTURED),42,"Silicon carbide, crude",2849.20.1000
+ABRASIVES (MANUFACTURED),42,"Silicon carbide, grain",2849.20.2000
+ABRASIVES (MANUFACTURED),42,"Iron, pig iron, or steel granules",7205.10.0000
+ALUMINUM1,44,Unwrought (in coils),7601.10.3000
+ALUMINUM1,44,Unwrought (greater than 99.9% aluminum),7601.10.6040
+ALUMINUM1,44,Unwrought (between 99.8%–99.9% aluminum),7601.10.6045
+ALUMINUM1,44,"Aluminum alloys, unwrought (billet)",7601.20.9045
+ALUMINUM1,44,Used beverage container scrap,7602.00.0035
+ALUMINUM1,44,Industrial process scrap,7602.00.0095
+ALUMINUM1,44,Other,7602.00.0097
+ANTIMONY,46,Ore and concentrates,2617.10.0000
+ANTIMONY,46,Antimony oxide,2825.80.0000
+ANTIMONY,46,Unwrought antimony; powders,8110.10.0000
+ANTIMONY,46,Waste and scrap,8110.20.0000
+ANTIMONY,46,Antimony articles,8110.90.0000
+ARSENIC,48,Arsenic metal,2804.80.0000
+ARSENIC,48,Arsenic acid,2811.19.1000
+ARSENIC,48,Arsenic trioxide,2811.29.1000
+ARSENIC,48,Arsenic trichloride,2812.19.0010
+ARSENIC,48,Arsenic sulfide,2813.90.1000
+ASBESTOS,50,Crocidolite,2524.10.0000
+ASBESTOS,50,Amosite,2524.90.0010
+ASBESTOS,50,Crudes,2524.90.0030
+ASBESTOS,50,"Milled fibers, group 3 grades",2524.90.0040
+ASBESTOS,50,"Milled fibers, group 4 and 5 grades",2524.90.0045
+ASBESTOS,50,Other,2524.90.0055
+ASBESTOS,50,"Other, asbestos",2524.90.0060
+BARITE,52,Ground barite,2511.10.1000
+BARITE,52,Crude barite,2511.10.5000
+BARITE,52,"Barium oxide, hydroxide, and peroxide",2816.40.2000
+BARITE,52,Barium chloride,2827.39.4500
+BARITE,52,"Barium sulfate, precipitated",2833.27.0000
+BARITE,52,"Barium carbonate, precipitated",2836.60.0000
+BAUXITE AND ALUMINA1,54,"Bauxite, calcined (refractory grade)",2606.00.0030
+BAUXITE AND ALUMINA1,54,"Bauxite, calcined (other)",2606.00.0060
+BAUXITE AND ALUMINA1,54,"Bauxite, crude dry (metallurgical grade)",2606.00.0090
+BAUXITE AND ALUMINA1,54,Aluminum oxide (alumina),2818.20.0000
+BAUXITE AND ALUMINA1,54,Aluminum hydroxide,2818.30.0000
+BERYLLIUM,56,Beryllium ores and concentrates,2617.90.0030
+BERYLLIUM,56,Beryllium oxide and hydroxide,2825.90.1000
+BERYLLIUM,56,Beryllium-copper master alloy,7405.00.6030
+BERYLLIUM,56,Thickness of 5 millimeters (mm) or more,7409.90.1030
+BERYLLIUM,56,Width of 500 mm or more,7409.90.5030
+BERYLLIUM,56,Width of less than 500 mm,7409.90.9030
+BERYLLIUM,56,"Unwrought, including powders",8112.12.0000
+BERYLLIUM,56,Waste and scrap,8112.13.0000
+BERYLLIUM,56,Other,8112.19.0000
+BISMUTH,58,"Containing more than 99.99% of bismuth,",8106.10.0000
+BISMUTH,58,Other,8106.90.0000
+BORON,60,Sodium (ulexite),2528.00.0005
+BORON,60,Calcium (colemanite),2528.00.0010
+BORON,60,Boric acids,2810.00.0000
+BORON,60,Anhydrous,2840.11.0000
+BORON,60,Non-anhydrous,2840.19.0000
+BROMINE,62,Bromine,2801.30.2000
+BROMINE,62,Hydrobromic acid,2811.19.3000
+BROMINE,62,Potassium or sodium bromide,2827.51.0000
+BROMINE,62,"Ammonium, calcium, or zinc bromide",2827.59.2500
+BROMINE,62,Potassium bromate,2829.90.0500
+BROMINE,62,Sodium bromate,2829.90.2500
+BROMINE,62,Methyl bromide7,2903.61.0000
+BROMINE,62,Ethylene dibromide8,2903.62.1000
+BROMINE,62,Dibromoneopentylglycol,2905.59.3000
+BROMINE,62,Tetrabromobisphenol A,2908.19.2500
+BROMINE,62,Decabromodiphenyl and octabromodiphenyl oxide,2909.30.0700
+CADMIUM,64,Cadmium oxide,2825.90.7500
+CADMIUM,64,Cadmium sulfide,2830.90.2000
+CADMIUM,64,Pigments and preparations based on cadmium,3206.49.6010
+CADMIUM,64,Cadmium waste and scrap,8112.61.0000
+CADMIUM,64,Selenides and tellurides,2842.90.9010
+CADMIUM,64,Unwrought cadmium and powders,8112.69.1000
+CADMIUM,64,Wrought cadmium and other articles,8112.69.9000
+CEMENT,66,Cement clinker,2523.10.0000
+CEMENT,66,White portland cement,2523.21.0000
+CEMENT,66,Other portland cement,2523.29.0000
+CEMENT,66,Aluminous cement,2523.30.0000
+CEMENT,66,Other hydraulic cement,2523.90.0000
+CESIUM,69,"Alkali metals, other",2805.19.9000
+CESIUM,69,"Chlorides, other",2827.39.9000
+CESIUM,69,"Bromides, other",2827.59.5100
+CESIUM,69,"Iodides, other",2827.60.5100
+CESIUM,69,"Sulfates, other",2833.29.5100
+CESIUM,69,"Nitrates, other",2834.29.5100
+CESIUM,69,"Carbonates, other",2836.99.5000
+CHROMIUM,70,Not more than 40% chromic oxide (Cr2O3),2610.00.0020
+CHROMIUM,70,More than 40% but less than 46% Cr2O3,2610.00.0040
+CHROMIUM,70,More than or equal to 46% Cr2O3,2610.00.0060
+CHROMIUM,70,More than 4% carbon,7202.41.0000
+CHROMIUM,70,More than 3% but less than 4% carbon,7202.49.1000
+CHROMIUM,70,More than 0.5% but less than 3% carbon,7202.49.5010
+CHROMIUM,70,Not more than 0.5% carbon,7202.49.5090
+CHROMIUM,70,Ferrosilicon chromium,7202.50.0000
+CHROMIUM,70,Stainless-steel scrap,7204.21.0000
+CHROMIUM,70,"Unwrought, powder",8112.21.0000
+CHROMIUM,70,Waste and scrap,8112.22.0000
+CHROMIUM,70,Other,8112.29.0000
+CLAYS,73,"Kaolin and other kaolinic clays, whether or not",2507.00.0000
+CLAYS,73,Bentonite,2508.10.0000
+CLAYS,73,Fire clay,2508.30.0000
+CLAYS,73,Common blue clay and other ball clays,2508.40.0110
+CLAYS,73,Decolorizing earths and fuller’s earth,2508.40.0120
+CLAYS,73,Other clays,2508.40.0150
+CLAYS,73,Chamotte or dinas earth,2508.70.0000
+CLAYS,73,Activated clays and activated earths,3802.90.2000
+COBALT,74,Cobalt ores and concentrates,2605.00.0000
+COBALT,74,Cobalt oxides and hydroxides; cobalt oxide,2822.00.0010
+COBALT,74,Cobalt oxides and hydroxides; other,2822.00.0090
+COBALT,74,Cobalt sulfates,2833.29.1000
+COBALT,74,Cobalt carbonates,2836.99.1000
+COBALT,74,Cobalt acetates,2915.29.3000
+COBALT,74,"Unwrought cobalt, alloys",8105.20.3000
+COBALT,74,"Unwrought cobalt, other",8105.20.6000
+COBALT,74,Cobalt mattes and other intermediate products;,8105.20.9000
+COBALT,74,Cobalt waste and scrap,8105.30.0000
+COBALT,74,Wrought cobalt and cobalt articles,8105.90.0000
+COPPER,76,"Copper ore and concentrate, copper content",2603.00.0010
+COPPER,76,Unrefined copper anodes for electrolytic refining,7402.00.0000
+COPPER,76,"Refined copper and copper alloys, unwrought",7403.00.0000
+COPPER,76,Copper scrap,7404.00.0000
+COPPER,76,Wire rod of refined copper,7408.11.0000
+DIAMOND (INDUSTRIAL)1,78,Carbonados,7102.21.1010
+DIAMOND (INDUSTRIAL)1,78,Other,7102.21.1020
+DIAMOND (INDUSTRIAL)1,78,"Simply sawn, cleaved, or bruted",7102.21.3000
+DIAMOND (INDUSTRIAL)1,78,Not worked,7102.21.4000
+DIAMOND (INDUSTRIAL)1,78,80 mesh or finer,7105.10.0011
+DIAMOND (INDUSTRIAL)1,78,Over 80 mesh,7105.10.0015
+DIAMOND (INDUSTRIAL)1,78,Coated with metal,7105.10.0020
+DIAMOND (INDUSTRIAL)1,78,"Not coated with metal, 80 mesh or finer",7105.10.0030
+DIAMOND (INDUSTRIAL)1,78,"Not coated with metal, over 80 mesh",7105.10.0050
+DIATOMITE,80,"Siliceous fossil meals, including diatomite",2512.00.0000
+FELDSPAR AND NEPHELINE SYENITE,82,Feldspar,2529.10.0000
+FELDSPAR AND NEPHELINE SYENITE,82,Nepheline syenite,2529.30.0010
+FLUORSPAR,84,Metallurgical grade (97% or less CaF2),2529.21.0000
+FLUORSPAR,84,Acid grade (more than 97% CaF2),2529.22.0000
+FLUORSPAR,84,Natural cryolite,2530.90.1000
+FLUORSPAR,84,Hydrogen fluoride (hydrofluoric acid),2811.11.0000
+FLUORSPAR,84,Aluminum fluoride,2826.12.0000
+FLUORSPAR,84,Sodium hexafluoroaluminate (synthetic cryolite),2826.30.0000
+GALLIUM,86,"Gallium arsenide wafers, undoped",2853.90.9010
+GALLIUM,86,"Gallium arsenide wafers, doped",3818.00.0010
+GALLIUM,86,Gallium metal,8112.92.1000
+GARNET (INDUSTRIAL)1,88,Crude,2513.20.1000
+GARNET (INDUSTRIAL)1,88,Other than crude,2513.20.9000
+GEMSTONES1,90,"Coral and similar materials, unworked",0508.00.0000
+GEMSTONES1,90,Imitation gemstones,3926.90.4000
+GEMSTONES1,90,"Imitation pearls and imitation pearl beads, not strung",7018.10.1000
+GEMSTONES1,90,Imitation gemstones,7018.10.2000
+GEMSTONES1,90,"Pearls, natural, graded and temporarily strung",7101.10.3000
+GEMSTONES1,90,"Pearls, natural, other",7101.10.6000
+GEMSTONES1,90,"Pearls, cultured",7101.21.0000
+GEMSTONES1,90,"Diamonds, unworked or sawn",7102.31.0000
+GEMSTONES1,90,"Diamonds, cut, 0.5 carat or less",7102.39.0010
+GEMSTONES1,90,"Diamonds, cut, more than 0.5 carat",7102.39.0050
+GEMSTONES1,90,"Other nondiamond gemstones, unworked",7103.10.2000
+GEMSTONES1,90,"Other nondiamond gemstones, uncut",7103.10.4000
+GEMSTONES1,90,"Rubies, cut",7103.91.0010
+GEMSTONES1,90,"Sapphires, cut",7103.91.0020
+GEMSTONES1,90,"Emeralds, cut",7103.91.0030
+GEMSTONES1,90,"Other nondiamond gemstones, cut",7103.99.1000
+GEMSTONES1,90,"Other nondiamond gemstones, worked",7103.99.5000
+GEMSTONES1,90,"Synthetic diamonds, unworked or roughly shaped",7104.21.0000
+GEMSTONES1,90,"Synthetic gemstones, unworked or roughly shaped",7104.29.0000
+GEMSTONES1,90,"Synthetic diamonds, cut but not set",7104.91.1000
+GEMSTONES1,90,"Synthetic diamonds, other",7104.91.5000
+GEMSTONES1,90,"Synthetic gemstones, worked or cut but not set",7104.99.1000
+GEMSTONES1,90,"Synthetic gemstones, other",7104.99.5000
+GERMANIUM,92,Germanium dioxide,2825.60.0010
+GERMANIUM,92,Other germanium oxides,2825.60.0050
+GERMANIUM,92,"Unspecified chlorides, including germanium",2827.39.9050
+GERMANIUM,92,"Metal, unwrought",8112.92.6000
+GERMANIUM,92,"Metal, powder",8112.92.6500
+GERMANIUM,92,"Metal, wrought",8112.99.1000
+GOLD,94,Gold content of silver ores,2616.10.0080
+GOLD,94,Gold content of other ores,2616.90.0040
+GOLD,94,Gold bullion,7108.12.1013
+GOLD,94,Gold dore,7108.12.1020
+GOLD,94,Gold scrap,7112.91.0100
+GRAPHITE (NATURAL),96,Crystalline flake (not including flake dust),2504.10.1000
+GRAPHITE (NATURAL),96,Powder,2504.10.5000
+GRAPHITE (NATURAL),96,Other,2504.90.0000
+GYPSUM,98,"Gypsum, anhydrite",2520.10.0000
+HELIUM AND RARE GASES,101,Argon,2804.21.0000
+HELIUM AND RARE GASES,101,"Rare gases, other than argon (including helium)",2804.29.0000
+INDIUM,102,"Unwrought indium, including powders",8112.92.3000
+IODINE,104,"Iodine, crude",2801.20.0000
+IRON AND STEEL1,106,Semifinished,7207.00.0000
+IRON AND STEEL1,106,"Flat, hot-rolled",7208.00.0000
+IRON AND STEEL1,106,"Flat, cold-rolled",7209.00.0000
+IRON AND STEEL1,106,Galvanized,7210.00.0000
+IRON AND STEEL1,106,"Bars and rods, hot-rolled",7213.00.0000
+IRON AND STEEL1,106,Structural shapes,7216.00.0000
+IRON AND STEEL1,106,Semifinished,7218.00.0000
+IRON AND STEEL1,106,Flat-rolled sheets,7219.00.0000
+IRON AND STEEL1,106,Bars and rods,7222.00.0000
+IRON AND STEEL SCRAP,109,Cast iron,7204.10.0000
+IRON AND STEEL SCRAP,109,Stainless steel,7204.21.0000
+IRON AND STEEL SCRAP,109,Other alloy steel,7204.29.0000
+IRON AND STEEL SCRAP,109,Tinned iron or steel,7204.30.0000
+IRON AND STEEL SCRAP,109,No. 1 bundles,7204.41.0020
+IRON AND STEEL SCRAP,109,No. 2 bundles,7204.41.0040
+IRON AND STEEL SCRAP,109,"Borings, shovelings, and turnings",7204.41.0060
+IRON AND STEEL SCRAP,109,"Shavings, chips, and mill waste",7204.41.0080
+IRON AND STEEL SCRAP,109,No. 1 heavy melting steel,7204.49.0020
+IRON AND STEEL SCRAP,109,No. 2 heavy melting steel,7204.49.0040
+IRON AND STEEL SCRAP,109,Cut plate and structural,7204.49.0060
+IRON AND STEEL SCRAP,109,Shredded steel,7204.49.0070
+IRON AND STEEL SCRAP,109,Other iron and steel,7204.49.0080
+IRON AND STEEL SCRAP,109,Remelting ingots,7204.50.0000
+IRON AND STEEL SCRAP,109,Used rails,7302.10.5040
+IRON AND STEEL SCRAP,109,Vessels and ships,8908.00.0000
+IRON AND STEEL SLAG,110,Granulated slag,2618.00.0000
+IRON AND STEEL SLAG,110,Ferrous scale,2619.00.3000
+IRON AND STEEL SLAG,110,Other,2619.00.9000
+IRON ORE1,112,Concentrates,2601.11.0030
+IRON ORE1,112,Coarse ores,2601.11.0060
+IRON ORE1,112,Other ores,2601.11.0090
+IRON ORE1,112,Pellets,2601.12.0030
+IRON ORE1,112,Briquettes,2601.12.0060
+IRON ORE1,112,Sinter,2601.12.0090
+IRON ORE1,112,Roasted iron pyrites,2601.20.0000
+IRON OXIDE PIGMENTS,114,Micaceous iron oxides,2530.90.2000
+IRON OXIDE PIGMENTS,114,Earth colors,2530.90.8015
+IRON OXIDE PIGMENTS,114,Black,2821.10.0010
+IRON OXIDE PIGMENTS,114,Red,2821.10.0020
+IRON OXIDE PIGMENTS,114,Yellow,2821.10.0030
+IRON OXIDE PIGMENTS,114,Other,2821.10.0040
+IRON OXIDE PIGMENTS,114,Earth colors,2821.20.0000
+KYANITE AND RELATED MINERALS,116,"Andalusite, kyanite, and sillimanite",2508.50.0000
+KYANITE AND RELATED MINERALS,116,Mullite,2508.60.0000
+LEAD,118,"Lead ores and concentrates, lead content",2607.00.0020
+LEAD,118,Refined lead,7801.10.0000
+LEAD,118,Antimonial lead,7801.91.0000
+LEAD,118,Alloys of lead,7801.99.9030
+LEAD,118,Other unwrought lead,7801.99.9050
+LIME1,120,Calcined dolomite,2518.20.0000
+LIME1,120,Quicklime,2522.10.0000
+LIME1,120,Slaked lime,2522.20.0000
+LIME1,120,Hydraulic lime,2522.30.0000
+LITHIUM,122,Lithium oxide and hydroxide,2825.20.0000
+LITHIUM,122,U.S. pharmaceutical grade,2836.91.0010
+LITHIUM,122,Other,2836.91.0050
+MAGNESIUM COMPOUNDS1,124,Crude magnesite,2519.10.0000
+MAGNESIUM COMPOUNDS1,124,Dead-burned and fused magnesia,2519.90.1000
+MAGNESIUM COMPOUNDS1,124,Caustic-calcined magnesia,2519.90.2000
+MAGNESIUM COMPOUNDS1,124,Kieserite,2530.20.1000
+MAGNESIUM COMPOUNDS1,124,Epsom salts,2530.20.2000
+MAGNESIUM COMPOUNDS1,124,Magnesium hydroxide and peroxide,2816.10.0000
+MAGNESIUM COMPOUNDS1,124,Magnesium chloride,2827.31.0000
+MAGNESIUM COMPOUNDS1,124,Magnesium sulfate (synthetic),2833.21.0000
+MAGNESIUM METAL1,126,Unwrought metal,8104.11.0000
+MAGNESIUM METAL1,126,Unwrought alloys,8104.19.0000
+MAGNESIUM METAL1,126,Waste and scrap,8104.20.0000
+MAGNESIUM METAL1,126,Powders and granules,8104.30.0000
+MAGNESIUM METAL1,126,Wrought metal,8104.90.0000
+MANGANESE,128,Containing less than 47% manganese,2602.00.0040
+MANGANESE,128,Containing 47% or more of manganese,2602.00.0060
+MANGANESE,128,Manganese dioxide,2820.10.0000
+MANGANESE,128,More than 2% but less than 4% carbon,7202.11.1000
+MANGANESE,128,More than 4% carbon,7202.11.5000
+MANGANESE,128,1% or less carbon,7202.19.1000
+MANGANESE,128,More than 1% but less than 2% carbon,7202.19.5000
+MANGANESE,128,Ferrosilicon manganese (silicomanganese),7202.30.0000
+MANGANESE,128,Flake containing at least 99.5% manganese,8111.00.4700
+MANGANESE,128,Other,8111.00.4900
+MERCURY,130,Mercury,2805.40.0000
+MERCURY,130,Amalgams,2843.90.0000
+MICA (NATURAL),132,Split block mica,2525.10.0010
+MICA (NATURAL),132,Mica splittings,2525.10.0020
+MICA (NATURAL),132,"Unworked, other",2525.10.0050
+MICA (NATURAL),132,Mica powder,2525.20.0000
+MICA (NATURAL),132,Mica waste,2525.30.0000
+MICA (NATURAL),132,"Plates, sheets, and strips of agglomerated or",6814.10.0000
+MICA (NATURAL),132,"Worked mica and articles of mica, other",6814.90.0000
+MOLYBDENUM,134,"Molybdenum ore and concentrates, roasted",2613.10.0000
+MOLYBDENUM,134,"Molybdenum ore and concentrates, other",2613.90.0000
+MOLYBDENUM,134,Molybdenum oxides and hydroxides,2825.70.0000
+MOLYBDENUM,134,Molybdates of ammonium,2841.70.1000
+MOLYBDENUM,134,"Molybdates, all others",2841.70.5000
+MOLYBDENUM,134,"Molybdenum pigments, molybdenum orange",3206.20.0020
+MOLYBDENUM,134,"Ferroalloys, ferromolybdenum",7202.70.0000
+MOLYBDENUM,134,Powders,8102.10.0000
+MOLYBDENUM,134,Unwrought,8102.94.0000
+MOLYBDENUM,134,Wrought bars and rods,8102.95.3000
+MOLYBDENUM,134,"Wrought plates, sheets, strips, and so forth",8102.95.6000
+MOLYBDENUM,134,Wire,8102.96.0000
+MOLYBDENUM,134,Waste and scrap,8102.97.0000
+MOLYBDENUM,134,Other,8102.99.0000
+NICKEL,136,"Nickel ores and concentrates, nickel content",2604.00.0040
+NICKEL,136,Ferronickel,7202.60.0000
+NICKEL,136,"Unwrought nickel, not alloyed",7502.10.0000
+NICKEL,136,Nickel waste and scrap,7503.00.0000
+NIOBIUM (COLUMBIUM),138,Synthetic tantalum-niobium concentrates,2615.90.3000
+NIOBIUM (COLUMBIUM),138,Niobium ores and concentrates,2615.90.6030
+NIOBIUM (COLUMBIUM),138,Niobium oxide,2825.90.1500
+NIOBIUM (COLUMBIUM),138,"Less than 0.02% phosphorus or sulfur, or",7202.93.4000
+NIOBIUM (COLUMBIUM),138,Other,7202.93.8000
+NIOBIUM (COLUMBIUM),138,Waste and scrap6,8112.92.0700
+NIOBIUM (COLUMBIUM),138,Powders and unwrought metal,8112.92.4000
+NIOBIUM (COLUMBIUM),138,Other6,8112.99.9100
+NITROGEN (FIXED)—AMMONIA,140,"Ammonia, anhydrous",2814.10.0000
+NITROGEN (FIXED)—AMMONIA,140,Urea,3102.10.0010
+NITROGEN (FIXED)—AMMONIA,140,Ammonium sulfate,3102.21.0000
+NITROGEN (FIXED)—AMMONIA,140,Ammonium nitrate,3102.30.0000
+PEAT,142,Peat,2703.00.0000
+PERLITE,144,"Vermiculite, perlite, and chlorites, unexpanded",2530.10.0000
+PHOSPHATE ROCK,146,Unground,2510.10.0000
+PHOSPHATE ROCK,146,Ground,2510.20.0000
+POTASH,150,Potassium nitrate,2834.21.0000
+POTASH,150,"Potassium chloride, less than or equal to 62% K2O",3104.20.0010
+POTASH,150,"Potassium chloride, greater than 62% K2O",3104.20.0050
+POTASH,150,Potassium sulfate,3104.30.0000
+POTASH,150,"Potassic fertilizers, other",3104.90.0100
+PUMICE AND PUMICITE,152,"Pumice, crude or in irregular pieces, including",2513.10.0010
+PUMICE AND PUMICITE,152,"Pumice, other",2513.10.0080
+QUARTZ (HIGH-PURITY AND INDUSTRIAL CULTURED CRYSTAL),154,Sand containing 95% or more silica and not more,2505.10.1000
+QUARTZ (HIGH-PURITY AND INDUSTRIAL CULTURED CRYSTAL),154,Quartz (including lascas and HPQ),2506.10.0050
+QUARTZ (HIGH-PURITY AND INDUSTRIAL CULTURED CRYSTAL),154,"Piezoelectric quartz, unmounted",7104.10.0000
+RARE EARTHS1,156,Rare-earth metals,2805.30.0000
+RARE EARTHS1,156,Cerium compounds,2846.10.0000
+RARE EARTHS1,156,Oxides or chlorides,2846.90.2000
+RARE EARTHS1,156,Carbonates,2846.90.8000
+RARE EARTHS1,156,Ferrocerium and other pyrophoric alloys,3606.90.3000
+RARE EARTHS (HEAVY)1,158,Not alloyed,2805.30.0050
+RARE EARTHS (HEAVY)1,158,Alloyed,2805.30.0090
+RARE EARTHS (HEAVY)1,158,Oxides,2846.90.2040
+RARE EARTHS (HEAVY)1,158,Chlorides,2846.90.2084
+RARE EARTHS (HEAVY)1,158,Carbonates,2846.90.8075
+RARE EARTHS (HEAVY)1,158,Other,2846.90.8090
+RHENIUM,160,"Salts of peroxometallic acids, other, ammonium perrhenate",2841.90.2000
+RHENIUM,160,"Rhenium, unwrought, waste and scrap",8112.41.1000
+RHENIUM,160,"Rhenium, unwrought, powders",8112.41.5000
+RHENIUM,160,"Rhenium, other",8112.49.0000
+RUBIDIUM,163,"Alkali metals, other",2805.19.9000
+RUBIDIUM,163,"Chlorides, other",2827.39.9000
+RUBIDIUM,163,"Bromides, other",2827.59.5100
+RUBIDIUM,163,"Iodides, other",2827.60.5100
+RUBIDIUM,163,"Sulfates, other",2833.29.5100
+RUBIDIUM,163,"Nitrates, other",2834.29.5100
+RUBIDIUM,163,"Carbonates, other",2836.99.5000
+SALT,164,Salt (sodium chloride),2501.00.0000
+SAND AND GRAVEL (CONSTRUCTION)1,166,"Sand, other",2505.90.0000
+SAND AND GRAVEL (CONSTRUCTION)1,166,Pebbles and gravel,2517.10.0015
+SAND AND GRAVEL (INDUSTRIAL)1,168,Sand containing 95% or more silica and,2505.10.1000
+SCANDIUM1,170,"Unspecified, not alloys",2805.30.0050
+SCANDIUM1,170,"Unspecified, alloyed",2805.30.0090
+SCANDIUM1,170,Mixtures of oxides of yttrium or scandium as,2846.90.2015
+SCANDIUM1,170,Mixtures of chlorides of yttrium or scandium as,2846.90.2082
+SCANDIUM1,170,"Mixtures of other rare-earth carbonates,",2846.90.8075
+SCANDIUM1,170,"Mixtures of other rare-earth compounds,",2846.90.8090
+SELENIUM,172,Selenium,2804.90.0000
+SELENIUM,172,Selenium dioxide,2811.29.2000
+SILICON,174,More than or equal to 99.99% silicon,2804.61.0000
+SILICON,174,More than or equal to 99.00% but less than 99.99% silicon,2804.69.1000
+SILICON,174,Other,2804.69.5000
+SILICON,174,More than 3% calcium,7202.21.1000
+SILICON,174,Other,7202.21.5000
+SILICON,174,More than 80% but less than or equal to 90% silicon,7202.21.7500
+SILICON,174,More than 90% silicon,7202.21.9000
+SILICON,174,More than 2% magnesium,7202.29.0010
+SILICON,174,Other,7202.29.0050
+SILVER,176,Silver ores and concentrates,2616.10.0040
+SILVER,176,Bullion,7106.91.1010
+SILVER,176,Dore,7106.91.1020
+SODA ASH,178,Disodium carbonate,2836.20.0000
+STONE (CRUSHED)1,180,Crude,2509.00.1000
+STONE (CRUSHED)1,180,Other,2509.00.2000
+STONE (CRUSHED)1,180,"Limestone, except pebbles and gravel",2517.10.0020
+STONE (CRUSHED)1,180,Crushed or broken stone,2517.10.0055
+STONE (CRUSHED)1,180,"Marble granules, chippings and powder",2517.41.0000
+STONE (CRUSHED)1,180,"Stone granules, chippings and powders",2517.49.0000
+STONE (CRUSHED)1,180,Limestone flux; limestone and other calcareous stone,2521.00.0000
+STRONTIUM,184,Celestite,2530.90.8010
+STRONTIUM,184,Strontium metal,2805.19.1000
+STRONTIUM,184,"Strontium oxide, hydroxide, peroxide",2816.40.1000
+STRONTIUM,184,Strontium nitrate,2834.29.2000
+STRONTIUM,184,Strontium carbonate,2836.92.0000
+SULFUR,186,"Sulfur, crude or unrefined",2503.00.0010
+SULFUR,186,"Sulfur, all kinds, other",2503.00.0090
+SULFUR,186,"Sulfur, sublimed or precipitated",2802.00.0000
+SULFUR,186,Sulfuric acid,2807.00.0000
+TALC AND PYROPHYLLITE1,188,"Not crushed, not powdered",2526.10.0000
+TALC AND PYROPHYLLITE1,188,Crushed or powdered,2526.20.0000
+TALC AND PYROPHYLLITE1,188,"Talc, steatite, and soapstone; cut or sawed",6815.99.2000
+TANTALUM,190,Synthetic tantalum-niobium concentrates,2615.90.3000
+TANTALUM,190,Niobium ores and concentrates,2615.90.6030
+TANTALUM,190,Tantalum ores and concentrates,2615.90.6060
+TANTALUM,190,Tantalum oxide,2825.90.9000
+TANTALUM,190,Potassium fluorotantalate,2826.90.9090
+TANTALUM,190,Powders,8103.20.0030
+TANTALUM,190,Alloys and metal,8103.20.0090
+TANTALUM,190,"Tantalum, waste and scrap",8103.30.0000
+TANTALUM,190,Crucibles,8103.91.0000
+TANTALUM,190,Other,8103.99.0000
+TELLURIUM,192,Tellurium,2804.50.0020
+THALLIUM,194,Unwrought and powders,8112.51.0000
+THALLIUM,194,Waste and scrap,8112.52.0000
+THALLIUM,194,Other,8112.59.0000
+THORIUM,196,Thorium ore and concentrates (monazite),2612.20.0000
+THORIUM,196,Thorium compounds,2844.30.1000
+TIN,198,"Tin, not alloyed",8001.10.0000
+TIN,198,5% or less lead,8001.20.0010
+TIN,198,More than 5% but not more than 25% lead,8001.20.0050
+TIN,198,More than 25% lead,8001.20.0090
+TIN,198,Tin waste and scrap,8002.00.0000
+TITANIUM AND TITANIUM DIOXIDE1,200,Titanium oxides (unfinished TiO2 pigments),2823.00.0000
+TITANIUM AND TITANIUM DIOXIDE1,200,"TiO2 pigments, 80% or more TiO2",3206.11.0000
+TITANIUM AND TITANIUM DIOXIDE1,200,"TiO2 pigments, other",3206.19.0000
+TITANIUM AND TITANIUM DIOXIDE1,200,Ferrotitanium and ferrosilicon titanium,7202.91.0000
+TITANIUM AND TITANIUM DIOXIDE1,200,Unwrought titanium metal,8108.20.0000
+TITANIUM AND TITANIUM DIOXIDE1,200,Titanium waste and scrap metal,8108.30.0000
+TITANIUM AND TITANIUM DIOXIDE1,200,Other titanium metal articles,8108.90.3000
+TITANIUM AND TITANIUM DIOXIDE1,200,Wrought titanium metal,8108.90.6000
+TITANIUM MINERAL CONCENTRATES1,202,Synthetic rutile,2614.00.3000
+TITANIUM MINERAL CONCENTRATES1,202,Ilmenite and ilmenite sand,2614.00.6020
+TITANIUM MINERAL CONCENTRATES1,202,Rutile concentrate,2614.00.6040
+TITANIUM MINERAL CONCENTRATES1,202,Titanium slag,2620.99.5000
+TUNGSTEN,204,Ores,2611.00.3000
+TUNGSTEN,204,Concentrates,2611.00.6000
+TUNGSTEN,204,Tungsten oxides,2825.90.3000
+TUNGSTEN,204,Ammonium tungstates,2841.80.0010
+TUNGSTEN,204,Tungsten carbides,2849.90.3000
+TUNGSTEN,204,Ferrotungsten and ferrosilicon tungsten,7202.80.0000
+TUNGSTEN,204,Tungsten powders,8101.10.0000
+TUNGSTEN,204,Tungsten waste and scrap,8101.97.0000
+VANADIUM,206,Vanadium ores and concentrates,2615.90.6090
+VANADIUM,206,Vanadium-bearing ash and residues,2620.40.0030
+VANADIUM,206,"Vanadium-bearing ash and residues, other",2620.99.1000
+VANADIUM,206,"Vanadium pentoxide, anhydride",2825.30.0010
+VANADIUM,206,"Vanadium oxides and hydroxides, other",2825.30.0050
+VANADIUM,206,Ferrovanadium,7202.92.0000
+VANADIUM,206,Vanadium metal,8112.92.7000
+VANADIUM,206,Vanadium and articles thereof9,8112.99.2000
+VERMICULITE,208,"Vermiculite, perlite, and chlorites, unexpanded",2530.10.0000
+VERMICULITE,208,"Exfoliated vermiculite, expanded clays, foamed",6806.20.0000
+WOLLASTONITE,210,Mineral substances not elsewhere specified or,2530.90.8050
+YTTRIUM1,212,Not alloyed,2805.30.0050
+YTTRIUM1,212,Alloyed,2805.30.0090
+YTTRIUM1,212,Mixtures of rare-earth oxides containing yttrium,2846.90.2015
+YTTRIUM1,212,Mixtures of rare-earth chlorides containing,2846.90.2082
+YTTRIUM1,212,Yttrium-bearing materials and compounds,2846.90.4000
+YTTRIUM1,212,"Other rare-earth compounds, including yttrium",2846.90.8090
+ZEOLITES (NATURAL),214,Mineral substances not elsewhere specified or,2530.90.8050
+ZINC,216,"Zinc ores and concentrates, zinc content",2608.00.0030
+ZINC,216,Zinc oxide; zinc peroxide,2817.00.0000
+ZINC,216,Zinc sulfate,2833.29.4500
+ZINC,216,Containing 99.99% or more zinc,7901.11.0000
+ZINC,216,Casting-grade,7901.12.1000
+ZINC,216,Other,7901.12.5000
+ZINC,216,Zinc alloys,7901.20.0000
+ZINC,216,Zinc waste and scrap,7902.00.0000
+ZIRCONIUM AND HAFNIUM,218,Zirconium ores and concentrates,2615.10.0000
+ZIRCONIUM AND HAFNIUM,218,Zirconium compounds,2825.60.0020
+ZIRCONIUM AND HAFNIUM,218,"Zirconium compounds                                       2825.60.0020,",2836.99.5010
+ZIRCONIUM AND HAFNIUM,218,Ferrozirconium,7202.99.1000
+ZIRCONIUM AND HAFNIUM,218,"Zirconium, unwrought and powder",8109.21.0000
+ZIRCONIUM AND HAFNIUM,218,"Zirconium, unwrought and powder                           8109.21.0000,",8109.29.0000
+ZIRCONIUM AND HAFNIUM,218,Zirconium waste and scrap,8109.31.0000
+ZIRCONIUM AND HAFNIUM,218,"Zirconium waste and scrap                                 8109.31.0000,",8109.39.0000
+ZIRCONIUM AND HAFNIUM,218,Other zirconium articles,8109.91.0000
+ZIRCONIUM AND HAFNIUM,218,"Other zirconium articles                                  8109.91.0000,",8109.99.0000
+ZIRCONIUM AND HAFNIUM,218,"Hafnium, unwrought, including powders",8112.31.0000
+ZIRCONIUM AND HAFNIUM,218,"Hafnium, other",8112.39.0000
